@@ -1,0 +1,36 @@
+[
+{
+	"uri": "/1-create-admin-user-and-group/",
+	"title": "Admin User and Group",
+	"tags": [],
+	"description": "",
+	"content": "Contents:\n Create an Admin Group Create Admin User  Create an Admin Group  Sign In to the Console in AWS Web Service page Click your account name on the top right and choose My Security Credentials  In the left bar, choose Groups then choose Create Group Enter Group Name (Example:AdminGroup) and choose Next Step  Attach Policy click choose AdministratorAccess then choose Next Step  Review your Group name and Policies then choose Create Group  Create Admin User  In the left bar, choose Users then choose Add User Enter User name (Example:Admin) then click choose Programmatic access and choose Next:Permissions  In tab Add user to group choose AdminGroup we create before or to choose tab Attach existing policies directly and choose Administrator Access  Choose Next:Tags Tags is optional to organize, track, or control access for user, so you can add tags or not. Choose Next:Review Check the user details then choose Create User After create success, download .csv file to store Security Credentials for further features.  "
+},
+{
+	"uri": "/",
+	"title": "Setup AWS IAM",
+	"tags": [],
+	"description": "",
+	"content": "Contents  Create Admin User And Group Create AWS Role  "
+},
+{
+	"uri": "/2-aws-role/",
+	"title": "Create IAM Role",
+	"tags": [],
+	"description": "",
+	"content": "You can use IAM roles to delegate access to your AWS resources. With IAM roles, you can establish trust relationships between your trusting account and other AWS trusted accounts.\nContents:\n Create an AWS Role  Create an AWS Role  Sign in to AWS Management Console and open the IAM console at https://console.aws.amazon.com/iam/. In the navigation pane of the console, choose Roles and then choose Create role. Choose the Another AWS account role type. For Account ID, type the AWS account ID to which you want to grant access to your resources. If you are granting permissions to users from an account that you do not control, and the users will assume this role programmatically, then select Require external ID. If you want to restrict the role to users who sign in with multi-factor authentication (MFA), select Require MFA.  Choose Next: Permissions. IAM includes a list of the AWS managed and customer managed policies in your account. Select the policy to use for the permissions policy or choose Create policy to open a new browser tab and create a new policy from scratch. For more information, see step 4 in the procedure Creating IAM Policies (Console). (Optional) Set a permissions boundary.  Choose Next: Tags. (Optional) Add metadata to the role by attaching tags as key–value pairs. Choose Next: Review. For Role name, type a name for your role. Role names must be unique within your AWS account. They are not distinguished by case. (Optional) For Role description, type a description for the new role.  Review the role and then choose Create role.  "
+},
+{
+	"uri": "/categories/",
+	"title": "Categories",
+	"tags": [],
+	"description": "",
+	"content": ""
+},
+{
+	"uri": "/tags/",
+	"title": "Tags",
+	"tags": [],
+	"description": "",
+	"content": ""
+}]

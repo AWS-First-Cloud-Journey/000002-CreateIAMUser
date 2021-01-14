@@ -1,0 +1,36 @@
+[
+{
+	"uri": "/vi/",
+	"title": "Thiết lập AWS IAM",
+	"tags": [],
+	"description": "",
+	"content": "Nội dung chính  Tạo tài khoản Admin và Nhóm người dùng Khởi tạo AWS Role  "
+},
+{
+	"uri": "/vi/1-create-admin-user-and-group/",
+	"title": "Tài khoản và Nhóm Admin",
+	"tags": [],
+	"description": "",
+	"content": "Nội dung:\n Tạo Admin Group Tạo Admin User  Tạo Admin Group  Đăng nhập vào Bảng điều khiển ở trang AWS Web Service page Nhấn vào tên tài khoản ở góc trên bên phải và chọn My Security Credentials  Ở thanh bên trái, chọn Groups sau đó chọn Create Group Nhập tên Group (Ví dụ: AdminGroup) và chọn Next Step  Ở phần Gán Quyền nhấn chọn AdministratorAccesss sau đó chọn Next Step  Xem lại tên Group và các Quyền và chọn Create Group  Tạo Admin User  Ở thanh bên trái, chọn Users sau đó chọn Add User Nhập tên User (Ví dụ: Admin) sau đó nhấn chọn Programmatic access và chọn Next:Permissions  Ở tab Add user to group chọn AdminGroup mà chúng ta tạo trước đó hoặc chọn tab Attach existing policies directly và chọn Administrator Access  Chọn Next:Tags Tags (thẻ) là một tùy chọn không bắt buộc để tổ chức, theo dõi, hoặc điều khiển truy cập của user, thế nên bạn có thể thêm tags hoặc không Chọn Next:Review Kiểm tra thông tin chi tiết user sau đó chọn Create User Sau khi tạo thành công, download file .csv để lưu trữ Security Credential cho những tính năng sau này.  "
+},
+{
+	"uri": "/vi/2-aws-role/",
+	"title": "Tạo IAM Role",
+	"tags": [],
+	"description": "",
+	"content": "Bạn có thể sử dụng IAM roles để giao quyền truy cập vào các AWS Resources của bạn. Với IAM roles, bạn có thể thiết lập mối quan hệ tin cậy giữa tài khoản tin cậy của bạn và một tài khoản AWS tin cậy khác.\nNội dung:\n Tạo AWS Role  Tạo AWS Role  Đăng nhập vào AWS Managêmnt Console và mở IAM console tại https://console.aws.amazon.com/iam/. Ở khung điều hướng của console, chọn Roles và sau đó chọn Create role. Chọn Another AWS account loại role. Với Account ID, nhập AWS account ID mà bạn muốn cấp quyền truy cập đến tài nguyên của bạn. Nếu bạn cấp quyền cho một tài khoản từ account mà bạn không điều khiển, và những tài khoản đó sẽ đảm nhận role này theo chương trình, sau đó chọn Require external ID. Nếu bạn muốn hạn chế role đến những user mà đăng nhập với multi-factor authentication (MFA), chọn Require MFA.  Chọn Next: Permission. IAM bao gồm danh sách các chính sách do AWS quản lý và khách hàng quản lí trong tài khoản của bạn, Chọn chính sách mà bạn dùng cho phân quyền hoặc chọn Create policy để mở 1 web tab mới và tạo mới chính sách từ đầu. Để thêm thông tin, xem bước 4 trong quy trình Creating IAM Policies (Console). (Tuỳ chọn) Thiết lập permissions boundary](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html).  Chọn Next: Tags. (Tuỳ chọn) Thêm metadata vào role bằng cách đính kèm thẻ với cặp khoá-giá trị. Chọn Next: Review. Với Role name, Nhập tên cho role của bạn. Tên của role phải là duy nhất với tài khoản của bạn. Tên không được phân biệt theo trường hợp, in hoa in thường. Ví dụ role name ADMIN cũ và tạo 1 role name mới admin sẽ không được. (Tuỳ Chọn) Với Role Description, nhập miêu tả cho role mới.  Xem lại role và sau đó chọn Create role  "
+},
+{
+	"uri": "/vi/categories/",
+	"title": "Categories",
+	"tags": [],
+	"description": "",
+	"content": ""
+},
+{
+	"uri": "/vi/tags/",
+	"title": "Tags",
+	"tags": [],
+	"description": "",
+	"content": ""
+}]
