@@ -10,6 +10,7 @@ You can use IAM roles to delegate access to your AWS resources. With IAM roles, 
 
 **Contents:**
 - [Create an AWS Role](#create-an-aws-role)
+- [Create Database Admin Role](#create-database-admin-role)
 
 #### Create an AWS Role
 
@@ -38,3 +39,8 @@ You can use IAM roles to delegate access to your AWS resources. With IAM roles, 
 
 15. Review the role and then choose **Create role**.
 
+#### Create Database Admin Role
+
+Repeat above steps to create a new **MyDBAdmin** role with the AWS managed policy **DatabaseAdministrator**.
+
+![DBAdminRole](../../../images/2/4.png?width=90pc)

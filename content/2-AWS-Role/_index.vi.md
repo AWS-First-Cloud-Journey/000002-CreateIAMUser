@@ -10,6 +10,7 @@ Bạn có thể sử dụng IAM roles để giao quyền truy cập vào các AW
 
 **Nội dung:**
 - [Tạo AWS Role](#tạo-aws-role)
+- [Tạo Database Admin Role](#tạo-database-admin-role)
 
 #### Tạo AWS Role
 
@@ -37,3 +38,9 @@ Bạn có thể sử dụng IAM roles để giao quyền truy cập vào các AW
 ![Kiểm tra thông tin Role](/images/1-account-setup/RoleReview.png?width=90pc)
 
 15. Xem lại role và sau đó chọn **Create role**
+
+#### Tạo Database Admin Role
+
+Hãy lặp lại các bước vừa làm ở trên để tạo thêm một role **MyDBAdmin** nữa với chính sách phân quyền **DatabaseAdministrator**.
+
+![DBAdminRole](../../../images/2/4.png?width=90pc)

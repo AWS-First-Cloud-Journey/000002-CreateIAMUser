@@ -9,3 +9,4 @@ chapter = false
 
 1. [Tạo tài khoản Admin và Nhóm người dùng](1-create-admin-user-and-group)
 2. [Khởi tạo AWS Role](2-aws-role)
+3. [Chuyển đổi Role](3-switch-roles)
