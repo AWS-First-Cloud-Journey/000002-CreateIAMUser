@@ -1,9 +1,11 @@
 +++
-title = "Setup AWS IAM"
+title = "Control Permission with AWS IAM"
 date = 2020
 weight = 1
 chapter = false
 +++
+
+#Control Permission with AWS IAM
 
 #### Contents
 

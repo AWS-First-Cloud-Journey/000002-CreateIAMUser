@@ -1,9 +1,11 @@
 +++
-title = "Thiết lập AWS IAM"
+title = "Quản trị quyền truy cập với IAM"
 date = 2020
 weight = 1
 chapter = false
 +++
+
+#Quản trị quyền truy cập với IAM
 
 #### Nội dung chính
 
