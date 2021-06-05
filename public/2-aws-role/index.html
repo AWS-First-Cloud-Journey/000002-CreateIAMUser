@@ -3,30 +3,30 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.69.0" />
+    <meta name="generator" content="Hugo 0.83.1" />
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Create IAM Role :: Setup AWS IAM</title>
+    <title>Tạo IAM Role :: Setup AWS IAM</title>
 
     
-    <link href="/css/nucleus.css?1615796188" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1615796188" rel="stylesheet">
-    <link href="/css/hybrid.css?1615796188" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1615796188" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1615796188" rel="stylesheet">
-    <link href="/css/auto-complete.css?1615796188" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1615796188" rel="stylesheet">
-    <link href="/css/theme.css?1615796188" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1615796188" rel="stylesheet">
+    <link href="/css/nucleus.css?1622883293" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1622883293" rel="stylesheet">
+    <link href="/css/hybrid.css?1622883293" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1622883293" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1622883293" rel="stylesheet">
+    <link href="/css/auto-complete.css?1622883293" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1622883293" rel="stylesheet">
+    <link href="/css/theme.css?1622883293" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1622883293" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1615796188" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1622883293" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1615796188"></script>
+    <script src="/js/jquery-3.3.1.min.js?1622883293"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1615796188"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1615796188"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1622883293"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1622883293"></script>
 <script type="text/javascript">
     
         var baseurl = "";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1615796188"></script>
+<script type="text/javascript" src="/js/search.js?1622883293"></script>
 
     
   </div>
@@ -82,18 +82,114 @@
  
   
     
-    <li data-nav-id="/1-create-admin-user-and-group/" title="Admin User and Group" class="dd-item 
+    <li data-nav-id="/1-create-admin-user-and-group/" title="IAM Group và IAM User" class="dd-item 
         
         
         
         ">
       <a href="/1-create-admin-user-and-group/">
-          <b>1. </b>Admin User and Group
+          <b>1. </b>IAM Group và IAM User
           
             <i class="fas fa-check read-icon"></i>
           
       </a>
       
+      
+        <ul>
+          
+          
+            
+          
+          
+          
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/1-create-admin-user-and-group/1.1-create-admin-group/" title="Tạo AdminGroup" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/1-create-admin-user-and-group/1.1-create-admin-group/">
+          <b>1.1 </b>Tạo AdminGroup
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/1-create-admin-user-and-group/1.2-create-admin-user/" title="Tạo AdminUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/1-create-admin-user-and-group/1.2-create-admin-user/">
+          <b>1.2 </b>Tạo AdminUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/1-create-admin-user-and-group/1.3-login-admin-user/" title="Đăng nhập AdminUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/1-create-admin-user-and-group/1.3-login-admin-user/">
+          <b>1.3 </b>Đăng nhập AdminUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
               
     </li>
   
@@ -108,18 +204,86 @@
  
   
     
-    <li data-nav-id="/2-aws-role/" title="Create IAM Role" class="dd-item 
-        
+    <li data-nav-id="/2-aws-role/" title="Tạo IAM Role" class="dd-item 
+        parent
         active
         
         ">
       <a href="/2-aws-role/">
-          <b>2. </b>Create IAM Role
+          <b>2. </b>Tạo IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
       </a>
       
+      
+        <ul>
+          
+          
+            
+          
+          
+          
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/2-aws-role/2.1-create-operator-user/" title="Tạo OperatorUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/2-aws-role/2.1-create-operator-user/">
+          <b>2.1 </b>Tạo OperatorUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/2-aws-role/2.2-create-admin-role/" title="Tạo Admin Role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/2-aws-role/2.2-create-admin-role/">
+          <b>2.2 </b>Tạo Admin Role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
               
     </li>
   
@@ -134,18 +298,114 @@
  
   
     
-    <li data-nav-id="/3-switch-roles/" title="Switching Roles" class="dd-item 
+    <li data-nav-id="/3-switch-roles/" title="Chuyển Role" class="dd-item 
         
         
         
         ">
       <a href="/3-switch-roles/">
-          <b>3. </b>Switching Roles
+          <b>3. </b>Chuyển Role
           
             <i class="fas fa-check read-icon"></i>
           
       </a>
       
+      
+        <ul>
+          
+          
+            
+          
+          
+          
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/3-switch-roles/3.1-allow-operatoruser/" title="Cho phép OperatorUser switch role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/3-switch-roles/3.1-allow-operatoruser/">
+          <b>3.1 </b>Cho phép OperatorUser switch role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/3-switch-roles/3.2-login-operatoruser/" title="Đăng nhập OperatorUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/3-switch-roles/3.2-login-operatoruser/">
+          <b>3.2 </b>Đăng nhập OperatorUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/3-switch-roles/3.3-switchrole/" title="Thực hiện switch role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/3-switch-roles/3.3-switchrole/">
+          <b>3.3 </b>Thực hiện switch role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
               
     </li>
   
@@ -276,7 +536,7 @@
             
           
           
-            <a href='/'>Control Permission with AWS IAM</a> > Create IAM Role
+            <a href='/'>Quản trị quyền truy cập với IAM</a> > Tạo IAM Role
           
         
           
@@ -287,15 +547,7 @@
                 
                     <div class="progress">
     <div class="wrapper">
-<nav id="TableOfContents">
-  <ul>
-    <li>
-      <ul>
-        <li></li>
-      </ul>
-    </li>
-  </ul>
-</nav>
+<nav id="TableOfContents"></nav>
     </div>
 </div>
 
@@ -311,7 +563,7 @@
           
             <h1>
               
-              Create IAM Role
+              Tạo IAM Role
             </h1>
           
 
@@ -319,42 +571,14 @@
 
 
 
-	<p>You can use IAM roles to delegate access to your AWS resources. With IAM roles, you can establish trust relationships between your trusting account and other AWS trusted accounts.</p>
-<p><strong>Contents:</strong></p>
+	<p>IAM Role là tính năng giúp việc nâng cao tính bảo mật trên AWS. Một IAM Role có thể được gán tạm thời cho các IAM User và các tài nguyên AWS trong nội bộ (internal) hoặc bên ngoài (external) tài khoản của bạn. Giả sử, khi một IAM User tiếp nhận ( assume ) một IAM Role, IAM User đó sẽ tạm thời có được những quyền hạn của IAM Role đó. Bạn nên sử dụng IAM Role khi bạn muốn cung cấp quyền truy cập ngắn hạn cho một IAM User hoặc tài nguyên AWS.</p>
+<p>Trong phần thực hành này, chúng ta sẽ tạo thêm 1 IAM User có tên là <strong>OperatorUser</strong>.</p>
+<p>Sau đó chúng ta sẽ tạo một IAM Role <strong>Admin</strong> được gán IAM Policy <strong>AdministratorAccess</strong> và cho phép <strong>OperatorUser</strong> được sử dụng role này.</p>
+<p><strong>Nội dung:</strong></p>
 <ul>
-<li><a href="#create-an-aws-role">Create an AWS Role</a></li>
-<li><a href="#create-database-admin-role">Create Database Admin Role</a></li>
+<li><a href="2.1-create-operator-user">Tạo OperatorUser</a></li>
+<li><a href="2.2-create-admin-role">Tạo Admin Role</a></li>
 </ul>
-<h4 id="create-an-aws-role">Create an AWS Role</h4>
-<ol>
-<li>Sign in to AWS Management Console and open the IAM console at <a href="https://console.aws.amazon.com/iam/"> https://console.aws.amazon.com/iam/</a>.</li>
-<li>In the navigation pane of the console, choose <strong>Roles</strong> and then choose <strong>Create role</strong>.</li>
-<li>Choose the <strong>Another AWS account</strong> role type.</li>
-<li>For <strong>Account ID</strong>, type the AWS account ID to which you want to grant access to your resources.</li>
-<li>If you are granting permissions to users from an account that you do not control, and the users will assume this role programmatically, then select <strong>Require external ID</strong>.</li>
-<li>If you want to restrict the role to users who sign in with multi-factor authentication (MFA), select <strong>Require MFA</strong>.</li>
-</ol>
-<p><img src="/images/1-account-setup/AddRole.png?width=90pc" alt="Add New Role"></p>
-<ol start="7">
-<li>Choose <strong>Next: Permissions</strong>.</li>
-<li>IAM includes a list of the AWS managed and customer managed policies in your account. Select the policy to use for the permissions policy or choose <strong>Create policy</strong> to open a new browser tab and create a new policy from scratch. For more information, see step 4 in the procedure <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_create-console.html#access_policies_create-start">Creating IAM Policies (Console)</a>.</li>
-<li>(Optional) Set a <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html">permissions boundary</a>.</li>
-</ol>
-<p><img src="/images/1-account-setup/RolePolicy.png?width=90pc" alt="Role Policy"></p>
-<ol start="10">
-<li>Choose <strong>Next: Tags</strong>.</li>
-<li>(Optional) Add metadata to the role by attaching tags as key–value pairs.</li>
-<li>Choose <strong>Next: Review</strong>.</li>
-<li>For <strong>Role name</strong>, type a name for your role. Role names must be unique within your AWS account. They are not distinguished by case.</li>
-<li>(Optional) For <strong>Role description</strong>, type a description for the new role.</li>
-</ol>
-<p><img src="/images/1-account-setup/RoleReview.png?width=90pc" alt="Role Review"></p>
-<ol start="15">
-<li>Review the role and then choose <strong>Create role</strong>.</li>
-</ol>
-<h4 id="create-database-admin-role">Create Database Admin Role</h4>
-<p>Repeat above steps to create a new <strong>MyDBAdmin</strong> role with the AWS managed policy <strong>DatabaseAdministrator</strong>.</p>
-<p><img src="../../../images/2/4.png?width=90pc" alt="DBAdminRole"></p>
 
 
 
@@ -403,8 +627,58 @@
 
                     
                     
+                        
+                    
                     
 
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
                     
             
         
@@ -420,6 +694,24 @@
 
                     
                     
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
                     
 
                     
@@ -431,8 +723,39 @@
             
                 
                     
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
                         
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
                         
+                    
+                    
+
+                    
+                        
+            
+            
+                
                     
                 
                 
@@ -441,6 +764,41 @@
                     
                     
 
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
                     
             
         
@@ -454,10 +812,10 @@
 	 
 	 
 		
-			<a class="nav nav-prev" href="/1-create-admin-user-and-group/" title="Admin User and Group"> <i class="fa fa-chevron-left"></i></a>
+			<a class="nav nav-prev" href="/1-create-admin-user-and-group/1.3-login-admin-user/" title="Đăng nhập AdminUser"> <i class="fa fa-chevron-left"></i></a>
 		
 		
-			<a class="nav nav-next" href="/3-switch-roles/" title="Switching Roles" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+			<a class="nav nav-next" href="/2-aws-role/2.1-create-operator-user/" title="Tạo OperatorUser" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
 		
 	
     </div>
@@ -467,19 +825,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1615796188"></script>
-    <script src="/js/perfect-scrollbar.min.js?1615796188"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1615796188"></script>
-    <script src="/js/jquery.sticky.js?1615796188"></script>
-    <script src="/js/featherlight.min.js?1615796188"></script>
-    <script src="/js/highlight.pack.js?1615796188"></script>
+    <script src="/js/clipboard.min.js?1622883293"></script>
+    <script src="/js/perfect-scrollbar.min.js?1622883293"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1622883293"></script>
+    <script src="/js/jquery.sticky.js?1622883293"></script>
+    <script src="/js/featherlight.min.js?1622883293"></script>
+    <script src="/js/highlight.pack.js?1622883293"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1615796188"></script>
-    <script src="/js/learn.js?1615796188"></script>
-    <script src="/js/hugo-learn.js?1615796188"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1622883293"></script>
+    <script src="/js/learn.js?1622883293"></script>
+    <script src="/js/hugo-learn.js?1622883293"></script>
 
-    <link href="/mermaid/mermaid.css?1615796188" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1615796188"></script>
+    <link href="/mermaid/mermaid.css?1622883293" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1622883293"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

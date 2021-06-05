@@ -3,30 +3,30 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.69.0" />
+    <meta name="generator" content="Hugo 0.83.1" />
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Control Permission with AWS IAM :: Setup AWS IAM</title>
+    <title>Quản trị quyền truy cập với IAM :: Setup AWS IAM</title>
 
     
-    <link href="/css/nucleus.css?1615796188" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1615796188" rel="stylesheet">
-    <link href="/css/hybrid.css?1615796188" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1615796188" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1615796188" rel="stylesheet">
-    <link href="/css/auto-complete.css?1615796188" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1615796188" rel="stylesheet">
-    <link href="/css/theme.css?1615796188" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1615796188" rel="stylesheet">
+    <link href="/css/nucleus.css?1622883293" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1622883293" rel="stylesheet">
+    <link href="/css/hybrid.css?1622883293" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1622883293" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1622883293" rel="stylesheet">
+    <link href="/css/auto-complete.css?1622883293" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1622883293" rel="stylesheet">
+    <link href="/css/theme.css?1622883293" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1622883293" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1615796188" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1622883293" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1615796188"></script>
+    <script src="/js/jquery-3.3.1.min.js?1622883293"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1615796188"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1615796188"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1622883293"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1622883293"></script>
 <script type="text/javascript">
     
         var baseurl = "";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1615796188"></script>
+<script type="text/javascript" src="/js/search.js?1622883293"></script>
 
     
   </div>
@@ -82,18 +82,114 @@
  
   
     
-    <li data-nav-id="/1-create-admin-user-and-group/" title="Admin User and Group" class="dd-item 
+    <li data-nav-id="/1-create-admin-user-and-group/" title="IAM Group và IAM User" class="dd-item 
         
         
         
         ">
       <a href="/1-create-admin-user-and-group/">
-          <b>1. </b>Admin User and Group
+          <b>1. </b>IAM Group và IAM User
           
             <i class="fas fa-check read-icon"></i>
           
       </a>
       
+      
+        <ul>
+          
+          
+            
+          
+          
+          
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/1-create-admin-user-and-group/1.1-create-admin-group/" title="Tạo AdminGroup" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/1-create-admin-user-and-group/1.1-create-admin-group/">
+          <b>1.1 </b>Tạo AdminGroup
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/1-create-admin-user-and-group/1.2-create-admin-user/" title="Tạo AdminUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/1-create-admin-user-and-group/1.2-create-admin-user/">
+          <b>1.2 </b>Tạo AdminUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/1-create-admin-user-and-group/1.3-login-admin-user/" title="Đăng nhập AdminUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/1-create-admin-user-and-group/1.3-login-admin-user/">
+          <b>1.3 </b>Đăng nhập AdminUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
               
     </li>
   
@@ -108,18 +204,86 @@
  
   
     
-    <li data-nav-id="/2-aws-role/" title="Create IAM Role" class="dd-item 
+    <li data-nav-id="/2-aws-role/" title="Tạo IAM Role" class="dd-item 
         
         
         
         ">
       <a href="/2-aws-role/">
-          <b>2. </b>Create IAM Role
+          <b>2. </b>Tạo IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
       </a>
       
+      
+        <ul>
+          
+          
+            
+          
+          
+          
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/2-aws-role/2.1-create-operator-user/" title="Tạo OperatorUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/2-aws-role/2.1-create-operator-user/">
+          <b>2.1 </b>Tạo OperatorUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/2-aws-role/2.2-create-admin-role/" title="Tạo Admin Role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/2-aws-role/2.2-create-admin-role/">
+          <b>2.2 </b>Tạo Admin Role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
               
     </li>
   
@@ -134,18 +298,114 @@
  
   
     
-    <li data-nav-id="/3-switch-roles/" title="Switching Roles" class="dd-item 
+    <li data-nav-id="/3-switch-roles/" title="Chuyển Role" class="dd-item 
         
         
         
         ">
       <a href="/3-switch-roles/">
-          <b>3. </b>Switching Roles
+          <b>3. </b>Chuyển Role
           
             <i class="fas fa-check read-icon"></i>
           
       </a>
       
+      
+        <ul>
+          
+          
+            
+          
+          
+          
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/3-switch-roles/3.1-allow-operatoruser/" title="Cho phép OperatorUser switch role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/3-switch-roles/3.1-allow-operatoruser/">
+          <b>3.1 </b>Cho phép OperatorUser switch role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/3-switch-roles/3.2-login-operatoruser/" title="Đăng nhập OperatorUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/3-switch-roles/3.2-login-operatoruser/">
+          <b>3.2 </b>Đăng nhập OperatorUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/3-switch-roles/3.3-switchrole/" title="Thực hiện switch role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/3-switch-roles/3.3-switchrole/">
+          <b>3.3 </b>Thực hiện switch role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
               
     </li>
   
@@ -267,12 +527,34 @@
 </span>
 
  
-<h1 id="control-permission-with-aws-iam">Control Permission with AWS IAM</h1>
-<h4 id="contents">Contents</h4>
+<h1 id="quản-trị-quyền-truy-cập-với-iam">Quản trị quyền truy cập với IAM</h1>
+<h4 id="tổng-quan">Tổng quan</h4>
+<p>Trong bài lab này, bạn sẽ cải thiện khả năng quản trị quyền truy cập của tài khoản AWS của bạn với dịch vụ AWS Identity Access Management, thường được viết tắt là IAM.</p>
+<p>Bạn sẽ tạo IAM Group, gán quyền Admin (thông qua IAM Policy) sau đó thêm một IAM User vào group đó để user đó cũng có quyền Admin.</p>
+<p>Để thắt chặt vấn đề bảo mật hơn, bước tiếp theo bạn sẽ không sử dụng quyền admin trực tiếp nữa mà sẽ sử dụng IAM Role để có thể trao quyền truy cập admin tạm thời cho một IAM User.</p>
+<h4 id="aws-identity-and-access-management-iam">AWS Identity and Access Management (IAM)</h4>
+<p><strong>IAM</strong> là một công cụ trong AWS cho phép bạn kiểm soát truy cập tới các tài nguyển AWS của bạn một cách an toàn. Bạn có thể sử IAM để kiểm soát công tác <strong>xác thực</strong> (authentication) trong quá trình đăng nhập và công tác <strong>ủy quyền</strong> (authorization) trong quá trình sử dụng tài nguyên.</p>
+<h4 id="iam-group">IAM Group</h4>
+<p><strong>IAM Group</strong> là một tính năng hỗ trợ việc quản lý người dùng (<em>IAM User</em>). Một IAM Group có thể chứa nhiều IAM User. Các IAM User ở trong một IAM Group đều hưởng chung quyền mà IAM Group đó được gán.</p>
+<h4 id="iam-user">IAM User</h4>
+<p><strong>IAM User</strong> là một người dùng nằm trong AWS Account. Khi bạn đăng nhập vào AWS, bạn sẽ phải đăng nhập dưới danh nghĩa của một IAM User. Nếu bạn mới đăng nhập vào AWS lần đầu tiên, bạn sẽ đăng nhập dưới danh nghĩa của <em>root user</em> (tạm dịch là người dùng gốc). Ngoài root user ra, bạn có thể tạo ra nhiều IAM User khác để cho phép người khác truy cập vào tài nguyên AWS trong tài khoản AWS của bạn.</p>
+<h4 id="iam-policy">IAM Policy</h4>
+<p><strong>IAM Policy</strong> cấp quyền cho phép bạn truy cập các tài nguyên trong AWS account của bạn. IAM Policy có thể gán cho IAM Group, IAM User và IAM Role.
+<img src="/images/architecture/groupuser.png?width=60pc" alt="GroupandUser"></p>
+<h4 id="iam-role">IAM Role</h4>
+<p><strong>IAM Role</strong> là tính năng giúp việc nâng cao tính bảo mật trên AWS. Một IAM Role có thể được gán tạm thời cho các IAM User và các tài nguyên AWS trong nội bộ (internal) hoặc bên ngoài (external) tài khoản của bạn. Giả sử, khi một IAM User tiếp nhận ( assume ) một IAM Role, IAM User đó sẽ <strong>tạm thời</strong> có được những quyền hạn của IAM Role đó. Bạn nên sử dụng IAM Role khi bạn muốn cung cấp quyền truy cập <strong>ngắn hạn</strong> cho một IAM User hoặc tài nguyên AWS.</p>
+<p>Để một IAM User có thể tiếp nhận (assume) IAM Role, thì bản thân IAM Role cần cho phép User thực hiện thao tác tiếp nhận (trust policy).</p>
+<p>Một đậc điểm quan trọng là IAM Role không có thông tin chứng thực (credentials) nên bạn sẽ không đăng nhập trực tiếp vào tài khoản AWS bằng IAM Role.</p>
+<p><img src="/images/architecture/roleuser.png?width=60pc" alt="GroupandUser"></p>
+
+<div class="notices info" ><p>Trong thực tế, một trong các phương pháp thực hành bảo mật là hạn chế cấp những quyền hạn gây ảnh hưởng trực tiếp tới hệ thống cho IAM User. IAM User sẽ phải chuyển vai trò ( switch role ) để có thể thực hiện những tác vụ quan trọng.</p>
+</div>
+
+<h4 id="nội-dung-chính">Nội dung chính</h4>
 <ol>
-<li><a href="1-create-admin-user-and-group">Create Admin User And Group</a></li>
-<li><a href="2-aws-role">Create AWS Role</a></li>
-<li><a href="3-switch-roles">Switch between Roles</a></li>
+<li><a href="1-create-admin-user-and-group/">IAM User và IAM Group</a></li>
+<li><a href="2-aws-role/">IAM Role</a></li>
+<li><a href="3-switch-roles/">Chuyển đổi Role</a></li>
 </ol>
 	
   
@@ -315,11 +597,76 @@
 
                     
                     
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
                     
 
                     
             
         
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
                     
                         
             
@@ -355,6 +702,75 @@
                     
             
         
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+            
+        
         
         
 
@@ -363,7 +779,7 @@
 	 
 		
 		
-			<a class="nav nav-next" href="/1-create-admin-user-and-group/" title="Admin User and Group" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+			<a class="nav nav-next" href="/1-create-admin-user-and-group/" title="IAM Group và IAM User" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
 		
 	
     </div>
@@ -373,19 +789,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1615796188"></script>
-    <script src="/js/perfect-scrollbar.min.js?1615796188"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1615796188"></script>
-    <script src="/js/jquery.sticky.js?1615796188"></script>
-    <script src="/js/featherlight.min.js?1615796188"></script>
-    <script src="/js/highlight.pack.js?1615796188"></script>
+    <script src="/js/clipboard.min.js?1622883293"></script>
+    <script src="/js/perfect-scrollbar.min.js?1622883293"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1622883293"></script>
+    <script src="/js/jquery.sticky.js?1622883293"></script>
+    <script src="/js/featherlight.min.js?1622883293"></script>
+    <script src="/js/highlight.pack.js?1622883293"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1615796188"></script>
-    <script src="/js/learn.js?1615796188"></script>
-    <script src="/js/hugo-learn.js?1615796188"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1622883293"></script>
+    <script src="/js/learn.js?1622883293"></script>
+    <script src="/js/hugo-learn.js?1622883293"></script>
 
-    <link href="/mermaid/mermaid.css?1615796188" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1615796188"></script>
+    <link href="/mermaid/mermaid.css?1622883293" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1622883293"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
