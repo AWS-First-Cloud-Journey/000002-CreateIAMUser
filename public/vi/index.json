@@ -11,7 +11,7 @@
 	"title": "Tạo AdminGroup",
 	"tags": [],
 	"description": "",
-	"content": "Tạo Admin Group  Đăng nhập vào Bảng điều khiển ở trang AWS Web Service page Nhấn vào tên tài khoản ở góc trên bên phải và chọn My Security Credentials  Ở thanh bên trái, chọn User Groups sau đó chọn Create Group Dưới mục Name the group, nhập tên Group (Ví dụ: AdminGroup) và cuộn chuột xuống dưới  Ở phần Attach permissions policies, gõ AdministratorAccesss vào thanh tìm kiếm và nhấn chọn nó. Cuối cùng, chọn Create Group.  "
+	"content": "Tạo Admin Group  Đăng nhập vào Bảng điều khiển ở trang AWS Web Service page Nhấn vào tên tài khoản ở góc trên bên phải và chọn My Security Credentials  Trong trường hợp không thấy menu My Security Credentials, bạn có thể click vào biểu tượng tìm kiếm và điền IAM.\nSau đó click vào dịch vụ IAM để truy cập vào giao diện quản lý dịch vụ IAM.\n\rỞ thanh bên trái, chọn User Groups sau đó chọn Create Group Dưới mục Name the group, nhập tên Group (Ví dụ: AdminGroup) và cuộn chuột xuống dưới  Ở phần Attach permissions policies, gõ AdministratorAccesss vào thanh tìm kiếm và nhấn chọn nó. Cuối cùng, chọn Create Group.  "
 },
 {
 	"uri": "/vi/2-aws-role/2.1-create-operator-user/",

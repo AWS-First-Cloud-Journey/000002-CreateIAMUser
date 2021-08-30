@@ -13,6 +13,13 @@ pre = "<b>1.1 </b>"
 
 ![Image](/images/1-account-setup/MySecurity.png?width=15pc)
 
+{{%notice tip%}}
+Trong trường hợp không thấy menu **My Security Credentials**, bạn có thể click vào biểu tượng tìm kiếm và điền **IAM**. \
+Sau đó click vào dịch vụ IAM để truy cập vào giao diện quản lý dịch vụ IAM.
+{{%/notice%}}
+
+![Image](/images/1-account-setup/iam.png?width=90pc)
+
 3.	Ở thanh bên trái, chọn **User Groups** sau đó chọn **Create Group**
 4.	Dưới mục **Name the group**, nhập tên Group (Ví dụ: *AdminGroup*) và cuộn chuột xuống dưới
 
