@@ -1,0 +1,23 @@
++++
+title = "Login Admin User"
+date = 2022
+weight = 2
+chapter = false
+pre = "<b>2.3 </b>"
++++
+
+#### Login to AdminUser
+
+1. Return to the IAM service, and select **Users** in the left sidebar.
+2. Click on the name of the IAM User you just selected.
+3. In the **Summary** section, select the **Security credentials** tab. Look at the line **Summary: Console sign-in link** and copy the link next to it. This is the link you use to log in to the IAM User.
+![Image](/images/1-account-setup/AccessLink.png?width=90pc)
+4. Open an incognito tab of the browser you are using and paste the link into the search bar.
+![Image](/images/1-account-setup/SignInIAMUser.png?width=90pc)
+{{% notice info %}}
+Incognito tab login allows you to log in to AWS with an IAM User without having to log out of the root user in the main tab.
+{{% /notice %}}
+
+5. Enter the correct IAM User name and password that you entered in the **create IAM User** section above. Click **sign in**.
+6. Congratulations, you have successfully accessed your account as an IAM User **AdminUser**.
+7. Next step, we will switch to using IAM Role to improve the security of your account.
