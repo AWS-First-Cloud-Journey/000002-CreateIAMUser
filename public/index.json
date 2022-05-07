@@ -106,7 +106,7 @@
 },
 {
 	"uri": "/4-switch-roles/",
-	"title": "Transfer Role",
+	"title": "Switch Role",
 	"tags": [],
 	"description": "",
 	"content": "In this section, you will switch into the IAM Role you created in the previous section through your AWS account.\nContent  Allow OperatorUser switch role Login to IAM User OperatorUser Perform switch role  "
