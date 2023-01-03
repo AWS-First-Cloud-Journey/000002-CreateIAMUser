@@ -13,10 +13,11 @@ pre : " <b> 4.2 </b> "
 ![AWS IAM](/images/7/0001.png?featherlight=false&width=90pc)
 
 2. Open another browser window and copy the link into the browser, fill in **IAM user name** and **Password** information.
-
+   
+	Click **Sign in**.
 
 ![AWS IAM](/images/7/0002.png?featherlight=false&width=90pc)
 
-3. Click **Sign in** to log in.
+3. If you access the IAM service console, you will see the notification shown in the following image
 
 ![AWS IAM](/images/7/0003.png?featherlight=false&width=90pc)

@@ -18,7 +18,7 @@ home = [ "HTML", "RSS", "JSON"]
   
 [Languages]
 [Languages.en]
-title = "Work with Amazon VPC"
+title = "Work with AWS IAM"
 weight = 1
 languageName = "English"
 
@@ -29,7 +29,7 @@ url = "https://www.facebook.com/groups/awsstudygroupfcj/"
 weight = 20
 
 [Languages.vi]
-title = "Làm việc với Amazon VPC"
+title = "Làm việc với AWS IAM"
 weight = 2
 languageName = "Tiếng Việt"
 

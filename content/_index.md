@@ -5,7 +5,7 @@ weight : 1
 chapter : false
 ---
 
-# Administration of access rights with AWS Identity and Access Management (IAM)
+# Administration of access rights with AWS IAM (Identity and Access Management )
 
 #### Overview
 In this lab, you will improve the access management of your AWS account with the AWS Identity Access Management service, commonly abbreviated as IAM.

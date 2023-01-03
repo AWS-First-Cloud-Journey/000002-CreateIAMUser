@@ -4,21 +4,21 @@
 	"title": "Administering access rights with IAM",
 	"tags": [],
 	"description": "",
-	"content": "Administration of access rights with AWS Identity and Access Management (IAM) Overview In this lab, you will improve the access management of your AWS account with the AWS Identity Access Management service, commonly abbreviated as IAM.\nYou will create an IAM Group, assign Admin rights (via IAM Policy) then add an IAM User to that group so that user also has Admin rights.\nTo tighten the security issue, the next step you will not use direct admin rights anymore, but will use the IAM Role to be able to give temporary admin access to an IAM User.\nContent  IAM User and IAM Group IAM Role Switch Roles  "
+	"content": "Administration of access rights with AWS IAM (Identity and Access Management ) Overview In this lab, you will improve the access management of your AWS account with the AWS Identity Access Management service, commonly abbreviated as IAM.\nYou will create an IAM Group, assign Admin rights (via IAM Policy) then add an IAM User to that group so that user also has Admin rights.\nTo tighten the security issue, the next step you will not use direct admin rights anymore, but will use the IAM Role to be able to give temporary admin access to an IAM User.\nContent  IAM User and IAM Group IAM Role Switch Roles  "
 },
 {
 	"uri": "/4-switch-roles/4.1-allow-operatoruser/",
 	"title": "Allow OperatorUser switch role",
 	"tags": [],
 	"description": "",
-	"content": "Allow OperatorUser to switch role When we create OperatorUser there are absolutely no permissions.\nFor OperatorUser to be able to assume the AdminRole role, we will need to give OperatorUser permission to take over the role.\n\r After creating the IAM Role AdminRole and IAM User OperatorUser, return to the main interface of the IAM service.  Click Users. Click OperatorUser.    Click Add Inline Policy.  The inline policy is permission assigned directly to the IAM User and will not be reused for another IAM User.\n\rClick on the \u0026ldquo;JSON\u0026rdquo; tab.  Fill in the policy content below, remember to replace with the account ID you are using, and create the AdminRole role. This policy allows the IAM User to assume the AdminRole role located in the account ID you specify.    {\r\u0026#34;Version\u0026#34;: \u0026#34;2012-10-17\u0026#34;,\r\u0026#34;Statement\u0026#34;: {\r\u0026#34;Effect\u0026#34;: \u0026#34;Allow\u0026#34;,\r\u0026#34;Action\u0026#34;: \u0026#34;sts:AssumeRole\u0026#34;,\r\u0026#34;Resource\u0026#34;: \u0026#34;arn:aws:iam::\u0026lt;ACCOUNTID\u0026gt;:role/AdminRole\u0026#34;\r}\r}  Click Review Policy.  Name the inline policy AllowSwitchAdminPolicy.  Click Create Policy.    "
+	"content": "Allow OperatorUser to switch role When we create OperatorUser there are absolutely no permissions.\nFor OperatorUser to be able to assume the AdminRole role, we will need to give OperatorUser permission to take over the role.\n\r After creating the IAM Role AdminRole and IAM User OperatorUser, return to the main interface of the IAM service.  Click Users. Click OperatorUser.    Click Add inline policy.  The inline policy is permission assigned directly to the IAM User and will not be reused for another IAM User.\n\rClick on the JSON tab.  Fill in the policy content below, remember to replace with the account ID you are using, and created the AdminRole role before. This policy allows the IAM User to assume the AdminRole role located in the account ID you specify. Click Review Policy.    { \u0026#34;Version\u0026#34;: \u0026#34;2012-10-17\u0026#34;, \u0026#34;Statement\u0026#34;: { \u0026#34;Effect\u0026#34;: \u0026#34;Allow\u0026#34;, \u0026#34;Action\u0026#34;: \u0026#34;sts:AssumeRole\u0026#34;, \u0026#34;Resource\u0026#34;: \u0026#34;arn:aws:iam::\u0026lt;ACCOUNTID\u0026gt;:role/AdminRole\u0026#34; } }  Name the inline policy AllowSwitchAdminPolicy.\nClick Create Policy.\n  "
 },
 {
 	"uri": "/2-create-admin-user-and-group/2.1-create-admin-group/",
 	"title": "Create Admin Group",
 	"tags": [],
 	"description": "",
-	"content": "Create Admin Group   Login to Dashboard at AWS Web Service page\n  Click on the account name in the upper right corner and select My Security Credentials\n  In case you do not see the My Security Credentials menu, you can click on the search icon and enter IAM. Then click on the IAM service to access the IAM service management interface.\n\rIn the left sidebar, select User Groups then select Create Group  Under Name the group, enter a Group name (Example: AdminGroup) and scroll down.  In the Attach permissions policies section, type AdministratorAccesss in the search bar and click it. Finally, select Create Group.  Finish creating an admin group.  "
+	"content": "Create Admin Group   Login to Dashboard at AWS Web Service page\n  Click on the account name in the upper right corner and select Security Credentials\n  In case you do not see the Security Credentials menu, you can click on the search icon and enter IAM. Then click on the IAM service to access the IAM service management interface.\n\rIn the left sidebar, select User Groups then select Create Group  Under Name the group, enter a Group name (Example: AdminGroup) and scroll down.  In the Attach permissions policies section, type AdministratorAccesss in the search bar and enter. From the list that appears, you select AdministratorAccesss. Finally, select Create Group.  Finish creating an admin group.  "
 },
 {
 	"uri": "/3-aws-role/3.1-create-operator-user/",
@@ -35,6 +35,13 @@
 	"content": "Introduce AWS Identity and Access Management (IAM) is a tool within AWS that allows you to securely control access to your AWS resources. You can use IAM to control authentication during login and authorization during resource usage.\nIn this section, we will walk through the basics of AWS Identity and Access Management services such as IAM Group, IAM User, IAM Policy, and an IAM Role.\nContent  IAM Group and IAM User IAM Policy IAM Role  "
 },
 {
+	"uri": "/3-aws-role/3.1-create-admin-role/",
+	"title": "Create Admin Role",
+	"tags": [],
+	"description": "",
+	"content": "Create Admin Role   Access the management interface of the IAM service.\n  In the left sidebar, select Roles and then select Create role.\n  Click AWS account to create a role to be used in your existing account or any other AWS accounts.  Click Another AWS account   With Account ID, enter the AWS account ID of the current account you are using. (To see your account ID, click on your account name in the upper right corner.) Select Next.   Type AdministratorAccess in the search bar, enter and tick AdministratorAccess.\nThus, you have allowed this IAM Role to have Admin access to your main account\u0026rsquo;s AWS resources.\nSelect Next.\n  For Role name, enter a name for the role, example AdminRole.  The role name must be unique to your AWS account. Names are not case-sensitive.\nFor example, the old role name ADMINUSER and creating a new role name adminuser will not work.\n\rSelect Create role.  Complete role creation.  View detailed information about the role.  "
+},
+{
 	"uri": "/3-aws-role/3.2-create-admin-role/",
 	"title": "Create Admin Role",
 	"tags": [],
@@ -46,7 +53,14 @@
 	"title": "Create Admin User",
 	"tags": [],
 	"description": "",
-	"content": "Create Admin User  In the left sidebar, select Users then select Add User  Enter the User name (Example: AdminUser).  Click AWS Management Console access. Click Programmatic Access. Click Custom password and then type a password of your choice (note: you must remember this password for future logins). Uncheck the item User must create a new password\u0026hellip;. Click Next:Permissions.    By selecting AWS Management Console access, you have just authorized the IAM User to access AWS through the AWS web console.\nRemoving the User must create a new password\u0026hellip; entry allows the first user to log in to the IAM User without having to create a new password.\n\rClick the Add user to group tab and click the AdminGroup that we created earlier.   Click Next:Tags\n Tags are optional to organize, track, or control user access, so you can add tags or not.    Click Next:Review.\n  Check the information and select Create user  Complete user creation. You can download.csv to store the Access key.  Create admin user successfully.  Check user details.  After creating a user, you will see a dialog box to download the access key and secret key information. This is the information used to perform Programmatic access to AWS resources through the AWS CLI and AWS SDK. We will not be using it for the time being.\n\r"
+	"content": "Create Admin User  In the left sidebar, select Users then select Add User  Step 1: Details  Enter the User name, example AdminUser.   Click Access key - Programmatic Access. Click Password - AWS Management Console access. Click Custom password and then type a strong password of your choice (note: you must remember this password for future logins). Uncheck the item User must create a new password\u0026hellip;. Click Next: Permissions.    By selecting AWS Management Console access, you have just authorized the IAM User to access AWS through the AWS web console.\nRemoving the User must create a new password\u0026hellip; entry allows the first user to log in to the IAM User without having to create a new password.\n\rStep 2: Permissions  Click the Add user to group Select the AdminGroup that we created earlier. Click Next: Tags     Step 3: Tags\n Tags are optional to organize, track, or control user access, so you can add tags or not. Click Next: Review.    Step 4: Review\n Check the information Click Create user    Complete user creation. You can download.csv to store the Access key.  Create admin user successfully.  Check user details.  After creating a user, you will see a dialog box to download the access key and secret key information. This is the information used to perform Programmatic access to AWS resources through the AWS CLI and AWS SDK. We will not be using it for the time being.\n\r"
+},
+{
+	"uri": "/2-create-admin-user-and-group/",
+	"title": "Create IAM Group and IAM User",
+	"tags": [],
+	"description": "",
+	"content": "Create IAM Group and IAM User In this section, you will create an IAM Group, assign Admin rights, and then add an IAM User to that Group. Finally, you will log in to the IAM User with the Admin rights you created.\nRemember how to log in to this IAM User as you will use it for future labs.\nContent  Create Admin Group Create Admin User Login to AWS account with AdminUser  "
 },
 {
 	"uri": "/1-introduction/1.1-group-user/",
@@ -54,13 +68,6 @@
 	"tags": [],
 	"description": "",
 	"content": "IAM Group IAM Group is a feature that supports user management (IAM User). An IAM Group can contain multiple IAM Users. IAM Users in an IAM Group all enjoy the same rights to which that IAM Group is assigned.\nIAM User IAM User is a user located in an AWS Account. When you sign in to AWS, you will be logged in as an IAM User. If you\u0026rsquo;re logging into AWS for the first time, you\u0026rsquo;ll be logging in as a root user. In addition to the root user, you can create multiple other IAM Users to allow others to access the AWS resources in your AWS account.\n"
-},
-{
-	"uri": "/2-create-admin-user-and-group/",
-	"title": "IAM Group and IAM User",
-	"tags": [],
-	"description": "",
-	"content": "IAM Group and IAM User In this section, you will create an IAM Group, assign Admin rights, and then add an IAM User to that Group. Finally, you will log in to the IAM User with the Admin rights you created. Remember how to log in to this IAM User as you will use it for future labs.\nContent  Create Admin Group Create Admin User Login to AWS account with AdminUser  "
 },
 {
 	"uri": "/1-introduction/1.2-iam-policy/",
@@ -74,21 +81,21 @@
 	"title": "Login OperatorUser",
 	"tags": [],
 	"description": "",
-	"content": "Login user OperatorUser  After the Policy has been created. Click on the Security credentials tab.  Copy the path to login to the AWS account with user OperatorUser.    Open another browser window and copy the link into the browser, fill in IAM user name and Password information.  Click Sign in to log in.  "
+	"content": "Login user OperatorUser  After the Policy has been created. Click on the Security credentials tab.  Copy the path to login to the AWS account with user OperatorUser.     Open another browser window and copy the link into the browser, fill in IAM user name and Password information.\nClick Sign in.\n  If you access the IAM service console, you will see the notification shown in the following image  "
 },
 {
 	"uri": "/3-aws-role/",
-	"title": "Create IAM Role",
+	"title": "Create IAM Role and IAM User",
 	"tags": [],
 	"description": "",
-	"content": "IAM Role is a feature that helps improve security on AWS. An IAM Role can be temporarily assigned to IAM Users and AWS resources either internally or externally to your account. Suppose, when an IAM User assumes an IAM Role, that IAM User will temporarily acquire the rights of that IAM Role. You should use the IAM Role when you want to provide short-term access to an IAM User or AWS resource.\nIn this practice, we will create one more IAM User named OperatorUser.\nWe will then create an IAM Role Admin assigned IAM Policy AdministratorAccess and allow OperatorUser to use this role.\nContent  Create OperatorUser Create Admin Role  IAM Role is a feature that helps improve security on AWS. An IAM Role can be temporarily assigned to IAM Users and AWS resources either internally or externally to your account. Suppose, when an IAM User assumes an IAM Role, that IAM User will temporarily acquire the rights of that IAM Role. You should use the IAM Role when you want to provide short-term access to an IAM User or AWS resource.\nIn this practice, we will create one more IAM User named OperatorUser.\nWe will then create an IAM Role Admin assigned IAM Policy AdministratorAccess and allow OperatorUser to use this role.\nNội dung  Create OperatorUser Create Admin Role  "
+	"content": "IAM Role is a feature that helps improve security on AWS. An IAM Role can be temporarily assigned to IAM Users and AWS resources either internally or externally to your account. Suppose, when an IAM User assumes an IAM Role, that IAM User will temporarily acquire the rights of that IAM Role.\nYou should use the IAM Role when you want to provide short-term access to an IAM User or AWS resource.\nIn this practice, we will:\n Create an IAM Role Admin assigned IAM Policy AdministratorAccess; Create one more IAM User named OperatorUser; and allow OperatorUser to use this role.  Content  Create Admin Role Create OperatorUser  "
 },
 {
-	"uri": "/4-switch-roles/4.3-switchrole/",
-	"title": "IAM Group and IAM User",
+	"uri": "/3-aws-role/3.2-create-operator-user/",
+	"title": "Create OperatorUser",
 	"tags": [],
 	"description": "",
-	"content": "Implement switch role  After successful login. Click on the user name OperatorUser in the upper right corner menu.  Click Switch Roles    Click Switch Role.  At the Switch Role page:  Account: enter the Account ID we are using Role: enter the name of the role you created earlier AdminRole Color: set the color for the account to distinguish the account Click Switch Role.    After a successful role switch you can see the name has changed to AdminRole. You can also return to OperatorUser by clicking Back to OperatorUser.\nYou now have the AdministratorAccess permission that we assigned to the Admin Role.  Congratulations on completing the lab, through this lab you have learned:  How to create IAM Group, User, and Role. How to assign a policy. How to assign an inline policy. (assign to OperatorUser ) How to log in using IAM User. How to implement switch role.    "
+	"content": "Create OperatorUser   Using the AdminUser account you signed in to in the previous step.\nGo to the AWS Management Console and type IAM in the search bar.\nThen click on the search result IAM. You can search for any AWS service by typing keywords in the search bar\n\r  In the left navigation bar, select Users then select Add Users   Enter User name OperatorUser.\n Select Access key - Programmatic access Select Password - AWS Management Console access. Click Custom password and then type a strong password of your choice (note: you must remember this password for future logins). Uncheck the item User must create a new password\u0026hellip;. Click Next: Permissions.    You are about to create a user without any permissions. This user will not be able to perform any tasks on your AWS account.\n\rClick Next:Tags  Click Next:Review.  Check user details. Then select Create User.  Finish creating the OperatorUser.  "
 },
 {
 	"uri": "/1-introduction/1.3-iam-role/",
@@ -102,7 +109,14 @@
 	"title": "Login Admin User",
 	"tags": [],
 	"description": "",
-	"content": "Login to AdminUser  Return to the IAM service, and select Users in the left sidebar. Click on the name of the IAM User you just selected. In the Summary section, select the Security credentials tab. Look at the line Summary: Console sign-in link and copy the link next to it. This is the link you use to log in to the IAM User.  Open an incognito tab of the browser you are using and paste the link into the search bar.  Incognito tab login allows you to log in to AWS with an IAM User without having to log out of the root user in the main tab.\n\rEnter the correct IAM User name and password that you entered in the create IAM User section above. Click sign in.  Congratulations, you have successfully accessed your account as an IAM User AdminUser.  In The next step, we will switch to using IAM Role to improve the security of your account.  "
+	"content": "Login to AdminUser  Return to the IAM service, and select Users in the left sidebar. Click on the name of the IAM User you just selected. In the Summary section, select the Security credentials tab. Look at the line Summary: Console sign-in link and copy the link next to it. This is the link you use to log in to the IAM User.  Open an incognito tab of the browser you are using and paste the link into the search bar. Enter.  The incognito tab login allows you to log in to AWS with an IAM User without having to log out of the root user in the main tab.\n\rEnter the correct IAM User name and password that you entered in the create IAM User section above. Click sign in.  Congratulations, you have successfully accessed your account as an IAM User AdminUser.  In The next step, we will switch to using IAM Role to improve the security of your account.  "
+},
+{
+	"uri": "/4-switch-roles/4.3-switchrole/",
+	"title": "Switch role",
+	"tags": [],
+	"description": "",
+	"content": "Implement switch role  After successful login, you click on the user name OperatorUser in the upper right corner menu.  Click Switch Roles    Click Switch Role.  At the Switch Role page:  Account: enter the Account ID we are using Role: enter the name of the role you created earlier AdminRole Color: set the color for the account to distinguish the account Click Switch Role.     After a successful role switch you can see the name has changed to AdminRole. You can also return to OperatorUser by clicking Switch back.\nYou now have the AdministratorAccess permission that we assigned to the Admin Role.\n   Congratulations on completing the lab.\nThrough this lab you have learned:\n How to create IAM Group, User, and Role. How to assign a policy. How to assign an inline policy (assign to OperatorUser). How to log in using IAM User. How to implement switch role.    "
 },
 {
 	"uri": "/4-switch-roles/",
@@ -117,6 +131,13 @@
 	"tags": [],
 	"description": "",
 	"content": "Clean up resources   Access the IAM interface\n Select Users Select the user related to the lab. Select Delete    Confirm user deletion.   Access IAM interface\n Select User groups Select the group related to the lab Select Delete    Confirm group deletion.  "
+},
+{
+	"uri": "/3.1-create-operator-user/",
+	"title": "",
+	"tags": [],
+	"description": "",
+	"content": ""
 },
 {
 	"uri": "/categories/",

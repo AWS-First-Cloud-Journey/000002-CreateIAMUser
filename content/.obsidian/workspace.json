@@ -1,0 +1,162 @@
+{
+  "main": {
+    "id": "629b0dfd9b332af6",
+    "type": "split",
+    "children": [
+      {
+        "id": "e49f3c2a6064f83d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f663bdecaf9187f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3-AWS-Role/3.2-create-operator-user/_index.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8727584f595cf6dc",
+    "type": "split",
+    "children": [
+      {
+        "id": "0cc091eef49d7b0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5f2ddbb05b83569d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "627cd1d0b2c0c72f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "c2e3a715859ac3dc",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9dafdfdd02c45574",
+    "type": "split",
+    "children": [
+      {
+        "id": "c6f68e22864792a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a5b351a35a95b320",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "3-AWS-Role/3.2-create-operator-user/_index.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "6458aa96a2bb5671",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "3-AWS-Role/3.2-create-operator-user/_index.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "1e55f361cd5faccf",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "45abf48c223a6c0e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "3-AWS-Role/3.2-create-operator-user/_index.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "8f663bdecaf9187f",
+  "lastOpenFiles": [
+    "3-AWS-Role/3.2-create-operator-user/_index.vi.md",
+    "3-AWS-Role/3.2-create-operator-user/_index.md",
+    "3-AWS-Role/3.1-create-admin-role/_index.vi.md",
+    "3-AWS-Role/3.1-create-admin-role/_index.md",
+    "3-AWS-Role/_index.vi.md",
+    "3-AWS-Role/_index.md",
+    "3.1-create-operator-user.md",
+    "_index.md",
+    "2-Create-Admin-User-and-Group/2.3-Login-Admin-User/_index.vi.md",
+    "2-Create-Admin-User-and-Group/2.3-Login-Admin-User/_index.md"
+  ]
+}

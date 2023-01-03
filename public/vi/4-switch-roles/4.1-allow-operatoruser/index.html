@@ -9,24 +9,24 @@
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Cho phép OperatorUser switch role :: Làm việc với Amazon VPC</title>
+    <title>Cho phép OperatorUser switch role :: Làm việc với AWS IAM</title>
 
     
-    <link href="/css/nucleus.css?1672753372" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1672753372" rel="stylesheet">
-    <link href="/css/hybrid.css?1672753372" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1672753372" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1672753372" rel="stylesheet">
-    <link href="/css/auto-complete.css?1672753372" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1672753372" rel="stylesheet">
-    <link href="/css/theme.css?1672753372" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1672753372" rel="stylesheet">
+    <link href="/css/nucleus.css?1672760652" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1672760652" rel="stylesheet">
+    <link href="/css/hybrid.css?1672760652" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1672760652" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1672760652" rel="stylesheet">
+    <link href="/css/auto-complete.css?1672760652" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1672760652" rel="stylesheet">
+    <link href="/css/theme.css?1672760652" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1672760652" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1672753372" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1672760652" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1672753372"></script>
+    <script src="/js/jquery-3.3.1.min.js?1672760652"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1672753372"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1672753372"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1672760652"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1672760652"></script>
 <script type="text/javascript">
     
         var baseurl = "\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1672753372"></script>
+<script type="text/javascript" src="/js/search.js?1672760652"></script>
 
     
   </div>
@@ -204,13 +204,13 @@
  
   
     
-    <li data-nav-id="/vi/2-create-admin-user-and-group/" title="IAM Group và IAM User" class="dd-item 
+    <li data-nav-id="/vi/2-create-admin-user-and-group/" title="Tạo IAM Group và IAM User" class="dd-item 
         
         
         
         ">
       <a href="/vi/2-create-admin-user-and-group/">
-           <b> 2. </b> IAM Group và IAM User
+           <b> 2. </b> Tạo IAM Group và IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -326,13 +326,13 @@
  
   
     
-    <li data-nav-id="/vi/3-aws-role/" title="Tạo IAM Role" class="dd-item 
+    <li data-nav-id="/vi/3-aws-role/" title="Tạo IAM Role và IAM User" class="dd-item 
         
         
         
         ">
       <a href="/vi/3-aws-role/">
-           <b> 3. </b> Tạo IAM Role
+           <b> 3. </b> Tạo IAM Role và IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -347,6 +347,34 @@
           
           
         
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-aws-role/3.1-create-admin-role/" title="Tạo Admin Role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/vi/3-aws-role/3.1-create-admin-role/">
+          <b>3.1 </b>Tạo Admin Role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
           
             
             
@@ -392,6 +420,34 @@
         ">
       <a href="/vi/3-aws-role/3.1-create-operator-user/">
            <b> 3.1 </b> Tạo OperatorUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-aws-role/3.2-create-operator-user/" title="Tạo OperatorUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/vi/3-aws-role/3.2-create-operator-user/">
+           <b> 3.2 </b> Tạo OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -507,13 +563,13 @@
  
   
     
-    <li data-nav-id="/vi/4-switch-roles/4.3-switchrole/" title="IAM Group và IAM User" class="dd-item 
+    <li data-nav-id="/vi/4-switch-roles/4.3-switchrole/" title="Chuyển đổi role" class="dd-item 
         
         
         
         ">
       <a href="/vi/4-switch-roles/4.3-switchrole/">
-           <b> 4.3 </b> IAM Group và IAM User
+           <b> 4.3 </b> Chuyển đổi role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -746,7 +802,7 @@
 
 	<h4 id="cho-phép-operatoruser-switch-role">Cho phép OperatorUser switch role</h4>
 
-<div class="notices info" ><p>Khi chúng ta tạo ra <strong>OperatorUser</strong> hoàn toàn không có quyền.<br>
+<div class="notices info" ><p>Khi chúng ta tạo ra <strong>OperatorUser</strong> hoàn toàn không có quyền nào cả.<br>
 Để <strong>OperatorUser</strong> có thể đảm nhận role <strong>AdminRole</strong>, chúng ta sẽ cần cấp quyền cho <strong>OperatorUser</strong> có thể đảm nhận role.</p>
 </div>
 
@@ -760,7 +816,7 @@
 </ol>
 <p><img src="/images/6/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="2">
-<li>Click <strong>Add Inline Policy</strong>.</li>
+<li>Click <strong>Add inline policy</strong>.</li>
 </ol>
 <p><img src="/images/6/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
@@ -768,10 +824,11 @@
 </div>
 
 <ol start="3">
-<li>Click vào tab &ldquo;JSON&rdquo;.
+<li>Click vào tab <strong>JSON</strong>.
 <ul>
-<li>Điền vào nội dung policy dưới đây,nhớ thay <!-- raw HTML omitted --> bằng account ID mà bạn đang sử dụng và tạo role <strong>AdminRole</strong>.</li>
+<li>Điền vào nội dung policy dưới đây, nhớ thay thế <!-- raw HTML omitted --> bằng account ID mà bạn đang sử dụng và trước đó bạn đã tạo role <strong>AdminRole</strong>.</li>
 <li>Policy này cho phép IAM User có thể đảm nhận role <strong>AdminRole</strong> nằm trong account ID mà bạn chỉ định.</li>
+<li>Click <strong>Review Policy</strong>.</li>
 </ul>
 </li>
 </ol>
@@ -783,15 +840,11 @@
        &#34;Resource&#34;: &#34;arn:aws:iam::&lt;ACCOUNTID&gt;:role/AdminRole&#34;
    }
 }
-</code></pre><ul>
-<li>Click <strong>Review Policy</strong>.</li>
-</ul>
-<p><img src="/images/6/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
+</code></pre><p><img src="/images/6/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="4">
-<li>Đặt tên cho inline policy là <strong>AllowSwitchAdminPolicy</strong>.
-<ul>
-<li>Click <strong>Create Policy</strong>.</li>
-</ul>
+<li>
+<p>Đặt tên cho inline policy là <code>AllowSwitchAdminPolicy</code>.</p>
+<p>Click <strong>Create Policy</strong>.</p>
 </li>
 </ol>
 <p><img src="/images/6/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
@@ -1012,6 +1065,38 @@
             
         
                     
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
             
         
                     
@@ -1124,19 +1209,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1672753372"></script>
-    <script src="/js/perfect-scrollbar.min.js?1672753372"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1672753372"></script>
-    <script src="/js/jquery.sticky.js?1672753372"></script>
-    <script src="/js/featherlight.min.js?1672753372"></script>
-    <script src="/js/highlight.pack.js?1672753372"></script>
+    <script src="/js/clipboard.min.js?1672760652"></script>
+    <script src="/js/perfect-scrollbar.min.js?1672760652"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1672760652"></script>
+    <script src="/js/jquery.sticky.js?1672760652"></script>
+    <script src="/js/featherlight.min.js?1672760652"></script>
+    <script src="/js/highlight.pack.js?1672760652"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1672753372"></script>
-    <script src="/js/learn.js?1672753372"></script>
-    <script src="/js/hugo-learn.js?1672753372"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1672760652"></script>
+    <script src="/js/learn.js?1672760652"></script>
+    <script src="/js/hugo-learn.js?1672760652"></script>
 
-    <link href="/mermaid/mermaid.css?1672753372" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1672753372"></script>
+    <link href="/mermaid/mermaid.css?1672760652" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1672760652"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

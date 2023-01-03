@@ -15,12 +15,12 @@ pre : " <b> 2.3 </b> "
 ![AWS IAM](/images/3/0001.png?featherlight=false&width=90pc)
 
 
-4. Open an incognito tab of the browser you are using and paste the link into the search bar.
+4. Open an incognito tab of the browser you are using and paste the link into the search bar. Enter.
 
 ![AWS IAM](/images/3/0002.png?featherlight=false&width=90pc)
 
 {{% notice info %}}
-Incognito tab login allows you to log in to AWS with an IAM User without having to log out of the root user in the main tab.
+The incognito tab login allows you to log in to AWS with an IAM User without having to log out of the root user in the main tab.
 {{% /notice %}}
 
 5. Enter the correct IAM User name and password that you entered in the **create IAM User** section above. Click **sign in**.

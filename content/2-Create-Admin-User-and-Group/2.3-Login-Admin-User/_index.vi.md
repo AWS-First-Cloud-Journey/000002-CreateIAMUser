@@ -15,7 +15,7 @@ pre : " <b> 2.3 </b> "
 ![AWS IAM](/images/3/0001.png?featherlight=false&width=90pc)
 
 
-4. Mở một tab ẩn danh của trình duyệt bạn đang sử dụng và paste đường link ấy vào thanh tìm kiếm.
+4. Mở một tab ẩn danh của trình duyệt bạn đang sử dụng và paste đường link ấy vào thanh tìm kiếm. Enter.
 
 ![AWS IAM](/images/3/0002.png?featherlight=false&width=90pc)
 

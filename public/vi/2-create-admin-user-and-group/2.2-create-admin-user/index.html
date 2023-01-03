@@ -9,24 +9,24 @@
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Tạo Admin User :: Làm việc với Amazon VPC</title>
+    <title>Tạo Admin User :: Làm việc với AWS IAM</title>
 
     
-    <link href="/css/nucleus.css?1672753372" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1672753372" rel="stylesheet">
-    <link href="/css/hybrid.css?1672753372" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1672753372" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1672753372" rel="stylesheet">
-    <link href="/css/auto-complete.css?1672753372" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1672753372" rel="stylesheet">
-    <link href="/css/theme.css?1672753372" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1672753372" rel="stylesheet">
+    <link href="/css/nucleus.css?1672760652" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1672760652" rel="stylesheet">
+    <link href="/css/hybrid.css?1672760652" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1672760652" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1672760652" rel="stylesheet">
+    <link href="/css/auto-complete.css?1672760652" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1672760652" rel="stylesheet">
+    <link href="/css/theme.css?1672760652" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1672760652" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1672753372" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1672760652" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1672753372"></script>
+    <script src="/js/jquery-3.3.1.min.js?1672760652"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1672753372"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1672753372"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1672760652"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1672760652"></script>
 <script type="text/javascript">
     
         var baseurl = "\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1672753372"></script>
+<script type="text/javascript" src="/js/search.js?1672760652"></script>
 
     
   </div>
@@ -204,13 +204,13 @@
  
   
     
-    <li data-nav-id="/vi/2-create-admin-user-and-group/" title="IAM Group và IAM User" class="dd-item 
+    <li data-nav-id="/vi/2-create-admin-user-and-group/" title="Tạo IAM Group và IAM User" class="dd-item 
         parent
         
         
         ">
       <a href="/vi/2-create-admin-user-and-group/">
-           <b> 2. </b> IAM Group và IAM User
+           <b> 2. </b> Tạo IAM Group và IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -326,13 +326,13 @@
  
   
     
-    <li data-nav-id="/vi/3-aws-role/" title="Tạo IAM Role" class="dd-item 
+    <li data-nav-id="/vi/3-aws-role/" title="Tạo IAM Role và IAM User" class="dd-item 
         
         
         
         ">
       <a href="/vi/3-aws-role/">
-           <b> 3. </b> Tạo IAM Role
+           <b> 3. </b> Tạo IAM Role và IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -347,6 +347,34 @@
           
           
         
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-aws-role/3.1-create-admin-role/" title="Tạo Admin Role" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/vi/3-aws-role/3.1-create-admin-role/">
+          <b>3.1 </b>Tạo Admin Role
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
           
             
             
@@ -392,6 +420,34 @@
         ">
       <a href="/vi/3-aws-role/3.1-create-operator-user/">
            <b> 3.1 </b> Tạo OperatorUser
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-aws-role/3.2-create-operator-user/" title="Tạo OperatorUser" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/vi/3-aws-role/3.2-create-operator-user/">
+           <b> 3.2 </b> Tạo OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -507,13 +563,13 @@
  
   
     
-    <li data-nav-id="/vi/4-switch-roles/4.3-switchrole/" title="IAM Group và IAM User" class="dd-item 
+    <li data-nav-id="/vi/4-switch-roles/4.3-switchrole/" title="Chuyển đổi role" class="dd-item 
         
         
         
         ">
       <a href="/vi/4-switch-roles/4.3-switchrole/">
-           <b> 4.3 </b> IAM Group và IAM User
+           <b> 4.3 </b> Chuyển đổi role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -699,7 +755,7 @@
             
           
           
-            <a href='/vi/'>Quản trị quyền truy cập với IAM</a> > <a href='/vi/2-create-admin-user-and-group/'>IAM Group và IAM User</a> > Tạo Admin User
+            <a href='/vi/'>Quản trị quyền truy cập với IAM</a> > <a href='/vi/2-create-admin-user-and-group/'>Tạo IAM Group và IAM User</a> > Tạo Admin User
           
         
           
@@ -750,16 +806,16 @@
 </ol>
 <p><img src="/images/2/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="2">
-<li>Nhập tên User (Ví dụ: <em>AdminUser</em>).
-<ul>
-<li>Click <strong>AWS Management Console access</strong>.</li>
-<li>Click <strong>Programmatic Access</strong>.</li>
-<li>Click <strong>Custom password</strong> rồi gõ một password tùy ý của bạn (lưu ý: bạn phải ghi nhớ mật khẩu này cho những lần đăng nhập trong tương lai).</li>
-<li>Bỏ chọn mục <strong>User must create a new password&hellip;</strong>.</li>
-<li>Click <strong>Next:Permissions</strong>.</li>
-</ul>
-</li>
+<li>Bước 1: Details</li>
 </ol>
+<ul>
+<li>Nhập User name, ví dụ <em>AdminUser</em>.</li>
+<li>Click <strong>Access key - Programmatic Access</strong>.</li>
+<li>Click <strong>Password - AWS Management Console access</strong>.</li>
+<li>Click <strong>Custom password</strong> rồi gõ một password mạnh, tùy ý của bạn (lưu ý: bạn phải ghi nhớ mật khẩu này cho những lần đăng nhập trong tương lai).</li>
+<li>Bỏ chọn mục <strong>User must create a new password&hellip;</strong>.</li>
+<li>Click <strong>Next: Permissions.</strong></li>
+</ul>
 <p><img src="/images/2/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
 <div class="notices note" ><p>Bằng cách chọn <strong>AWS Management Console access</strong>, bạn vừa cho phép IAM User được truy cập vào AWS thông qua bảng điều khiển AWS trên web.<br>
@@ -767,36 +823,40 @@ Việc bỏ mục <strong>User must create a new password&hellip;</strong> cho p
 </div>
 
 <ol start="3">
-<li>Click tab <strong>Add user to group</strong> và click <strong>AdminGroup</strong> mà chúng ta tạo trước đó.</li>
+<li>Bước 2: Permissions</li>
 </ol>
-<p><img src="/images/2/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="4">
-<li>
-<p>Click <strong>Next:Tags</strong></p>
+<ul>
+<li>Chọn <strong>Add user to group</strong></li>
+<li>Chọn <strong>AdminGroup</strong> mà chúng ta tạo trước đó.</li>
+<li>Click <strong>Next: Tags</strong></li>
+</ul>
+<p><img src="/images/2/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM">
+4. Bước 3: Tags</p>
 <ul>
 <li>Tags (thẻ) là một tùy chọn không bắt buộc để tổ chức, theo dõi, hoặc điều khiển truy cập của user, thế nên bạn có thể thêm tags hoặc không.</li>
+<li>Click <strong>Next: Review</strong>.</li>
 </ul>
-</li>
-<li>
-<p>Click <strong>Next:Review</strong>.</p>
+<ol start="5">
+<li>Bước 4: Review
+<ul>
+<li>Kiểm tra thông tin</li>
+<li>Click <strong>Create user</strong></li>
+</ul>
 </li>
 </ol>
 <p><img src="/images/2/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="6">
-<li>Kiểm tra thông tin và chọn <strong>Create user</strong></li>
+<li>Hoàn thành tạo user. Có thể download.csv để lưu trữ Access key.</li>
 </ol>
 <p><img src="/images/2/0005.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="7">
-<li>Hoàn thành tạo user. Có thể download.csv để lưu trữ Access key.</li>
+<li>Tạo admin user thành công.</li>
 </ol>
 <p><img src="/images/2/0006.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="8">
-<li>Tạo admin user thành công.</li>
-</ol>
-<p><img src="/images/2/0007.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="9">
 <li>Kiểm tra thông tin chi tiết user.</li>
 </ol>
+<p><img src="/images/2/0007.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <p><img src="/images/2/0008.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
 <div class="notices info" ><p>Sau khi tạo user, bạn sẽ thấy hiện lên hộp thoại download thông tin access key và secret key. Đây là thông tin dùng để thực hiện <strong>Programmatic access</strong> tới các tài nguyên của AWS thông qua <strong>AWS CLI</strong> và <strong>AWS SDK</strong>. Tạm thời chúng ta sẽ chưa sử dụng tới.</p>
@@ -1027,6 +1087,38 @@ Việc bỏ mục <strong>User must create a new password&hellip;</strong> cho p
             
         
                     
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
             
         
                     
@@ -1134,19 +1226,19 @@ Việc bỏ mục <strong>User must create a new password&hellip;</strong> cho p
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1672753372"></script>
-    <script src="/js/perfect-scrollbar.min.js?1672753372"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1672753372"></script>
-    <script src="/js/jquery.sticky.js?1672753372"></script>
-    <script src="/js/featherlight.min.js?1672753372"></script>
-    <script src="/js/highlight.pack.js?1672753372"></script>
+    <script src="/js/clipboard.min.js?1672760652"></script>
+    <script src="/js/perfect-scrollbar.min.js?1672760652"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1672760652"></script>
+    <script src="/js/jquery.sticky.js?1672760652"></script>
+    <script src="/js/featherlight.min.js?1672760652"></script>
+    <script src="/js/highlight.pack.js?1672760652"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1672753372"></script>
-    <script src="/js/learn.js?1672753372"></script>
-    <script src="/js/hugo-learn.js?1672753372"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1672760652"></script>
+    <script src="/js/learn.js?1672760652"></script>
+    <script src="/js/hugo-learn.js?1672760652"></script>
 
-    <link href="/mermaid/mermaid.css?1672753372" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1672753372"></script>
+    <link href="/mermaid/mermaid.css?1672760652" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1672760652"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

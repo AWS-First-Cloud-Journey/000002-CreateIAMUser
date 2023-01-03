@@ -5,7 +5,7 @@ weight : 1
 chapter : false
 ---
 
-# Quản trị quyền truy cập với AWS Identity and Access Management (IAM)
+# Quản trị quyền truy cập với AWS IAM (Identity and Access Management )
 
 #### Tổng quan
 Trong bài lab này, bạn sẽ cải thiện khả năng quản trị quyền truy cập của tài khoản AWS của bạn với dịch vụ AWS Identity Access Management, thường được viết tắt là IAM. 
