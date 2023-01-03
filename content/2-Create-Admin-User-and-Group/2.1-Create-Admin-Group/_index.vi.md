@@ -29,7 +29,7 @@ Sau đó click vào dịch vụ IAM để truy cập vào giao diện quản lý
 
 ![AWS IAM](/images/1/0004.png?featherlight=false&width=90pc)
 
-5.	Ở phần **Attach permissions policies**, gõ `AdministratorAccesss` vào thanh tìm kiếm và nhấn enter. Từ danh sách hiện ra, bạn chọn **AdministratorAccesss**. Cuối cùng, chọn **Create Group**.
+5.	Ở phần **Attach permissions policies**, gõ `AdministratorAccess` vào thanh tìm kiếm và nhấn enter. Từ danh sách hiện ra, bạn chọn **AdministratorAccesss**. Cuối cùng, chọn **Create Group**.
 
 ![AWS IAM](/images/1/0005.png?featherlight=false&width=90pc)
 

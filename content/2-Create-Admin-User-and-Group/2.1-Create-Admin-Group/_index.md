@@ -29,7 +29,7 @@ Then click on the IAM service to access the IAM service management interface.
 
 ![AWS IAM](/images/1/0004.png?featherlight=false&width=90pc)
 
-5. In the **Attach permissions policies** section, type `AdministratorAccesss` in the search bar and enter.  From the list that appears, you select **AdministratorAccesss**. Finally, select **Create Group**.
+5. In the **Attach permissions policies** section, type `AdministratorAccess` in the search bar and enter.  From the list that appears, you select **AdministratorAccesss**. Finally, select **Create Group**.
 
 ![AWS IAM](/images/1/0005.png?featherlight=false&width=90pc)
 
