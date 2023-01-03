@@ -35,13 +35,6 @@
 	"content": "Tạo Admin Role   Truy cập vào giao diện quản lý của dịch vụ IAM.\n  Ở thanh bên trái, chọn Roles và sau đó chọn Create role.\n  Click AWS account để tạo role được sử dụng trong account hiện tại của bạn hoặc một account AWS bất kỳ.  Click Another AWS account   Với Account ID, nhập AWS account ID của tài khoản hiện tại bạn đang sử dụng (Để xem account ID, bạn nhấp vào tên tài khoản của mình ở góc trên bên phải) Chọn Next.   Gõ AdministratorAccess vào thanh tìm kiếm, enter và đánh dấu AdministratorAccess.\nNhư vậy, bạn đã cho phép IAM Role này có quyền truy cập Admin tới tài nguyên AWS của account chính của bạn.\n  Chọn Next.\nVới Role name, nhập tên cho role, ví dụ AdminRole.  Tên của role phải là duy nhất với tài khoản của bạn. Tên không được phân biệt theo chữ in hoa hay in thường.\nVí dụ role name ADMINUSER cũ và tạo 1 role name mới adminuser sẽ không được.\n\rChọn Create role.  Hoàn thành tạo role.  Xem thông tin chi tiết của role.  "
 },
 {
-	"uri": "/vi/3-aws-role/3.2-create-admin-role/",
-	"title": "Tạo Admin Role",
-	"tags": [],
-	"description": "",
-	"content": "Tạo Admin Role   Truy cập vào giao diện quản lý của dịch vụ IAM.\n  Ở thanh bên trái, chọn Roles và sau đó chọn Create role.\n  Click Another AWS account để tạo role được sử dụng trong account hiện tại của bạn hoặc 1 account AWS bất kỳ.   Với Account ID, nhập AWS account ID của tài khoản hiện tại bạn đang sử dụng\n Để xem account ID, bạn nhấp vào tên tài khoản của mình ở góc trên bên phải    Chọn Next: Permission.\n  Gõ AdministratorAccess vào thanh tìm kiếm và đánh dấu AdministratorAccess. Như vậy, bạn đã cho phép IAM Role này có quyền truy cập Admin tới tài nguyên AWS của account chính của bạn.\n  Chọn Name, review and create. Với Role name, Nhập tên cho role AdminRole.  Tên của role phải là duy nhất với tài khoản của bạn. Tên không được phân biệt theo chữ in hoa hay in thường.\nVí dụ role name ADMINUSER cũ và tạo 1 role name mới adminuser sẽ không được.\n\rChọn Create role.  Hoàn thành tạo role.  Xem thông tin chi tiết cảu role.  "
-},
-{
 	"uri": "/vi/4-switch-roles/4.2-login-operatoruser/",
 	"title": "Đăng nhập OperatorUser",
 	"tags": [],
@@ -103,13 +96,6 @@
 	"tags": [],
 	"description": "",
 	"content": "IAM Role IAM Role là tính năng giúp nâng cao tính bảo mật trên AWS. Một IAM Role có thể được gán tạm thời cho các IAM User và các tài nguyên AWS trong nội bộ (internal) hoặc bên ngoài (external) tài khoản của bạn. Giả sử, khi một IAM User tiếp nhận (assume) một IAM Role, IAM User đó sẽ tạm thời có được những quyền hạn của IAM Role đó. Bạn nên sử dụng IAM Role khi bạn muốn cung cấp quyền truy cập ngắn hạn cho một IAM User hoặc tài nguyên AWS.\nĐể một IAM User có thể tiếp nhận (assume) IAM Role, thì bản thân IAM Role cần cho phép User thực hiện thao tác tiếp nhận (trust policy).\nMột đặc tính quan trọng của IAM Role là không có thông tin chứng thực (credentials) nên bạn sẽ không thể đăng nhập trực tiếp vào tài khoản AWS bằng IAM Role.\nTrong thực tế, một trong các phương pháp thực hành bảo mật là hạn chế cấp những quyền hạn gây ảnh hưởng trực tiếp tới hệ thống cho IAM User. IAM User sẽ phải chuyển vai trò (switch role) để có thể thực hiện những tác vụ quan trọng.\n\r"
-},
-{
-	"uri": "/vi/3-aws-role/3.1-create-operator-user/",
-	"title": "Tạo OperatorUser",
-	"tags": [],
-	"description": "",
-	"content": "Tạo Operator User  Sử dụng tài khoản AdminUser bạn đã đăng nhập ở bước trước, vào AWS Management Console và gõ IAM vào thanh tìm kiếm. Sau đó click vào kết quả tìm kiếm IAM. Bạn có thể tìm kiếm bất kì dịch vụ AWS nào bằng cách gõ từ khóa vào thanh tìm kiếm\n\r   Ở thanh điều hướng bên trái, chọn Users sau đó chọn Add User   Nhập tên User Operator User.\n Click AWS Management Console access. Click Custom password rồi gõ một password tùy ý của bạn (lưu ý: bạn phải ghi nhớ mật khẩu này cho những lần đăng nhập trong tương lai). Bỏ chọn mục User must create a new password\u0026hellip;. Click Next:Permissions.    Bạn chuẩn bị tạo một user mà không có quyền gì cả, user này sẽ không thể thực hiện các tác vụ nào trên AWS account của bạn.\n\rClick Next:Tags  Click Next:Review.  Kiểm tra thông tin chi tiết user sau đó chọn Create User.  Hoàn thành tạo Operation user.  "
 },
 {
 	"uri": "/vi/3-aws-role/3.2-create-operator-user/",

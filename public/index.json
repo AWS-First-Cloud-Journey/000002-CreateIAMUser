@@ -21,13 +21,6 @@
 	"content": "Create Admin Group   Login to Dashboard at AWS Web Service page\n  Click on the account name in the upper right corner and select Security Credentials\n  In case you do not see the Security Credentials menu, you can click on the search icon and enter IAM. Then click on the IAM service to access the IAM service management interface.\n\rIn the left sidebar, select User Groups then select Create Group  Under Name the group, enter a Group name (Example: AdminGroup) and scroll down.  In the Attach permissions policies section, type AdministratorAccesss in the search bar and enter. From the list that appears, you select AdministratorAccesss. Finally, select Create Group.  Finish creating an admin group.  "
 },
 {
-	"uri": "/3-aws-role/3.1-create-operator-user/",
-	"title": "Create OperatorUser",
-	"tags": [],
-	"description": "",
-	"content": "Create Operator User  Using the AdminUser account you signed in to in the previous step, go to the AWS Management Console and type IAM in the search bar. Then click on the search result IAM. You can search for any AWS service by typing keywords in the search bar\n\r   In the left navigation bar, select Users then select Add User   Enter User name Operator User.\n Click AWS Management Console access. Click Custom password and then type a password of your choice (note: you must remember this password for future logins). Uncheck the item User must create a new password\u0026hellip;. Click Next:Permissions.    You are about to create a user without any permissions, this user will not be able to perform any tasks on your AWS account.\n\rClick Next:Tags  Click Next:Review.  Check user details then select Create User.  Finish creating the Operation user.  "
-},
-{
 	"uri": "/1-introduction/",
 	"title": "Introduction",
 	"tags": [],
@@ -40,13 +33,6 @@
 	"tags": [],
 	"description": "",
 	"content": "Create Admin Role   Access the management interface of the IAM service.\n  In the left sidebar, select Roles and then select Create role.\n  Click AWS account to create a role to be used in your existing account or any other AWS accounts.  Click Another AWS account   With Account ID, enter the AWS account ID of the current account you are using. (To see your account ID, click on your account name in the upper right corner.) Select Next.   Type AdministratorAccess in the search bar, enter and tick AdministratorAccess.\nThus, you have allowed this IAM Role to have Admin access to your main account\u0026rsquo;s AWS resources.\nSelect Next.\n  For Role name, enter a name for the role, example AdminRole.  The role name must be unique to your AWS account. Names are not case-sensitive.\nFor example, the old role name ADMINUSER and creating a new role name adminuser will not work.\n\rSelect Create role.  Complete role creation.  View detailed information about the role.  "
-},
-{
-	"uri": "/3-aws-role/3.2-create-admin-role/",
-	"title": "Create Admin Role",
-	"tags": [],
-	"description": "",
-	"content": "Create Admin Role   Access the management interface of the IAM service.\n  In the left sidebar, select Roles and then select Create role.\n  Click Another AWS account to create a role to be used in your existing account or any other AWS account.   With Account ID, enter the AWS account ID of the current account you are using\n To see your account ID, click on your account name in the upper right corner    Select Next: Permission.\n  Type AdministratorAccess in the search bar and tick AdministratorAccess. Thus, you have allowed this IAM Role to have Admin access to your main account\u0026rsquo;s AWS resources.\n  Select Name, review and create. For Role name, Enter a name for the AdminRole role.  The role name must be unique to your account. Names are not case-sensitive.\nFor example, the old role name ADMINUSER and creating a new role name adminuser will not work.\n\rSelect Create role.  Complete role creation.  View detailed information about the role.  "
 },
 {
 	"uri": "/2-create-admin-user-and-group/2.2-create-admin-user/",
