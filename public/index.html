@@ -3,30 +3,30 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.97.3" />
+    <meta name="generator" content="Hugo 0.99.1" />
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Manage access with IAM :: Setup AWS IAM</title>
+    <title>Administering access rights with IAM :: Work with Amazon VPC</title>
 
     
-    <link href="/css/nucleus.css?1661088376" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1661088376" rel="stylesheet">
-    <link href="/css/hybrid.css?1661088376" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1661088376" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1661088376" rel="stylesheet">
-    <link href="/css/auto-complete.css?1661088376" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1661088376" rel="stylesheet">
-    <link href="/css/theme.css?1661088376" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1661088376" rel="stylesheet">
+    <link href="/css/nucleus.css?1671862794" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1671862794" rel="stylesheet">
+    <link href="/css/hybrid.css?1671862794" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1671862794" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1671862794" rel="stylesheet">
+    <link href="/css/auto-complete.css?1671862794" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1671862794" rel="stylesheet">
+    <link href="/css/theme.css?1671862794" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1671862794" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1661088376" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1671862794" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1661088376"></script>
+    <script src="/js/jquery-3.3.1.min.js?1671862794"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1661088376"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1661088376"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1671862794"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1671862794"></script>
 <script type="text/javascript">
     
         var baseurl = "";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1661088376"></script>
+<script type="text/javascript" src="/js/search.js?1671862794"></script>
 
     
   </div>
@@ -88,7 +88,7 @@
         
         ">
       <a href="/1-introduction/">
-          <b>1. </b>Introduction
+           <b> 1. </b> Introduction
           
             <i class="fas fa-check read-icon"></i>
           
@@ -119,7 +119,7 @@
         
         ">
       <a href="/1-introduction/1.1-group-user/">
-          <b>1.1 </b>IAM Group and IAM User
+           <b> 1.1</b> IAM Group and IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -147,7 +147,7 @@
         
         ">
       <a href="/1-introduction/1.2-iam-policy/">
-          <b>1.2 </b>IAM Policy
+           <b> 1.2 </b> IAM Policy
           
             <i class="fas fa-check read-icon"></i>
           
@@ -175,7 +175,7 @@
         
         ">
       <a href="/1-introduction/1.3-iam-role/">
-          <b>1.3 </b>IAM Role
+           <b> 1.3 </b> IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -210,7 +210,7 @@
         
         ">
       <a href="/2-create-admin-user-and-group/">
-          <b>2. </b>IAM Group and IAM User
+           <b> 2. </b> IAM Group and IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -241,7 +241,7 @@
         
         ">
       <a href="/2-create-admin-user-and-group/2.1-create-admin-group/">
-          <b>2.1 </b>Create Admin Group
+           <b> 2.1 </b> Create Admin Group
           
             <i class="fas fa-check read-icon"></i>
           
@@ -269,7 +269,7 @@
         
         ">
       <a href="/2-create-admin-user-and-group/2.2-create-admin-user/">
-          <b>2.2 </b>Create Admin User
+           <b> 2.2 </b> Create Admin User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -297,7 +297,7 @@
         
         ">
       <a href="/2-create-admin-user-and-group/2.3-login-admin-user/">
-          <b>2.3 </b>Login Admin User
+           <b> 2.3 </b> Login Admin User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -332,7 +332,7 @@
         
         ">
       <a href="/3-aws-role/">
-          <b>3. </b>Create IAM Role
+           <b> 3. </b> Create IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -363,7 +363,7 @@
         
         ">
       <a href="/3-aws-role/3.1-create-operator-user/">
-          <b>3.1 </b>Create OperatorUser
+           <b> 3.1 </b> Create OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -391,7 +391,7 @@
         
         ">
       <a href="/3-aws-role/3.2-create-admin-role/">
-          <b>3.2 </b>Create Admin Role
+           <b> 3.2 </b> Create Admin Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -426,7 +426,7 @@
         
         ">
       <a href="/4-switch-roles/">
-          <b>4. </b>Switch Role
+           <b> 4. </b> Switch Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -457,7 +457,7 @@
         
         ">
       <a href="/4-switch-roles/4.1-allow-operatoruser/">
-          <b>4.1 </b>Allow OperatorUser switch role
+           <b> 4.1 </b> Allow OperatorUser switch role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login with OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-          <b>4.2 </b>Login with OperatorUser
+           <b> 4.2 </b> Login OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -507,13 +507,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.3-switchrole/" title="Perform switch role" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.3-switchrole/" title="IAM Group and IAM User" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.3-switchrole/">
-          <b>4.3 </b>Perform switch role
+           <b> 4.3 </b> IAM Group and IAM User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -534,6 +534,32 @@
  
 
           
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/5-cleanup/" title="Clean up resources" class="dd-item 
+        
+        
+        
+        ">
+      <a href="/5-cleanup/">
+           <b> 5. </b> Clean up resources
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+              
+    </li>
+  
+ 
+
+          
          
     </ul>
 
@@ -544,7 +570,7 @@
         <ul>
           
               <li> 
-                  <a class="padding" href="www.facebook.com/groups/awsstudygroupfcj/"><i class='fab fa-facebook'></i> AWS Study Group</a>
+                  <a class="padding" href="https://www.facebook.com/groups/awsstudygroupfcj/"><i class='fab fa-facebook'></i> AWS Study Group</a>
               </li>
           
         </ul>
@@ -621,7 +647,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>21-08-2022</font></i>
+        <i><font color=orange>01-01-2023</font></i>
     </left>
     <left>
         <br>
@@ -660,13 +686,13 @@
 </span>
 
  
-<h1 id="manage-access-to-aws-resources-with-aws-identity-and-access-management-iam">Manage access to AWS resources with AWS Identity and Access Management (IAM)</h1>
+<h1 id="administration-of-access-rights-with-aws-identity-and-access-management-iam">Administration of access rights with AWS Identity and Access Management (IAM)</h1>
 <h4 id="overview">Overview</h4>
 <p>In this lab, you will improve the access management of your AWS account with the AWS Identity Access Management service, commonly abbreviated as IAM.</p>
-<p>You will create an IAM Group, assign Admin rights (via IAM Policy) then add an IAM User to that group so that user also has Admin rights.
-<img src="/images/architecture/groupuser.png?width=60pc" alt="GroupandUser"></p>
-<p>To tighten the security issue even more, in the next steps you will not use direct admin user anymore but will use IAM Role to be able to give temporary admin access to an IAM User.
-<img src="/images/architecture/roleuser.png?width=60pc" alt="GroupandUser"></p>
+<p>You will create an IAM Group, assign Admin rights (via IAM Policy) then add an IAM User to that group so that user also has Admin rights.</p>
+<p><img src="/images/10/0001.png?featherlight=false&amp;width=60pc" alt="AWS IAM"></p>
+<p>To tighten the security issue, the next step you will not use direct admin rights anymore, but will use the IAM Role to be able to give temporary admin access to an IAM User.</p>
+<p><img src="/images/10/0002.png?featherlight=false&amp;width=60pc" alt="AWS IAM"></p>
 <h4 id="content">Content</h4>
 <ol>
 <li><a href="1-create-admin-user-and-group/">IAM User and IAM Group</a></li>
@@ -952,6 +978,22 @@
             
         
                     
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
             
         
         
@@ -972,19 +1014,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1661088376"></script>
-    <script src="/js/perfect-scrollbar.min.js?1661088376"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1661088376"></script>
-    <script src="/js/jquery.sticky.js?1661088376"></script>
-    <script src="/js/featherlight.min.js?1661088376"></script>
-    <script src="/js/highlight.pack.js?1661088376"></script>
+    <script src="/js/clipboard.min.js?1671862794"></script>
+    <script src="/js/perfect-scrollbar.min.js?1671862794"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1671862794"></script>
+    <script src="/js/jquery.sticky.js?1671862794"></script>
+    <script src="/js/featherlight.min.js?1671862794"></script>
+    <script src="/js/highlight.pack.js?1671862794"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1661088376"></script>
-    <script src="/js/learn.js?1661088376"></script>
-    <script src="/js/hugo-learn.js?1661088376"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1671862794"></script>
+    <script src="/js/learn.js?1671862794"></script>
+    <script src="/js/hugo-learn.js?1671862794"></script>
 
-    <link href="/mermaid/mermaid.css?1661088376" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1661088376"></script>
+    <link href="/mermaid/mermaid.css?1671862794" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1671862794"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

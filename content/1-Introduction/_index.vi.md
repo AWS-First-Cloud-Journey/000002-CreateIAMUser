@@ -1,11 +1,10 @@
-+++
-title = "Giới thiệu"
-date = 2022
-weight = 1
-chapter = false
-pre = "<b>1. </b>"
-+++
-
+---
+title : "Giới thiệu"
+date :  "`r Sys.Date()`" 
+weight : 1 
+chapter : false
+pre : " <b> 1. </b> "
+---
 
 #### Giới thiệu
 
@@ -17,4 +16,3 @@ Trong phần này, chúng ta sẽ cùng đi qua các khái niệm cơ bản củ
 - [IAM Group và IAM User](1.1-group-user/)
 - [IAM Policy](1.2-iam-policy/)
 - [IAM Role](1.3-iam-role/)
-

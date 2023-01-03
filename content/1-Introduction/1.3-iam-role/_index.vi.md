@@ -1,10 +1,10 @@
-+++
-title = "IAM Role"
-date = 2022
-weight = 3
-chapter = false
-pre = "<b>1.3 </b>"
-+++
+---
+title : "IAM Role"
+date :  "`r Sys.Date()`" 
+weight : 3
+chapter : false
+pre : " <b> 1.3 </b> "
+---
 
 #### IAM Role
 
@@ -14,11 +14,8 @@ pre = "<b>1.3 </b>"
 
 Một đậc điểm quan trọng là IAM Role không có thông tin chứng thực (credentials) nên bạn sẽ không đăng nhập trực tiếp vào tài khoản AWS bằng IAM Role.
 
-![GroupandUser](/images/architecture/roleuser.png?width=60pc)
+![AWS IAM](/images/10/0005.png?featherlight=false&width=60pc)
 
 {{% notice info %}}
 Trong thực tế, một trong các phương pháp thực hành bảo mật là hạn chế cấp những quyền hạn gây ảnh hưởng trực tiếp tới hệ thống cho IAM User. IAM User sẽ phải chuyển vai trò ( switch role ) để có thể thực hiện những tác vụ quan trọng.
 {{% /notice %}}
-
-
-
