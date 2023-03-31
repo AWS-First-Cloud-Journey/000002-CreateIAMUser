@@ -35,4 +35,4 @@ Then click on the IAM service to access the IAM service management interface.
 
 6. Finish creating an admin group.
 
-![AWS IAM](/images/1/0006.png?featherlight=false&width=90pc)
+![AWS IAM](/images/1/0006.png?featherlight=false&width=90pc) 

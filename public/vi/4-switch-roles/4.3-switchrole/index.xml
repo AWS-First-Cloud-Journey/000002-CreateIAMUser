@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Chuyển đổi role on Làm việc với AWS IAM</title>
+    <title>Chuyển đổi role on Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
     <link>/vi/4-switch-roles/4.3-switchrole/</link>
-    <description>Recent content in Chuyển đổi role on Làm việc với AWS IAM</description>
+    <description>Recent content in Chuyển đổi role on Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</description>
     <generator>Hugo -- gohugo.io</generator><atom:link href="/vi/4-switch-roles/4.3-switchrole/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
