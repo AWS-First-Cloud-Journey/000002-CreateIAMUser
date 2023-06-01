@@ -25,7 +25,14 @@ Việc đăng nhập bằng tab ẩn danh cho phép bạn đăng nhập vào AWS
 
 5. Nhập đúng tên IAM User và password mà bạn đã nhập ở phần **tạo IAM User** ở trên. Nhấn **sign in**.
 
+- Sau đó thực hiện đổi mật khẩu.
+
+![AWS IAM](/images/02/0002.png?featherlight=false&width=90pc)
+
+- Đăng nhập thành công.
+
 ![AWS IAM](/images/3/0003.png?featherlight=false&width=90pc)
+
 
 6. Chúc mừng, bạn đã truy cập thành công vào tài khoản của bạn dưới danh nghĩa của một IAM User **AdminUser**.
 

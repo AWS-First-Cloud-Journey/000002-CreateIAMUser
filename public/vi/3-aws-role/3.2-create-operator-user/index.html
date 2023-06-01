@@ -12,21 +12,21 @@
     <title>Tạo OperatorUser :: Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
 
     
-    <link href="/css/nucleus.css?1680230243" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1680230243" rel="stylesheet">
-    <link href="/css/hybrid.css?1680230243" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1680230243" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1680230243" rel="stylesheet">
-    <link href="/css/auto-complete.css?1680230243" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1680230243" rel="stylesheet">
-    <link href="/css/theme.css?1680230243" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1680230243" rel="stylesheet">
+    <link href="/css/nucleus.css?1685636448" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1685636448" rel="stylesheet">
+    <link href="/css/hybrid.css?1685636448" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1685636448" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1685636448" rel="stylesheet">
+    <link href="/css/auto-complete.css?1685636448" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1685636448" rel="stylesheet">
+    <link href="/css/theme.css?1685636448" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1685636448" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1680230243" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1685636448" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1680230243"></script>
+    <script src="/js/jquery-3.3.1.min.js?1685636448"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1680230243"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1680230243"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1685636448"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1685636448"></script>
 <script type="text/javascript">
     
         var baseurl = "\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1680230243"></script>
+<script type="text/javascript" src="/js/search.js?1685636448"></script>
 
     
   </div>
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>31-03-2023</font></i>
+        <i><font color=orange>02-06-2023</font></i>
     </left>
     <left>
         <br>
@@ -766,38 +766,59 @@
 </ol>
 <p><img src="/images/4/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="3">
-<li>
-<p>Nhập tên User <code>OperatorUser</code>.</p>
+<li>Trên trang <strong>Specify user details</strong>, dưới phần <strong>User details</strong>, trong ô <strong>User name</strong>, nhập tên cho người dùng mới. Đây là tên đăng nhập cho AWS của họ. Ví dụ: <strong>OperateUser</strong></li>
+</ol>
 <ul>
-<li>Chọn <strong>Access key - Programmatic access</strong></li>
-<li>Chọn <strong>Password - AWS Management Console access</strong>.</li>
-<li>Click <strong>Custom password</strong> rồi gõ một mật khẩu mạnh, tùy ý của bạn (lưu ý: bạn phải ghi nhớ mật khẩu này cho những lần đăng nhập trong tương lai).</li>
-<li>Bỏ chọn mục <strong>User must create a new password&hellip;</strong>.</li>
-<li>Click <strong>Next: Permissions</strong>.</li>
-</ul>
+<li>
+<p>Chọn <strong>Provide user access to the – AWS Management Console</strong> (tuỳ chọn) này tạo ra thông tin đăng nhập AWS Management Console cho người dùng mới.</p>
 </li>
-</ol>
-<p><img src="/images/4/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-
-<div class="notices info" ><p>Bạn chuẩn bị tạo một user mà không có quyền gì cả.  User này sẽ không thể thực hiện các tác vụ nào trên AWS account của bạn.</p>
-</div>
-
+<li>
+<p>Bạn được hỏi liệu bạn có cung cấp quyền truy cập vào bảng điều khiển cho một người không. Chúng tôi khuyến nghị bạn tạo người dùng trong IAM Identity Center thay vì IAM.</p>
+</li>
+<li>
+<p>Để chuyển sang việc tạo người dùng trong IAM Identity Center, chọn <strong>Specify a user in Identity Center</strong>.</p>
+</li>
+<li>
+<p>Nếu bạn chưa bật IAM Identity Center, việc chọn tùy chọn này sẽ đưa bạn đến trang dịch vụ trong bảng điều khiển để bạn có thể bật dịch vụ này. Để biết chi tiết về quy trình này, xem <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/getting-started.html">https://docs.aws.amazon.com/singlesignon/latest/userguide/getting-started.html</a> trong Hướng dẫn người dùng AWS IAM Identity Center (kế thừa từ AWS Single Sign-On).</p>
+</li>
+<li>
+<p>Nếu bạn đã bật IAM Identity Center, việc chọn tùy chọn này sẽ đưa bạn đến trang &ldquo;Chỉ định chi tiết người dùng&rdquo; trong IAM Identity Center. Để biết chi tiết về quy trình này, xem <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/addusers.html">https://docs.aws.amazon.com/singlesignon/latest/userguide/addusers.html</a> trong Hướng dẫn người dùng AWS IAM Identity Center (kế thừa từ AWS Single Sign-On).</p>
+</li>
+<li>
+<p>Nếu bạn không thể sử dụng IAM Identity Center, chọn <strong>I want to create an IAM user</strong>.</p>
+</li>
+<li>
+<p>Đối với Console password, hãy chọn một trong các lựa chọn sau:</p>
+</li>
+<li>
+<p><strong>Autogenerated password</strong> - Người dùng sẽ nhận được một mật khẩu được tạo ngẫu nhiên và đáp ứng chính sách mật khẩu tài khoản. Bạn có thể xem hoặc tải xuống mật khẩu khi bạn đến trang Lấy mật khẩu.</p>
+</li>
+<li>
+<p><strong>Custom password</strong> - Người dùng sẽ được gán mật khẩu mà bạn nhập vào ô.</p>
+</li>
+<li>
+<p>Bỏ chọn <strong>Users must create a new password at next sign-in (recommended)</strong> được chọn mặc định để đảm bảo người dùng bị buộc phải thay đổi mật khẩu lần đầu tiên khi đăng nhập.</p>
+</li>
+<li>
+<p>Chọn <strong>Next</strong></p>
+</li>
+</ul>
+<p><img src="/images/03/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="4">
-<li>Click <strong>Next: Tags</strong></li>
+<li>Chọn <strong>Next</strong></li>
 </ol>
-<p><img src="/images/4/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
+<p><img src="/images/03/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="5">
-<li>Click <strong>Next: Review</strong>.</li>
+<li>(Tùy chọn) Trên <strong>Review and create</strong>, dưới mục <strong>Tags</strong>, chọn Add new tag để thêm dữ liệu về người dùng bằng cách gắn thẻ dưới dạng cặp khóa-giá trị.</li>
 </ol>
-<p><img src="/images/4/0005.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
+<ul>
+<li>Xem xét tất cả các lựa chọn mà bạn đã chọn đến thời điểm này. Khi bạn sẵn sàng tiếp tục, chọn <strong>Create user</strong>.</li>
+</ul>
+<p><img src="/images/03/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="6">
-<li>Kiểm tra thông tin chi tiết user. Sau đó chọn <strong>Create User</strong>.</li>
+<li>Tạo OperateUser thành công.</li>
 </ol>
-<p><img src="/images/4/0006.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="7">
-<li>Hoàn thành tạo OperatorUser.</li>
-</ol>
-<p><img src="/images/4/0007.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
+<p><img src="/images/03/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
 
 
@@ -1130,19 +1151,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1680230243"></script>
-    <script src="/js/perfect-scrollbar.min.js?1680230243"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1680230243"></script>
-    <script src="/js/jquery.sticky.js?1680230243"></script>
-    <script src="/js/featherlight.min.js?1680230243"></script>
-    <script src="/js/highlight.pack.js?1680230243"></script>
+    <script src="/js/clipboard.min.js?1685636448"></script>
+    <script src="/js/perfect-scrollbar.min.js?1685636448"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1685636448"></script>
+    <script src="/js/jquery.sticky.js?1685636448"></script>
+    <script src="/js/featherlight.min.js?1685636448"></script>
+    <script src="/js/highlight.pack.js?1685636448"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1680230243"></script>
-    <script src="/js/learn.js?1680230243"></script>
-    <script src="/js/hugo-learn.js?1680230243"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1685636448"></script>
+    <script src="/js/learn.js?1685636448"></script>
+    <script src="/js/hugo-learn.js?1685636448"></script>
 
-    <link href="/mermaid/mermaid.css?1680230243" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1680230243"></script>
+    <link href="/mermaid/mermaid.css?1685636448" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1685636448"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

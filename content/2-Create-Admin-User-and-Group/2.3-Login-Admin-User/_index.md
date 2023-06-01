@@ -25,6 +25,12 @@ The incognito tab login allows you to log in to AWS with an IAM User without hav
 
 5. Enter the correct IAM User name and password that you entered in the **create IAM User** section above. Click **sign in**.
 
+- Then change the password.
+
+![AWS IAM](/images/02/0002.png?featherlight=false&width=90pc)
+
+- Logged in successfully.
+
 ![AWS IAM](/images/3/0003.png?featherlight=false&width=90pc)
 
 6. Congratulations, you have successfully accessed your account as an IAM User **AdminUser**.
