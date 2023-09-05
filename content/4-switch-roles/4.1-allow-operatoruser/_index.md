@@ -6,30 +6,33 @@ chapter : false
 pre : " <b> 4.1 </b> "
 ---
 
-#### Allow OperatorUser to switch role
-{{% notice info %}}
-When we create **OperatorUser** there are absolutely no permissions.\
-For **OperatorUser** to be able to assume the **AdminRole** role, we will need to give **OperatorUser** permission to take over the role.
-{{% /notice %}}
+## Allow OperatorUser to switch role
 
-1. After creating the IAM Role **AdminRole** and IAM User **OperatorUser**, return to the main interface of the IAM service.
-    + Click **Users**.
-    + Click **OperatorUser**.
+> ℹ️ When creating the **OperatorUser**, no permissions are initially assigned. To enable the **OperatorUser** to assume the **AdminRole**, specific permissions must be granted to allow this role transition.
 
-![AWS IAM](/images/6/0001.png?featherlight=false&width=90pc)
+1. Once the IAM Role **AdminRole** and IAM User **OperatorUser** have been created, follow these steps to configure the necessary permissions:
 
-2. Click **Add inline policy**.
+   - Navigate to the main interface of the IAM service.
+   - Click on **Users**.
+   - Select the **OperatorUser** from the list.
 
-![AWS IAM](/images/6/0002.png?featherlight=false&width=90pc)
+   ![AWS IAM](/images/6/0001.png?featherlight=false&width=90pc)
 
-{{% notice info %}}
-The inline policy is permission assigned directly to the IAM User and will not be reused for another IAM User.
-{{% /notice %}}
+2. To grant the required permissions, proceed with the following:
 
-3. Click on the **JSON** tab.
-    + Fill in the policy content below, remember to replace <ACCOUNTID> with the account ID you are using, and created the **AdminRole** role before.
-    + This policy allows the IAM User to assume the **AdminRole** role located in the account ID you specify.
-    + Click **Review Policy**.
+   - Click on **Add inline policy**.
+
+   ![AWS IAM](/images/6/0002.png?featherlight=false&width=90pc)
+
+> ⚠️ The inline policy is assigned directly to the specific IAM User and will not be shared with other IAM Users.
+
+3. Configure the policy by following these steps:
+
+   - Click on the **JSON** tab.
+   - Enter the policy content below, ensuring to replace `<ACCOUNTID>` with your actual account ID, and confirm that the **AdminRole** role has been previously created.
+   - This policy facilitates the IAM User's ability to assume the **AdminRole** role within the specified account ID.
+   - After configuring the policy content, click **Review Policy**.
+
  ```
 {
     "Version": "2012-10-17",

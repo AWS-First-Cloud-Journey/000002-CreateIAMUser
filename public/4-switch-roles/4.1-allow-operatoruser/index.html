@@ -12,21 +12,21 @@
     <title>Allow OperatorUser switch role :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1685638701" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1685638701" rel="stylesheet">
-    <link href="/css/hybrid.css?1685638701" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1685638701" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1685638701" rel="stylesheet">
-    <link href="/css/auto-complete.css?1685638701" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1685638701" rel="stylesheet">
-    <link href="/css/theme.css?1685638701" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1685638701" rel="stylesheet">
+    <link href="/css/nucleus.css?1693939486" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1693939486" rel="stylesheet">
+    <link href="/css/hybrid.css?1693939486" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1693939486" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1693939486" rel="stylesheet">
+    <link href="/css/auto-complete.css?1693939486" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1693939486" rel="stylesheet">
+    <link href="/css/theme.css?1693939486" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1693939486" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1685638701" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1693939486" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1685638701"></script>
+    <script src="/js/jquery-3.3.1.min.js?1693939486"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1685638701"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1685638701"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1693939486"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1693939486"></script>
 <script type="text/javascript">
     
         var baseurl = "";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1685638701"></script>
+<script type="text/javascript" src="/js/search.js?1693939486"></script>
 
     
   </div>
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>02-06-2023</font></i>
+        <i><font color=orange>06-09-2023</font></i>
     </left>
     <left>
         <br>
@@ -718,11 +718,7 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li>
-      <ul>
-        <li></li>
-      </ul>
-    </li>
+    <li><a href="#allow-operatoruser-to-switch-role">Allow OperatorUser to switch role</a></li>
   </ul>
 </nav>
     </div>
@@ -748,35 +744,39 @@
 
 
 
-	<h4 id="allow-operatoruser-to-switch-role">Allow OperatorUser to switch role</h4>
-
-<div class="notices info" ><p>When we create <strong>OperatorUser</strong> there are absolutely no permissions.<br>
-For <strong>OperatorUser</strong> to be able to assume the <strong>AdminRole</strong> role, we will need to give <strong>OperatorUser</strong> permission to take over the role.</p>
-</div>
-
+	<h2 id="allow-operatoruser-to-switch-role">Allow OperatorUser to switch role</h2>
+<blockquote>
+<p>ℹ️ When creating the <strong>OperatorUser</strong>, no permissions are initially assigned. To enable the <strong>OperatorUser</strong> to assume the <strong>AdminRole</strong>, specific permissions must be granted to allow this role transition.</p>
+</blockquote>
 <ol>
-<li>After creating the IAM Role <strong>AdminRole</strong> and IAM User <strong>OperatorUser</strong>, return to the main interface of the IAM service.
+<li>
+<p>Once the IAM Role <strong>AdminRole</strong> and IAM User <strong>OperatorUser</strong> have been created, follow these steps to configure the necessary permissions:</p>
 <ul>
-<li>Click <strong>Users</strong>.</li>
-<li>Click <strong>OperatorUser</strong>.</li>
+<li>Navigate to the main interface of the IAM service.</li>
+<li>Click on <strong>Users</strong>.</li>
+<li>Select the <strong>OperatorUser</strong> from the list.</li>
 </ul>
+<p><img src="/images/6/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
+</li>
+<li>
+<p>To grant the required permissions, proceed with the following:</p>
+<ul>
+<li>Click on <strong>Add inline policy</strong>.</li>
+</ul>
+<p><img src="/images/6/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 </li>
 </ol>
-<p><img src="/images/6/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="2">
-<li>Click <strong>Add inline policy</strong>.</li>
-</ol>
-<p><img src="/images/6/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-
-<div class="notices info" ><p>The inline policy is permission assigned directly to the IAM User and will not be reused for another IAM User.</p>
-</div>
-
+<blockquote>
+<p>⚠️ The inline policy is assigned directly to the specific IAM User and will not be shared with other IAM Users.</p>
+</blockquote>
 <ol start="3">
-<li>Click on the <strong>JSON</strong> tab.
+<li>
+<p>Configure the policy by following these steps:</p>
 <ul>
-<li>Fill in the policy content below, remember to replace <!-- raw HTML omitted --> with the account ID you are using, and created the <strong>AdminRole</strong> role before.</li>
-<li>This policy allows the IAM User to assume the <strong>AdminRole</strong> role located in the account ID you specify.</li>
-<li>Click <strong>Review Policy</strong>.</li>
+<li>Click on the <strong>JSON</strong> tab.</li>
+<li>Enter the policy content below, ensuring to replace <code>&lt;ACCOUNTID&gt;</code> with your actual account ID, and confirm that the <strong>AdminRole</strong> role has been previously created.</li>
+<li>This policy facilitates the IAM User&rsquo;s ability to assume the <strong>AdminRole</strong> role within the specified account ID.</li>
+<li>After configuring the policy content, click <strong>Review Policy</strong>.</li>
 </ul>
 </li>
 </ol>
@@ -1125,19 +1125,19 @@ For <strong>OperatorUser</strong> to be able to assume the <strong>AdminRole</st
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1685638701"></script>
-    <script src="/js/perfect-scrollbar.min.js?1685638701"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1685638701"></script>
-    <script src="/js/jquery.sticky.js?1685638701"></script>
-    <script src="/js/featherlight.min.js?1685638701"></script>
-    <script src="/js/highlight.pack.js?1685638701"></script>
+    <script src="/js/clipboard.min.js?1693939486"></script>
+    <script src="/js/perfect-scrollbar.min.js?1693939486"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1693939486"></script>
+    <script src="/js/jquery.sticky.js?1693939486"></script>
+    <script src="/js/featherlight.min.js?1693939486"></script>
+    <script src="/js/highlight.pack.js?1693939486"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1685638701"></script>
-    <script src="/js/learn.js?1685638701"></script>
-    <script src="/js/hugo-learn.js?1685638701"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1693939486"></script>
+    <script src="/js/learn.js?1693939486"></script>
+    <script src="/js/hugo-learn.js?1693939486"></script>
 
-    <link href="/mermaid/mermaid.css?1685638701" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1685638701"></script>
+    <link href="/mermaid/mermaid.css?1693939486" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1693939486"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

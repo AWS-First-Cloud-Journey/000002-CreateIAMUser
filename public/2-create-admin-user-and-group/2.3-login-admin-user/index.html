@@ -12,21 +12,21 @@
     <title>Login Admin User :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1685638701" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1685638701" rel="stylesheet">
-    <link href="/css/hybrid.css?1685638701" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1685638701" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1685638701" rel="stylesheet">
-    <link href="/css/auto-complete.css?1685638701" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1685638701" rel="stylesheet">
-    <link href="/css/theme.css?1685638701" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1685638701" rel="stylesheet">
+    <link href="/css/nucleus.css?1693939486" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1693939486" rel="stylesheet">
+    <link href="/css/hybrid.css?1693939486" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1693939486" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1693939486" rel="stylesheet">
+    <link href="/css/auto-complete.css?1693939486" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1693939486" rel="stylesheet">
+    <link href="/css/theme.css?1693939486" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1693939486" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1685638701" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1693939486" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1685638701"></script>
+    <script src="/js/jquery-3.3.1.min.js?1693939486"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1685638701"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1685638701"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1693939486"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1693939486"></script>
 <script type="text/javascript">
     
         var baseurl = "";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1685638701"></script>
+<script type="text/javascript" src="/js/search.js?1693939486"></script>
 
     
   </div>
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>02-06-2023</font></i>
+        <i><font color=orange>06-09-2023</font></i>
     </left>
     <left>
         <br>
@@ -718,11 +718,7 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li>
-      <ul>
-        <li></li>
-      </ul>
-    </li>
+    <li><a href="#login-to-adminuser">Login to AdminUser</a></li>
   </ul>
 </nav>
     </div>
@@ -748,38 +744,44 @@
 
 
 
-	<h4 id="login-to-adminuser">Login to AdminUser</h4>
+	<h2 id="login-to-adminuser">Login to AdminUser</h2>
 <ol>
-<li>Return to the IAM service, and select <strong>Users</strong> in the left sidebar.</li>
-<li>Click on the name of the IAM User you just selected.</li>
-<li>In the <strong>Summary</strong> section, select the <strong>Security credentials</strong> tab. Look at the line <strong>Summary: Console sign-in link</strong> and copy the link next to it. This is the link you use to log in to the IAM User.</li>
-</ol>
+<li>
+<p>Go back to the IAM service, and on the left sidebar, select <strong>Users</strong>.</p>
+</li>
+<li>
+<p>Click on the name of the IAM User you just chose.</p>
+</li>
+<li>
+<p>Under the <strong>Summary</strong> section, go to the <strong>Security credentials</strong> tab. Locate the line <strong>Summary: Console sign-in link</strong> and copy the link provided. This link will be used for logging in to the IAM User.</p>
 <p><img src="/images/3/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="4">
-<li>Open an incognito tab of the browser you are using and paste the link into the search bar. Enter.</li>
-</ol>
+</li>
+<li>
+<p>Open an incognito tab in your browser and paste the copied link into the address bar. Press Enter.</p>
 <p><img src="/images/3/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
-<div class="notices info" ><p>The incognito tab login allows you to log in to AWS with an IAM User without having to log out of the root user in the main tab.</p>
+<div class="notices info" ><p>Logging in through the incognito tab allows access to AWS using the IAM User credentials without needing to log out from the root user session in the main tab.</p>
 </div>
 
-<ol start="5">
-<li>Enter the correct IAM User name and password that you entered in the <strong>create IAM User</strong> section above. Click <strong>sign in</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Enter the correct IAM User username and password that you set up in the <strong>create IAM User</strong> section earlier. Click <strong>Sign In</strong>.</p>
 <ul>
-<li>Then change the password.</li>
+<li>Proceed to change the password.</li>
 </ul>
 <p><img src="/images/02/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ul>
-<li>Logged in successfully.</li>
+<li>You have successfully logged in.</li>
 </ul>
 <p><img src="/images/3/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="6">
-<li>Congratulations, you have successfully accessed your account as an IAM User <strong>AdminUser</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Congratulations! You have now successfully accessed your account as an IAM User named <strong>AdminUser</strong>.</p>
 <p><img src="/images/3/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
-<ol start="7">
-<li>In The next step, we will switch to using IAM Role to improve the security of your account.</li>
+</li>
+<li>
+<p>In the next step, we will transition to using an IAM Role to enhance the security of your account.</p>
+</li>
 </ol>
 
 
@@ -1113,19 +1115,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1685638701"></script>
-    <script src="/js/perfect-scrollbar.min.js?1685638701"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1685638701"></script>
-    <script src="/js/jquery.sticky.js?1685638701"></script>
-    <script src="/js/featherlight.min.js?1685638701"></script>
-    <script src="/js/highlight.pack.js?1685638701"></script>
+    <script src="/js/clipboard.min.js?1693939486"></script>
+    <script src="/js/perfect-scrollbar.min.js?1693939486"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1693939486"></script>
+    <script src="/js/jquery.sticky.js?1693939486"></script>
+    <script src="/js/featherlight.min.js?1693939486"></script>
+    <script src="/js/highlight.pack.js?1693939486"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1685638701"></script>
-    <script src="/js/learn.js?1685638701"></script>
-    <script src="/js/hugo-learn.js?1685638701"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1693939486"></script>
+    <script src="/js/learn.js?1693939486"></script>
+    <script src="/js/hugo-learn.js?1693939486"></script>
 
-    <link href="/mermaid/mermaid.css?1685638701" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1685638701"></script>
+    <link href="/mermaid/mermaid.css?1693939486" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1693939486"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

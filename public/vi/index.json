@@ -18,7 +18,7 @@
 	"title": "Giới thiệu",
 	"tags": [],
 	"description": "",
-	"content": "Giới thiệu AWS Identity and Access Management (IAM) là một công cụ trong AWS cho phép bạn kiểm soát truy cập tới các tài nguyển AWS của bạn một cách an toàn. Bạn có thể sử IAM để kiểm soát công tác xác thực (authentication) trong quá trình đăng nhập và công tác ủy quyền (authorization) trong quá trình sử dụng tài nguyên.\nTrong phần này, chúng ta sẽ cùng đi qua các khái niệm cơ bản của dịch vụ AWS Identity and Access Management như IAM Group, IAM User, IAM Policy và IAM Role.\nNội dung  IAM Group và IAM User IAM Policy IAM Role  "
+	"content": "Giới thiệu AWS Identity and Access Management (IAM) là một công cụ trong AWS cho phép bạn kiểm soát truy cập vào các tài nguyên AWS của bạn một cách an toàn. Bạn có thể sử dụng IAM để kiểm soát quá trình xác thực (authentication) trong quá trình đăng nhập và quá trình ủy quyền (authorization) trong việc sử dụng tài nguyên.\nTrong phần này, chúng ta sẽ cùng nhau tìm hiểu về các khái niệm cơ bản của dịch vụ AWS Identity and Access Management như IAM Group, IAM User, IAM Policy và IAM Role.\nNội dung  IAM Group và IAM User IAM Policy IAM Role  "
 },
 {
 	"uri": "/vi/2-create-admin-user-and-group/2.1-create-admin-group/",
@@ -53,7 +53,7 @@
 	"title": "IAM Policy",
 	"tags": [],
 	"description": "",
-	"content": "IAM Policy IAM Policy cấp cho bạn quyền truy cập những tài nguyên trong tài khoản AWS của bạn. IAM Policy có thể được chỉ định cho IAM Group, IAM User, và IAM Role.\nVí dụ trong hình bên dưới, chúng ta sẽ gán IAM Policy cho IAM Group hay IAM User. Những IAM User được chỉ định với IAM Policy sẽ có thể truy cập và thực hiện những hành động được ủy quyền bởi IAM Policy đối với tài nguyên AWS như máy chủ ảo EC2 hoặc Amazon S3 buckets.\n"
+	"content": "IAM Policy IAM Policy cho phép bạn truy cập vào các tài nguyên trong tài khoản AWS của bạn. IAM Policy có thể được gán cho IAM Group, IAM User và IAM Role.\nVí dụ, trong hình ảnh dưới đây, chúng ta sẽ gán IAM Policy cho IAM Group hoặc IAM User. Các IAM User được gán với IAM Policy sẽ có khả năng truy cập và thực hiện các hành động được ủy quyền bởi IAM Policy đối với các tài nguyên AWS như máy chủ ảo EC2 hoặc các bucket Amazon S3.\n"
 },
 {
 	"uri": "/vi/2-create-admin-user-and-group/2.2-create-admin-user/",

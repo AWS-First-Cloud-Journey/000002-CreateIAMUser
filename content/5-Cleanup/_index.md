@@ -6,13 +6,12 @@ chapter : false
 pre : " <b> 5. </b> "
 ---
 
-#### Clean up resources
+## Clean up resources
 
 1. Access the **IAM** interface
-
-   - Select **Users**
-   - Select the user related to the lab.
-   - Select **Delete**
+    - Select **Users**
+    - Select the user related to the lab.
+    - Select **Delete**
 
 ![AWS IAM](/images/9/0001.png?featherlight=false&width=90pc)
 
@@ -20,11 +19,10 @@ pre : " <b> 5. </b> "
 
 ![AWS IAM](/images/9/0002.png?featherlight=false&width=90pc)
 
-3. Access **IAM** interface
-
-   - Select **User groups**
-   - Select the group related to the lab
-   - Select **Delete**
+3. Access the **IAM** interface
+    - Select **User groups**
+    - Select the group related to the lab
+    - Select **Delete**
 
 ![AWS IAM](/images/9/0003.png?featherlight=false&width=90pc)
 

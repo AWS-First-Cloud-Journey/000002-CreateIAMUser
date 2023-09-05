@@ -6,18 +6,19 @@ chapter : false
 pre : " <b> 4.2 </b> "
 ---
 
-#### Login user OperatorUser
-1. After the Policy has been created. Click on the **Security credentials** tab.
-     + Copy the path to login to the AWS account with user **OperatorUser**.
+## Login user OperatorUser
 
-![AWS IAM](/images/7/0001.png?featherlight=false&width=90pc)
+1. Once the Policy has been created, navigate to the **Security credentials** tab.
+    - Copy the path for logging into the AWS account using the **OperatorUser** user.
 
-2. Open another browser window and copy the link into the browser, fill in **IAM user name** and **Password** information.
+    ![AWS IAM](/images/7/0001.png?featherlight=false&width=90pc)
+
+2. Open a new browser window and paste the link, then enter the **IAM username** and **Password** information.
    
-	Click **Sign in**.
+    Click on **Sign in**.
 
-![AWS IAM](/images/7/0002.png?featherlight=false&width=90pc)
+    ![AWS IAM](/images/7/0002.png?featherlight=false&width=90pc)
 
-3. If you access the IAM service console, you will see the notification shown in the following image
+3. When you access the IAM service console, you'll observe a notification as shown in the image below:
 
-![AWS IAM](/images/7/0003.png?featherlight=false&width=90pc)
+    ![AWS IAM](/images/7/0003.png?featherlight=false&width=90pc)

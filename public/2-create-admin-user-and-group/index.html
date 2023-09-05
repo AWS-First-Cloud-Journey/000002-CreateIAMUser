@@ -12,21 +12,21 @@
     <title>Create IAM Group and IAM User :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1685638701" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1685638701" rel="stylesheet">
-    <link href="/css/hybrid.css?1685638701" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1685638701" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1685638701" rel="stylesheet">
-    <link href="/css/auto-complete.css?1685638701" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1685638701" rel="stylesheet">
-    <link href="/css/theme.css?1685638701" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1685638701" rel="stylesheet">
+    <link href="/css/nucleus.css?1693939486" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1693939486" rel="stylesheet">
+    <link href="/css/hybrid.css?1693939486" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1693939486" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1693939486" rel="stylesheet">
+    <link href="/css/auto-complete.css?1693939486" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1693939486" rel="stylesheet">
+    <link href="/css/theme.css?1693939486" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1693939486" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1685638701" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1693939486" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1685638701"></script>
+    <script src="/js/jquery-3.3.1.min.js?1693939486"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1685638701"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1685638701"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1693939486"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1693939486"></script>
 <script type="text/javascript">
     
         var baseurl = "";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1685638701"></script>
+<script type="text/javascript" src="/js/search.js?1693939486"></script>
 
     
   </div>
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>02-06-2023</font></i>
+        <i><font color=orange>06-09-2023</font></i>
     </left>
     <left>
         <br>
@@ -712,9 +712,9 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li>
+    <li><a href="#create-iam-group-and-iam-user">Create IAM Group and IAM User</a>
       <ul>
-        <li></li>
+        <li><a href="#content">Content</a></li>
       </ul>
     </li>
   </ul>
@@ -742,14 +742,19 @@
 
 
 
-	<h4 id="create-iam-group-and-iam-user">Create IAM Group and IAM User</h4>
-<p>In this section, you will create an IAM Group, assign Admin rights, and then add an IAM User to that Group. Finally, you will log in to the IAM User with the Admin rights you created.</p>
-<p>Remember how to log in to this IAM User as you will use it for future labs.</p>
-<h4 id="content">Content</h4>
+	<h2 id="create-iam-group-and-iam-user">Create IAM Group and IAM User</h2>
+<p>In this section, you will perform the following tasks:</p>
+<ol>
+<li><strong>Create an IAM Group</strong> and assign Admin rights to it.</li>
+<li><strong>Add an IAM User</strong> to the created Group.</li>
+<li><strong>Log in to the IAM User</strong> with the Admin rights you&rsquo;ve granted.</li>
+</ol>
+<p>Make sure to remember the login credentials for this IAM User, as you will need them for upcoming labs.</p>
+<h3 id="content">Content</h3>
 <ul>
 <li><a href="2.1-create-admin-group/">Create Admin Group</a></li>
 <li><a href="2.2-create-admin-user/">Create Admin User</a></li>
-<li><a href="2.3-login-admin-user/">Login to AWS account with AdminUser</a></li>
+<li><a href="2.3-login-admin-user/">Log in to AWS account with Admin User</a></li>
 </ul>
 
 
@@ -1079,19 +1084,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1685638701"></script>
-    <script src="/js/perfect-scrollbar.min.js?1685638701"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1685638701"></script>
-    <script src="/js/jquery.sticky.js?1685638701"></script>
-    <script src="/js/featherlight.min.js?1685638701"></script>
-    <script src="/js/highlight.pack.js?1685638701"></script>
+    <script src="/js/clipboard.min.js?1693939486"></script>
+    <script src="/js/perfect-scrollbar.min.js?1693939486"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1693939486"></script>
+    <script src="/js/jquery.sticky.js?1693939486"></script>
+    <script src="/js/featherlight.min.js?1693939486"></script>
+    <script src="/js/highlight.pack.js?1693939486"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1685638701"></script>
-    <script src="/js/learn.js?1685638701"></script>
-    <script src="/js/hugo-learn.js?1685638701"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1693939486"></script>
+    <script src="/js/learn.js?1693939486"></script>
+    <script src="/js/hugo-learn.js?1693939486"></script>
 
-    <link href="/mermaid/mermaid.css?1685638701" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1685638701"></script>
+    <link href="/mermaid/mermaid.css?1693939486" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1693939486"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

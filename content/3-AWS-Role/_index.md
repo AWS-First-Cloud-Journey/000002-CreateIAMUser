@@ -6,21 +6,20 @@ chapter : false
 pre : " <b> 3. </b> "
 ---
 
-IAM Role is a feature that helps improve security on AWS. An IAM Role can be temporarily assigned to IAM Users and AWS resources either internally or externally to your account. Suppose, when an IAM User assumes an IAM Role, that IAM User will temporarily acquire the rights of that IAM Role. 
+## Create IAM Role and IAM User
 
-You should use the IAM Role when you want to provide short-term access to an IAM User or AWS resource.
+IAM Role serves as a valuable security feature within AWS. It enables the temporary assignment of privileges to both IAM Users and AWS resources, whether they are associated with your account internally or externally. Essentially, when an IAM User assumes an IAM Role, they temporarily inherit the permissions associated with that specific role.
 
-In this practice, we will:
-- Create an IAM Role **Admin** assigned IAM Policy **AdministratorAccess**; 
-- Create one more IAM User named **OperatorUser**; 
-- and allow **OperatorUser** to use this role.
+IAM Roles are particularly useful when granting short-term access to IAM Users or AWS resources.
 
-#### Content
+Throughout this exercise, we will perform the following tasks:
+- Establish an IAM Role named **Admin** and associate it with the IAM Policy **AdministratorAccess**.
+- Generate an additional IAM User titled **OperatorUser**.
+- Authorize **OperatorUser** to utilize the designated role.
+
+## Content
 
 - [Create Admin Role](3.1-create-admin-role)
 - [Create OperatorUser](3.2-create-operator-user)
 
-<!---
-Trùng lắp 
---->
 

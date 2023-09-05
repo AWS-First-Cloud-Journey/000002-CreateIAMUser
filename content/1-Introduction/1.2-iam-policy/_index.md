@@ -6,10 +6,10 @@ chapter : false
 pre : " <b> 1.2 </b> "
 ---
 
-#### IAM Policy
+## IAM Policy
 
-**IAM Policy** permits you to access the resources in your AWS account. IAM Policy can be assigned to the IAM Group, IAM User, and IAM Role.
+An **IAM Policy** allows you to gain access to resources within your AWS account. IAM Policies can be assigned to IAM Groups, IAM Users, and IAM Roles.
 
-For example in the image below we will assign IAM Policy to the IAM Group or IAM User. IAM Users assigned with IAM Policy will be able to access and perform actions authorized by IAM Policy to AWS resources such as EC2 virtual servers or Amazon S3 buckets.
+For instance, in the provided image, we demonstrate the assignment of an IAM Policy to either an IAM Group or an IAM User. IAM Users who are granted this IAM Policy will have the authorization to access and perform actions on AWS resources, like EC2 virtual servers or Amazon S3 buckets.
 
 ![AWS IAM](/images/10/0004.png?featherlight=false&width=60pc)
