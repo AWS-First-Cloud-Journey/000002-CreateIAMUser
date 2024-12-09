@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.99.1" />
+    <meta name="generator" content="Hugo 0.133.0">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Introduction :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1704856307" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1704856307" rel="stylesheet">
-    <link href="/css/hybrid.css?1704856307" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1704856307" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1704856307" rel="stylesheet">
-    <link href="/css/auto-complete.css?1704856307" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1704856307" rel="stylesheet">
-    <link href="/css/theme.css?1704856307" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1704856307" rel="stylesheet">
+    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
+    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
+    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
+    <link href="/css/theme.css?1733744284" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1704856307" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1704856307"></script>
+    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1704856307"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1704856307"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
 <script type="text/javascript">
     
-        var baseurl = "";
+        var baseurl = "\/\/localhost:1313\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1704856307"></script>
+<script type="text/javascript" src="/js/search.js?1733744284"></script>
 
     
   </div>
@@ -83,7 +83,7 @@
   
     
     <li data-nav-id="/1-introduction/" title="Introduction" class="dd-item 
-        parent
+        
         active
         
         ">
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="/1-introduction/" selected>English</option>
+                      <option id="en" value="//localhost:1313/1-introduction/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="/vi/1-introduction/">Tiếng Việt</option>
+                      <option id="vi" value="//localhost:1313/vi/1-introduction/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-01-2024</font></i>
+        <i><font color=orange>10-12-2024</font></i>
     </left>
     <left>
         <br>
@@ -769,7 +769,7 @@
 	<h2 id="aws-identity-and-access-management-iam-overview">AWS Identity and Access Management (IAM) Overview</h2>
 <p>AWS Identity and Access Management (IAM) is a powerful web service that enables you to effectively manage access to your AWS resources while maintaining security. IAM provides centralized control over permissions, allowing you to determine which users have access to specific AWS resources. This article outlines the key features and components of IAM and how to access and utilize them.</p>
 <h2 id="aws-account-root-user">AWS Account Root User</h2>
-<p>Upon creating an AWS account, you are given an initial sign-in identity known as the AWS account root user. This root user possesses complete access to all AWS services and resources within the account. It&rsquo;s essential to safeguard these credentials and refrain from using them for routine tasks. Instead, reserve the root user for tasks exclusive to its capabilities. Refer to the <a href="#">AWS Account Management Reference Guide</a> for tasks necessitating root user credentials.</p>
+<p>Upon creating an AWS account, you are given an initial sign-in identity known as the AWS account root user. This root user possesses complete access to all AWS services and resources within the account. It&rsquo;s essential to safeguard these credentials and refrain from using them for routine tasks. Instead, reserve the root user for tasks exclusive to its capabilities. Refer to the <a href="/">AWS Account Management Reference Guide</a> for tasks necessitating root user credentials.</p>
 <h2 id="iam-features">IAM Features</h2>
 <p>IAM offers several critical features:</p>
 <h3 id="shared-access-to-aws-account">Shared Access to AWS Account</h3>
@@ -787,7 +787,7 @@
 <h3 id="pci-dss-compliance">PCI DSS Compliance</h3>
 <p>IAM adheres to Payment Card Industry (PCI) Data Security Standard (DSS) requirements for processing, storing, and transmitting credit card data.</p>
 <h3 id="integration-with-aws-services">Integration with AWS Services</h3>
-<p>IAM seamlessly integrates with various AWS services. Refer to the <a href="#">list of supported services</a>.</p>
+<p>IAM seamlessly integrates with various AWS services. Refer to the <a href="/">list of supported services</a>.</p>
 <h3 id="eventual-consistency">Eventual Consistency</h3>
 <p>IAM, like other AWS services, operates on an eventually consistent basis due to data replication across multiple servers. Plan IAM changes accordingly to ensure their propagation.</p>
 <h3 id="no-additional-cost">No Additional Cost</h3>
@@ -795,20 +795,20 @@
 <h2 id="accessing-iam">Accessing IAM</h2>
 <p>You can interact with IAM through various methods:</p>
 <h3 id="aws-management-console">AWS Management Console</h3>
-<p>Utilize the browser-based AWS Management Console to manage IAM and AWS resources. Refer to the <a href="#">AWS Sign-In User Guide</a> for more details.</p>
+<p>Utilize the browser-based AWS Management Console to manage IAM and AWS resources. Refer to the <a href="/">AWS Sign-In User Guide</a> for more details.</p>
 <h3 id="aws-command-line-tools">AWS Command Line Tools</h3>
-<p>The AWS command line tools enable you to perform IAM and AWS tasks from your system&rsquo;s command line efficiently. AWS provides the AWS Command Line Interface (AWS CLI) and AWS Tools for Windows PowerShell. Explore the <a href="#">user guides</a> for installation and usage instructions.</p>
+<p>The AWS command line tools enable you to perform IAM and AWS tasks from your system&rsquo;s command line efficiently. AWS provides the AWS Command Line Interface (AWS CLI) and AWS Tools for Windows PowerShell. Explore the <a href="/">user guides</a> for installation and usage instructions.</p>
 <h3 id="aws-sdks">AWS SDKs</h3>
-<p>AWS offers SDKs for various programming languages and platforms, simplifying programmatic access to IAM and AWS services. The SDKs handle tasks like request signing and error management. Review the <a href="#">Tools for Amazon Web Services page</a> for SDK information.</p>
+<p>AWS offers SDKs for various programming languages and platforms, simplifying programmatic access to IAM and AWS services. The SDKs handle tasks like request signing and error management. Review the <a href="/">Tools for Amazon Web Services page</a> for SDK information.</p>
 <h3 id="iam-query-api">IAM Query API</h3>
-<p>For programmatic access, use the IAM Query API to issue HTTPS requests directly to the service. Sign requests using your credentials. Refer to the <a href="#">IAM API Reference</a> for more details.</p>
+<p>For programmatic access, use the IAM Query API to issue HTTPS requests directly to the service. Sign requests using your credentials. Refer to the <a href="/">IAM API Reference</a> for more details.</p>
 <h2 id="exploring-iam-components">Exploring IAM Components</h2>
 <p>In this section, we&rsquo;ll delve into fundamental IAM components, including IAM Groups, IAM Users, IAM Policies, and IAM Roles.</p>
 <h4 id="content">Content</h4>
 <ul>
-<li><a href="1.1-group-user/">IAM Group and IAM User</a></li>
-<li><a href="1.2-iam-policy/">IAM Policy</a></li>
-<li><a href="1.3-iam-role/">IAM Role</a></li>
+<li><a href="/1-introduction/1.1-group-user/">IAM Group and IAM User</a></li>
+<li><a href="/1-introduction/1.2-iam-policy/">IAM Policy</a></li>
+<li><a href="/1-introduction/1.3-iam-role/">IAM Role</a></li>
 </ul>
 
 
@@ -1135,19 +1135,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1704856307"></script>
-    <script src="/js/perfect-scrollbar.min.js?1704856307"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1704856307"></script>
-    <script src="/js/jquery.sticky.js?1704856307"></script>
-    <script src="/js/featherlight.min.js?1704856307"></script>
-    <script src="/js/highlight.pack.js?1704856307"></script>
+    <script src="/js/clipboard.min.js?1733744284"></script>
+    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
+    <script src="/js/jquery.sticky.js?1733744284"></script>
+    <script src="/js/featherlight.min.js?1733744284"></script>
+    <script src="/js/highlight.pack.js?1733744284"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1704856307"></script>
-    <script src="/js/learn.js?1704856307"></script>
-    <script src="/js/hugo-learn.js?1704856307"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
+    <script src="/js/learn.js?1733744284"></script>
+    <script src="/js/hugo-learn.js?1733744284"></script>
 
-    <link href="/mermaid/mermaid.css?1704856307" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1704856307"></script>
+    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1733744284"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
