@@ -1,38 +1,52 @@
 ---
-title : "Tạo Admin Group"
-date :  "`r Sys.Date()`" 
+title : "Tạo Admin Group" 
+date :  "`r Sys.Date()`"
 weight : 1
 chapter : false
 pre : " <b> 2.1 </b> "
 ---
 
-#### Tạo Admin Group
+#### Tạo IAM Admin Group
 
-1.	**Đăng nhập vào Bảng điều khiển** ở trang [AWS Web Service page](https://aws.amazon.com/)
+ℹ️ **Thông tin**
+Trong phần này, bạn sẽ tạo một IAM Group với quyền quản trị viên (Administrator) để quản lý tập trung các IAM User có quyền admin trong AWS.
 
-2.	Nhấn vào tên tài khoản ở góc trên bên phải và chọn **Security Credentials**
+🔒 **Lưu ý về Bảo mật**
+Việc quản lý quyền admin thông qua IAM Group là phương pháp thực hành bảo mật tốt nhất (best practice), giúp dễ dàng kiểm soát và cập nhật quyền truy cập một cách tập trung.
+
+#### Các bước thực hiện
+
+1. Truy cập **AWS Management Console** tại [AWS Web Service page](https://aws.amazon.com/)
+
+2. Nhấn vào tên tài khoản AWS của bạn ở góc trên bên phải và chọn **Security Credentials**
 
 ![AWS IAM](/images/1/0001.png?featherlight=false&width=90pc)
 
-{{%notice tip%}}
-Trong trường hợp không thấy menu **Security Credentials**, bạn có thể click vào biểu tượng tìm kiếm và điền **IAM**. \
-Sau đó click vào dịch vụ IAM để truy cập vào giao diện quản lý dịch vụ IAM.
-{{%/notice%}}
+💡 **Mẹo hữu ích**
+Bạn có thể truy cập nhanh vào dịch vụ IAM bằng cách:
+- Sử dụng thanh tìm kiếm (Search bar) trên AWS Management Console
+- Nhập "IAM"
+- Chọn dịch vụ IAM từ kết quả tìm kiếm
 
 ![AWS IAM](/images/1/0002.png?featherlight=false&width=90pc)
 
-3.	Ở thanh bên trái, chọn **User Groups** sau đó chọn **Create Group**
+3. Trong thanh điều hướng bên trái (navigation pane), chọn **User Groups** và nhấn **Create Group**
 
 ![AWS IAM](/images/1/0003.png?featherlight=false&width=90pc)
 
-4.	Dưới mục **Name the group**, nhập tên Group (Ví dụ: *AdminGroup*) và cuộn chuột xuống dưới
+4. Tại mục **Name the group**, nhập tên group (ví dụ: *AdminGroup*)
 
 ![AWS IAM](/images/1/0004.png?featherlight=false&width=90pc)
 
-5.	Ở phần **Attach permissions policies**, gõ `AdministratorAccess` vào thanh tìm kiếm và nhấn enter. Từ danh sách hiện ra, bạn chọn **AdministratorAccesss**. Cuối cùng, chọn **Create Group**.
+5. Trong phần **Attach permissions policies**:
+   - Tìm kiếm `AdministratorAccess`
+   - Chọn policy **AdministratorAccess** từ danh sách
+   - Nhấn **Create Group**
+
+⚠️ **Cảnh báo**: Policy AdministratorAccess cung cấp quyền truy cập đầy đủ vào tài khoản AWS của bạn. Hãy thận trọng khi gán policy này và chỉ cấp cho những người dùng thực sự cần quyền admin.
 
 ![AWS IAM](/images/1/0005.png?featherlight=false&width=90pc)
 
-6. Hoàn thành tạo admin group.
+6. Xác nhận việc tạo Admin Group đã hoàn tất thành công
 
 ![AWS IAM](/images/1/0006.png?featherlight=false&width=90pc)

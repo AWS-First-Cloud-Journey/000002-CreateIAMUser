@@ -1,24 +1,43 @@
 ---
-title : "Quản trị quyền truy cập với IAM"
-date :  "`r Sys.Date()`" 
-weight : 1 
+title : "Quản trị quyền truy cập với IAM" 
+date :  "`r Sys.Date()`"
+weight : 1
 chapter : false
 ---
 
-# Quản trị quyền truy cập với AWS IAM (Identity and Access Management )
+# Quản trị quyền truy cập với AWS Identity and Access Management (IAM)
 
-#### Tổng quan
-Trong bài lab này, bạn sẽ cải thiện khả năng quản trị quyền truy cập của tài khoản AWS của bạn với dịch vụ AWS Identity Access Management, thường được viết tắt là IAM. 
+ℹ️ **Tổng quan**
+AWS Identity and Access Management (IAM) là dịch vụ quản lý quyền truy cập tập trung của AWS. Dịch vụ này cho phép bạn:
+- Kiểm soát chi tiết quyền truy cập vào tài nguyên AWS
+- Quản lý người dùng, nhóm và vai trò một cách an toàn
+- Triển khai các chính sách bảo mật theo tiêu chuẩn doanh nghiệp
 
-Bạn sẽ tạo IAM Group, gán quyền Admin (thông qua IAM Policy) sau đó thêm một IAM User vào group đó để user đó cũng có quyền Admin. 
+🔒 **Mục tiêu bảo mật**
+Trong bài lab này, bạn sẽ học cách:
+1. Thiết lập cấu trúc quản trị cơ bản:
+   - Tạo và quản lý IAM Groups để tổ chức người dùng
+   - Áp dụng IAM Policies để phân quyền hiệu quả
+   - Quản lý IAM Users theo nhóm để dễ dàng kiểm soát
 
-![AWS IAM](/images/10/0001.png?featherlight=false&width=60pc)
+![Cấu trúc IAM cơ bản](/images/10/0001.png?featherlight=false&width=60pc)
 
-Để thắt chặt vấn đề bảo mật hơn, bước tiếp theo bạn sẽ không sử dụng quyền admin trực tiếp nữa mà sẽ sử dụng IAM Role để có thể trao quyền truy cập admin tạm thời cho một IAM User.
+2. Triển khai bảo mật nâng cao với IAM Roles:
+   - Sử dụng IAM Roles thay vì cấp quyền trực tiếp
+   - Thiết lập cơ chế truy cập tạm thời an toàn
+   - Áp dụng nguyên tắc đặc quyền tối thiểu
 
-![AWS IAM](/images/10/0002.png?featherlight=false&width=60pc)
+![Kiến trúc IAM Role](/images/10/0002.png?featherlight=false&width=60pc)
 
-#### Nội dung 
+💡 **Pro Tip**
+- Sử dụng IAM Roles để cấp quyền tạm thời thay vì gán trực tiếp
+- Thiết lập thời gian hết hạn cho phiên làm việc
+- Theo dõi hoạt động truy cập qua AWS CloudTrail
+
+⚠️ **Lưu ý quan trọng**
+Luôn tuân thủ nguyên tắc đặc quyền tối thiểu và thường xuyên rà soát quyền truy cập
+
+#### Nội dung bài lab
 1. [IAM User và IAM Group](1-create-admin-user-and-group/)
 2. [IAM Role](2-aws-role/)
 3. [Chuyển đổi Role](3-switch-roles/)

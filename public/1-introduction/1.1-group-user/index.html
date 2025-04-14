@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>IAM Group and IAM User :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/1-introduction/1.1-group-user/" selected>English</option>
+                      <option id="en" value="/1-introduction/1.1-group-user/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/1-introduction/1.1-group-user/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/1-introduction/1.1-group-user/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -748,10 +748,45 @@
 
 
 
-	<h4 id="iam-group">IAM Group</h4>
-<p><strong>IAM Group</strong> is a feature that supports user management (<em>IAM User</em>). An IAM Group can contain multiple IAM Users. IAM Users in an IAM Group all enjoy the same rights to which that IAM Group is assigned.</p>
-<h4 id="iam-user">IAM User</h4>
-<p><strong>IAM User</strong> is a user located in an AWS Account. When you sign in to AWS, you will be logged in as an IAM User. If you&rsquo;re logging into AWS for the first time, you&rsquo;ll be logging in as <em>a root user</em>. In addition to the root user, you can create multiple other IAM Users to allow others to access the AWS resources in your AWS account.</p>
+	<h4 id="understanding-iam-groups-and-users">Understanding IAM Groups and Users</h4>
+<p>ℹ️ <strong>Overview</strong>
+AWS Identity and Access Management (IAM) provides two core components for access management:</p>
+<ul>
+<li>IAM Groups for organizing and managing collections of users</li>
+<li>IAM Users for individual identities within your AWS account</li>
+</ul>
+<h4 id="iam-groups">IAM Groups</h4>
+<p>ℹ️ <strong>What is an IAM Group?</strong>
+An IAM Group is a management feature that allows you to:</p>
+<ul>
+<li>Organize multiple IAM users into collections</li>
+<li>Apply permissions to entire groups of users at once</li>
+<li>Simplify access management through centralized control</li>
+</ul>
+<p>💡 <strong>Pro Tip</strong>
+Use IAM Groups to implement role-based access control (RBAC) by creating groups that align with job functions or teams in your organization</p>
+<h4 id="iam-users">IAM Users</h4>
+<p>ℹ️ <strong>What is an IAM User?</strong>
+An IAM User represents an individual or service identity that can:</p>
+<ul>
+<li>Access your AWS account and resources</li>
+<li>Have unique security credentials</li>
+<li>Be assigned direct permissions or inherit them from groups</li>
+</ul>
+<p>⚠️ <strong>Important Note</strong>
+When first creating an AWS account, you sign in as the root user. However:</p>
+<ul>
+<li>The root user has complete access to all AWS services and resources</li>
+<li>You should create individual IAM users for day-to-day operations</li>
+<li>Root user access should be strictly limited to specific account and service tasks</li>
+</ul>
+<p>🔒 <strong>Security Note</strong>
+Follow security best practices by:</p>
+<ul>
+<li>Creating individual IAM users for each person needing access</li>
+<li>Assigning users to appropriate groups based on job function</li>
+<li>Implementing the principle of least privilege through group permissions</li>
+</ul>
 <p><img alt="AWS IAM" src="/images/10/0003.png?featherlight=false&width=60pc"></p>
 
 
@@ -1079,19 +1114,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

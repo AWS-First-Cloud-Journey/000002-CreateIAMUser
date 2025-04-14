@@ -6,20 +6,28 @@ chapter : false
 pre : " <b> 3. </b> "
 ---
 
-## Create IAM Role and IAM User
+#### Understanding IAM Roles and Users
 
-IAM Role serves as a valuable security feature within AWS. It enables the temporary assignment of privileges to both IAM Users and AWS resources, whether they are associated with your account internally or externally. Essentially, when an IAM User assumes an IAM Role, they temporarily inherit the permissions associated with that specific role.
+ℹ️ **Overview**
+AWS Identity and Access Management (IAM) Roles enable secure, temporary access to AWS resources. They provide a powerful way to delegate permissions to trusted entities, whether they are IAM Users in your account or AWS services.
 
-IAM Roles are particularly useful when granting short-term access to IAM Users or AWS resources.
+🔒 **Security Note**
+IAM Roles follow the principle of least privilege by providing temporary credentials instead of long-term access keys. This is a security best practice recommended by AWS.
 
-Throughout this exercise, we will perform the following tasks:
-- Establish an IAM Role named **Admin** and associate it with the IAM Policy **AdministratorAccess**.
-- Generate an additional IAM User titled **OperatorUser**.
-- Authorize **OperatorUser** to utilize the designated role.
+#### Implementation Objectives
 
-## Content
+In this lab, you will:
+- Create an IAM Role named **Admin** with the **AdministratorAccess** managed policy
+- Set up a new IAM User called **OperatorUser**
+- Configure role assumption permissions for **OperatorUser**
 
-- [Create Admin Role](3.1-create-admin-role)
-- [Create OperatorUser](3.2-create-operator-user)
+💡 **Pro Tip**
+Using IAM Roles instead of direct policy attachments provides better security control and simplifies permission management across your AWS environment.
 
+⚠️ **Warning**
+The AdministratorAccess policy grants full access to AWS services and resources. Always follow your organization's security policies when assigning administrative permissions.
 
+#### Lab Modules
+
+1. [Create Admin Role](3.1-create-admin-role)
+2. [Create OperatorUser](3.2-create-operator-user)

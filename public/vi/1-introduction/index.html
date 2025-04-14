@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="vi" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Giới thiệu :: Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/\/vi";
+        var baseurl = "\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -363,7 +363,7 @@
         
         ">
       <a href="/vi/3-aws-role/3.1-create-admin-role/">
-          <b>3.1 </b>Tạo Admin Role
+           <b> 3.1 </b> Tạo Admin Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -420,13 +420,13 @@
  
   
     
-    <li data-nav-id="/vi/4-switch-roles/" title="Chuyển Role" class="dd-item 
+    <li data-nav-id="/vi/4-switch-roles/" title="Chuyển đổi IAM Role" class="dd-item 
         
         
         
         ">
       <a href="/vi/4-switch-roles/">
-           <b> 4. </b> Chuyển Role
+           <b> 4. </b> Chuyển đổi IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/1-introduction/">English</option>
+                      <option id="en" value="/1-introduction/">English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/1-introduction/" selected>Tiếng Việt</option>
+                      <option id="vi" value="/vi/1-introduction/" selected>Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -742,9 +742,22 @@
 
 
 
-	<h4 id="giới-thiệu">Giới thiệu</h4>
-<p><strong>AWS Identity and Access Management (IAM)</strong> là một công cụ trong AWS cho phép bạn kiểm soát truy cập vào các tài nguyên AWS của bạn một cách an toàn. Bạn có thể sử dụng IAM để kiểm soát quá trình <strong>xác thực</strong> (authentication) trong quá trình đăng nhập và quá trình <strong>ủy quyền</strong> (authorization) trong việc sử dụng tài nguyên.</p>
-<p>Trong phần này, chúng ta sẽ cùng nhau tìm hiểu về các khái niệm cơ bản của dịch vụ AWS Identity and Access Management như IAM Group, IAM User, IAM Policy và IAM Role.</p>
+	<h4 id="giới-thiệu-về-aws-identity-and-access-management-iam">Giới thiệu về AWS Identity and Access Management (IAM)</h4>
+<p>ℹ️ <strong>Tổng quan</strong></p>
+<p>AWS Identity and Access Management (IAM) là dịch vụ quản lý quyền truy cập tập trung của AWS, cho phép bạn kiểm soát an toàn việc truy cập vào các tài nguyên AWS. IAM cung cấp hai chức năng chính:</p>
+<ul>
+<li><strong>Xác thực (Authentication)</strong>: Kiểm soát quá trình đăng nhập và xác minh danh tính</li>
+<li><strong>Ủy quyền (Authorization)</strong>: Quản lý quyền truy cập đến các tài nguyên AWS</li>
+</ul>
+<p>🔒 <strong>Thành phần chính</strong></p>
+<p>IAM bao gồm 4 thành phần cốt lõi:</p>
+<ul>
+<li>IAM Users: Đại diện cho người dùng hoặc ứng dụng truy cập AWS</li>
+<li>IAM Groups: Tập hợp các IAM Users để quản lý quyền tập trung</li>
+<li>IAM Policies: Định nghĩa các quyền truy cập cụ thể</li>
+<li>IAM Roles: Cung cấp quyền tạm thời cho users hoặc services</li>
+</ul>
+<p>💡 <strong>Pro Tip</strong>: Luôn tuân thủ nguyên tắc đặc quyền tối thiểu (principle of least privilege) khi cấp quyền truy cập trong IAM.</p>
 <h4 id="nội-dung">Nội dung</h4>
 <ul>
 <li><a href="/vi/1-introduction/1.1-group-user/">IAM Group và IAM User</a></li>
@@ -1076,19 +1089,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

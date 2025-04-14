@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>IAM Policy :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/1-introduction/1.2-iam-policy/" selected>English</option>
+                      <option id="en" value="/1-introduction/1.2-iam-policy/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/1-introduction/1.2-iam-policy/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/1-introduction/1.2-iam-policy/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -718,7 +718,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#iam-policy">IAM Policy</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -744,9 +748,34 @@
 
 
 
-	<h2 id="iam-policy">IAM Policy</h2>
-<p>An <strong>IAM Policy</strong> allows you to gain access to resources within your AWS account. IAM Policies can be assigned to IAM Groups, IAM Users, and IAM Roles.</p>
-<p>For instance, in the provided image, we demonstrate the assignment of an IAM Policy to either an IAM Group or an IAM User. IAM Users who are granted this IAM Policy will have the authorization to access and perform actions on AWS resources, like EC2 virtual servers or Amazon S3 buckets.</p>
+	<h4 id="understanding-iam-policies">Understanding IAM Policies</h4>
+<p>ℹ️ <strong>What is an IAM Policy?</strong>
+An IAM Policy is a JSON document that defines permissions and access controls for AWS resources. These policies:</p>
+<ul>
+<li>Define precise permissions for AWS services and resources</li>
+<li>Can be attached to IAM Users, Groups, and Roles</li>
+<li>Follow the principle of least privilege</li>
+<li>Enable fine-grained access control</li>
+</ul>
+<h4 id="policy-assignment">Policy Assignment</h4>
+<p>ℹ️ <strong>How Policies Work</strong>
+IAM Policies provide the authorization framework by:</p>
+<ul>
+<li>Defining allowed and denied actions</li>
+<li>Specifying resource-level permissions</li>
+<li>Supporting both AWS managed and customer managed policies</li>
+<li>Enabling conditional access based on tags, time, or location</li>
+</ul>
+<p>🔒 <strong>Security Best Practices</strong>
+When working with IAM Policies:</p>
+<ul>
+<li>Use AWS managed policies when possible</li>
+<li>Create custom policies only when necessary</li>
+<li>Regularly review and audit policy assignments</li>
+<li>Implement least privilege access</li>
+</ul>
+<p>💡 <strong>Pro Tip</strong>
+Use the AWS Policy Simulator to test and validate your IAM policies before implementation</p>
 <p><img alt="AWS IAM" src="/images/10/0004.png?featherlight=false&width=60pc"></p>
 
 
@@ -1077,19 +1106,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

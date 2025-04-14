@@ -6,16 +6,29 @@ chapter : false
 pre : " <b> 1.3 </b> "
 ---
 
-#### IAM Role
+#### AWS Identity and Access Management (IAM) Role
 
-**IAM Role** là tính năng giúp nâng cao tính bảo mật trên AWS. Một IAM Role có thể được gán tạm thời cho các IAM User và các tài nguyên AWS trong nội bộ (internal) hoặc bên ngoài (external) tài khoản của bạn. Giả sử, khi một IAM User tiếp nhận (assume) một IAM Role, IAM User đó sẽ **tạm thời** có được những quyền hạn của IAM Role đó. Bạn nên sử dụng IAM Role khi bạn muốn cung cấp quyền truy cập **ngắn hạn** cho một IAM User hoặc tài nguyên AWS.
+ℹ️ **Tổng quan**
 
-Để một IAM User có thể tiếp nhận (assume) IAM Role, thì bản thân IAM Role cần cho phép User thực hiện thao tác tiếp nhận (trust policy).
+IAM Role là cơ chế phân quyền linh hoạt trong AWS cho phép cấp quyền truy cập tạm thời cho:
+- IAM Users
+- Các dịch vụ AWS (AWS services)
+- Người dùng từ tài khoản AWS khác (cross-account access)
+- Ứng dụng và dịch vụ bên ngoài (external services)
 
-Một đặc tính quan trọng của IAM Role là không có thông tin chứng thực (credentials) nên bạn sẽ không thể đăng nhập trực tiếp vào tài khoản AWS bằng IAM Role.
+🔒 **Đặc điểm bảo mật**
+
+IAM Role có các đặc điểm quan trọng:
+- Không có thông tin đăng nhập cố định (credentials)
+- Cung cấp quyền truy cập tạm thời có thời hạn
+- Tự động luân chuyển credentials
+- Yêu cầu trust policy để xác định ai có thể assume role
+
+💡 **Pro Tip**: Sử dụng IAM Role thay vì gán quyền trực tiếp để:
+- Tăng cường bảo mật thông qua quyền tạm thời
+- Đơn giản hóa quản lý quyền truy cập
+- Tuân thủ nguyên tắc đặc quyền tối thiểu
+
+⚠️ **Lưu ý quan trọng**: Trong môi trường doanh nghiệp, nên yêu cầu IAM Users sử dụng Role Switching để thực hiện các tác vụ quan trọng thay vì cấp quyền trực tiếp. Điều này giúp tăng cường kiểm soát và giám sát.
 
 ![AWS IAM](/images/10/0005.png?featherlight=false&width=60pc)
-
-{{% notice info %}}
-Trong thực tế, một trong các phương pháp thực hành bảo mật là hạn chế cấp những quyền hạn gây ảnh hưởng trực tiếp tới hệ thống cho IAM User. IAM User sẽ phải chuyển vai trò (switch role) để có thể thực hiện những tác vụ quan trọng.
-{{% /notice %}}

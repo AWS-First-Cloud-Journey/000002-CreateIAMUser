@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Create IAM Role and IAM User :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/3-aws-role/" selected>English</option>
+                      <option id="en" value="/3-aws-role/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/3-aws-role/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/3-aws-role/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -712,8 +712,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#create-iam-role-and-iam-user">Create IAM Role and IAM User</a></li>
-    <li><a href="#content">Content</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -739,20 +742,27 @@
 
 
 
-	<h2 id="create-iam-role-and-iam-user">Create IAM Role and IAM User</h2>
-<p>IAM Role serves as a valuable security feature within AWS. It enables the temporary assignment of privileges to both IAM Users and AWS resources, whether they are associated with your account internally or externally. Essentially, when an IAM User assumes an IAM Role, they temporarily inherit the permissions associated with that specific role.</p>
-<p>IAM Roles are particularly useful when granting short-term access to IAM Users or AWS resources.</p>
-<p>Throughout this exercise, we will perform the following tasks:</p>
+	<h4 id="understanding-iam-roles-and-users">Understanding IAM Roles and Users</h4>
+<p>ℹ️ <strong>Overview</strong>
+AWS Identity and Access Management (IAM) Roles enable secure, temporary access to AWS resources. They provide a powerful way to delegate permissions to trusted entities, whether they are IAM Users in your account or AWS services.</p>
+<p>🔒 <strong>Security Note</strong>
+IAM Roles follow the principle of least privilege by providing temporary credentials instead of long-term access keys. This is a security best practice recommended by AWS.</p>
+<h4 id="implementation-objectives">Implementation Objectives</h4>
+<p>In this lab, you will:</p>
 <ul>
-<li>Establish an IAM Role named <strong>Admin</strong> and associate it with the IAM Policy <strong>AdministratorAccess</strong>.</li>
-<li>Generate an additional IAM User titled <strong>OperatorUser</strong>.</li>
-<li>Authorize <strong>OperatorUser</strong> to utilize the designated role.</li>
+<li>Create an IAM Role named <strong>Admin</strong> with the <strong>AdministratorAccess</strong> managed policy</li>
+<li>Set up a new IAM User called <strong>OperatorUser</strong></li>
+<li>Configure role assumption permissions for <strong>OperatorUser</strong></li>
 </ul>
-<h2 id="content">Content</h2>
-<ul>
+<p>💡 <strong>Pro Tip</strong>
+Using IAM Roles instead of direct policy attachments provides better security control and simplifies permission management across your AWS environment.</p>
+<p>⚠️ <strong>Warning</strong>
+The AdministratorAccess policy grants full access to AWS services and resources. Always follow your organization&rsquo;s security policies when assigning administrative permissions.</p>
+<h4 id="lab-modules">Lab Modules</h4>
+<ol>
 <li><a href="/3-aws-role/3.1-create-admin-role/">Create Admin Role</a></li>
 <li><a href="/3-aws-role/3.2-create-operator-user/">Create OperatorUser</a></li>
-</ul>
+</ol>
 
 
 
@@ -1081,19 +1091,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

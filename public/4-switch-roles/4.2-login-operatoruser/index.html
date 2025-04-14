@@ -1,32 +1,32 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Login OperatorUser :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
+    <title>Access AWS Console as OperatorUser :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         active
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/4-switch-roles/4.2-login-operatoruser/" selected>English</option>
+                      <option id="en" value="/4-switch-roles/4.2-login-operatoruser/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/4-switch-roles/4.2-login-operatoruser/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/4-switch-roles/4.2-login-operatoruser/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -703,7 +703,7 @@
             
           
           
-            <a href='/'>Administering access rights with IAM</a> > <a href='/4-switch-roles/'>Switch Role</a> > Login OperatorUser
+            <a href='/'>Administering access rights with IAM</a> > <a href='/4-switch-roles/'>Switch Role</a> > Access AWS Console as OperatorUser
           
         
           
@@ -718,7 +718,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#login-user-operatoruser">Login user OperatorUser</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -736,7 +740,7 @@
           
             <h1>
               
-              Login OperatorUser
+              Access AWS Console as OperatorUser
             </h1>
           
 
@@ -744,25 +748,49 @@
 
 
 
-	<h2 id="login-user-operatoruser">Login user OperatorUser</h2>
+	<h4 id="accessing-the-aws-management-console-as-operatoruser">Accessing the AWS Management Console as OperatorUser</h4>
+<p>ℹ️ <strong>Overview</strong>
+After configuring the necessary permissions, you&rsquo;ll need to sign in as the OperatorUser to begin using role-based access. This section guides you through the secure login process.</p>
+<p>🔒 <strong>Security Note</strong>
+Always access the AWS Console through your organization&rsquo;s approved sign-in URL and ensure you&rsquo;re using a secure network connection.</p>
+<h4 id="implementation-steps">Implementation Steps</h4>
 <ol>
 <li>
-<p>Once the Policy has been created, navigate to the <strong>Security credentials</strong> tab.</p>
+<p>Locate your AWS account sign-in URL:</p>
 <ul>
-<li>Copy the path for logging into the AWS account using the <strong>OperatorUser</strong> user.</li>
+<li>Navigate to the <strong>Security credentials</strong> tab in IAM</li>
+<li>Find and copy your account&rsquo;s unique AWS sign-in URL</li>
+<li>This URL is specifically formatted for IAM user access</li>
 </ul>
-<p><img alt="AWS IAM" src="/images/7/0001.png?featherlight=false&width=90pc"></p>
+<p><img alt="AWS IAM Console - Sign-in URL Location" src="/images/7/0001.png?featherlight=false&width=90pc"></p>
 </li>
 <li>
-<p>Open a new browser window and paste the link, then enter the <strong>IAM username</strong> and <strong>Password</strong> information.</p>
-<p>Click on <strong>Sign in</strong>.</p>
-<p><img alt="AWS IAM" src="/images/7/0002.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>When you access the IAM service console, you&rsquo;ll observe a notification as shown in the image below:</p>
-<p><img alt="AWS IAM" src="/images/7/0003.png?featherlight=false&width=90pc"></p>
+<p>Sign in as OperatorUser:</p>
+<ul>
+<li>Open a new private/incognito browser window</li>
+<li>Navigate to your copied AWS sign-in URL</li>
+<li>Enter your <strong>IAM user name</strong> (OperatorUser)</li>
+<li>Provide your password</li>
+<li>Select <strong>Sign in</strong></li>
+</ul>
+<p><img alt="AWS IAM Sign-in Page" src="/images/7/0002.png?featherlight=false&width=90pc"></p>
 </li>
 </ol>
+<p>💡 <strong>Pro Tip</strong>
+Using a private/incognito window prevents credential conflicts if you&rsquo;re managing multiple AWS accounts or roles.</p>
+<ol start="3">
+<li>
+<p>Verify successful login:</p>
+<ul>
+<li>Upon accessing the IAM console</li>
+<li>You&rsquo;ll see a notification indicating your current access level</li>
+<li>This confirms you&rsquo;re logged in as OperatorUser</li>
+</ul>
+<p><img alt="AWS IAM Console - Login Confirmation" src="/images/7/0003.png?featherlight=false&width=90pc"></p>
+</li>
+</ol>
+<p>⚠️ <strong>Warning</strong>
+If you don&rsquo;t see the expected notification or have access issues, verify that the OperatorUser was properly configured with the correct permissions.</p>
 
 
 
@@ -1095,19 +1123,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

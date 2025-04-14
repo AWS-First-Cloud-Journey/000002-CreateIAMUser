@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="vi" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Tạo IAM Role và IAM User :: Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/\/vi";
+        var baseurl = "\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -363,7 +363,7 @@
         
         ">
       <a href="/vi/3-aws-role/3.1-create-admin-role/">
-          <b>3.1 </b>Tạo Admin Role
+           <b> 3.1 </b> Tạo Admin Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -420,13 +420,13 @@
  
   
     
-    <li data-nav-id="/vi/4-switch-roles/" title="Chuyển Role" class="dd-item 
+    <li data-nav-id="/vi/4-switch-roles/" title="Chuyển đổi IAM Role" class="dd-item 
         
         
         
         ">
       <a href="/vi/4-switch-roles/">
-           <b> 4. </b> Chuyển Role
+           <b> 4. </b> Chuyển đổi IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/3-aws-role/">English</option>
+                      <option id="en" value="/3-aws-role/">English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/3-aws-role/" selected>Tiếng Việt</option>
+                      <option id="vi" value="/vi/3-aws-role/" selected>Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -742,21 +742,50 @@
 
 
 
-	<p>IAM Role là tính năng giúp việc nâng cao tính bảo mật trên AWS. Một IAM Role có thể được gán tạm thời cho các IAM User và các tài nguyên AWS trong nội bộ (internal) hoặc bên ngoài (external) tài khoản của bạn. Giả sử, khi một IAM User tiếp nhận (assume) một IAM Role, IAM User đó sẽ tạm thời có được những quyền hạn của IAM Role đó.</p>
-<p>Bạn nên sử dụng IAM Role khi bạn muốn cung cấp quyền truy cập ngắn hạn cho một IAM User hoặc tài nguyên AWS.</p>
-<p>Trong phần thực hành này, chúng ta sẽ:</p>
+	<h4 id="giới-thiệu-về-aws-iam-roles">Giới thiệu về AWS IAM Roles</h4>
+<p>ℹ️ <strong>Tổng quan</strong>
+AWS Identity and Access Management (IAM) Roles là một tính năng bảo mật quan trọng cho phép bạn ủy quyền truy cập tạm thời cho các thực thể khác nhau trong AWS. IAM Roles có thể được gán cho:</p>
 <ul>
-<li>Tạo một IAM Role <strong>Admin</strong> được gán IAM Policy <strong>AdministratorAccess</strong>;</li>
-<li>Tạo thêm 1 IAM User có tên là <strong>OperatorUser</strong>;</li>
-<li>và cho phép <strong>OperatorUser</strong> được sử dụng role này.</li>
+<li>IAM Users trong tài khoản của bạn</li>
+<li>Tài nguyên AWS (như EC2 instances, Lambda functions)</li>
+<li>Người dùng từ tài khoản AWS khác</li>
+<li>Dịch vụ bên thứ ba được tích hợp</li>
 </ul>
-<h4 id="nội-dung">Nội dung</h4>
+<p>🔒 <strong>Security Note</strong></p>
+<ul>
+<li>IAM Roles tuân theo nguyên tắc đặc quyền tối thiểu</li>
+<li>Quyền truy cập được cấp tạm thời và tự động hết hạn</li>
+<li>Không cần quản lý thông tin xác thực dài hạn</li>
+<li>Hỗ trợ luân chuyển tự động của thông tin xác thực</li>
+</ul>
+<p>💡 <strong>Pro Tip</strong>
+Sử dụng IAM Roles khi:</p>
+<ul>
+<li>Cần cấp quyền truy cập tạm thời</li>
+<li>Muốn tránh lưu trữ thông tin xác thực dài hạn</li>
+<li>Thực hiện tương tác giữa các dịch vụ AWS</li>
+<li>Triển khai các giải pháp serverless</li>
+</ul>
+<h4 id="mục-tiêu-thực-hành">Mục tiêu thực hành</h4>
+<p>Trong phần này, chúng ta sẽ:</p>
+<ol>
+<li>Tạo IAM Role <strong>Admin</strong> với policy <strong>AdministratorAccess</strong></li>
+<li>Tạo IAM User <strong>OperatorUser</strong></li>
+<li>Cấu hình cho phép <strong>OperatorUser</strong> assume IAM Role Admin</li>
+</ol>
+<p>⚠️ <strong>Lưu ý quan trọng</strong>
+Khi làm việc với IAM Role có quyền Administrator:</p>
+<ul>
+<li>Chỉ cấp quyền assume role cho những user thực sự cần thiết</li>
+<li>Thiết lập giới hạn thời gian session</li>
+<li>Theo dõi việc sử dụng role thông qua AWS CloudTrail</li>
+<li>Định kỳ đánh giá lại các quyền đã cấp</li>
+</ul>
+<h4 id="nội-dung-chi-tiết">Nội dung chi tiết</h4>
 <ul>
 <li><a href="/vi/3-aws-role/3.1-create-admin-role/">Tạo Admin Role</a></li>
 <li><a href="/vi/3-aws-role/3.2-create-operator-user/">Tạo OperatorUser</a></li>
 </ul>
-<!-- raw HTML omitted -->
-<!-- raw HTML omitted -->
 
 
 
@@ -1085,19 +1114,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744285"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744285"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744285"></script>
-    <script src="/js/jquery.sticky.js?1733744285"></script>
-    <script src="/js/featherlight.min.js?1733744285"></script>
-    <script src="/js/highlight.pack.js?1733744285"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744285"></script>
-    <script src="/js/learn.js?1733744285"></script>
-    <script src="/js/hugo-learn.js?1733744285"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744285" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744285"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Create Admin Role :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/3-aws-role/3.1-create-admin-role/" selected>English</option>
+                      <option id="en" value="/3-aws-role/3.1-create-admin-role/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/3-aws-role/3.1-create-admin-role/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/3-aws-role/3.1-create-admin-role/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -718,7 +718,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#create-admin-role">Create Admin Role</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -744,57 +748,104 @@
 
 
 
-	<h2 id="create-admin-role">Create Admin Role</h2>
+	<h4 id="creating-an-iam-admin-role">Creating an IAM Admin Role</h4>
+<p>ℹ️ <strong>Overview</strong>
+In this section, you will create an IAM Role with administrative permissions that can be assumed by trusted entities within your AWS account. This implements the AWS security principle of temporary, role-based access.</p>
+<p>🔒 <strong>Security Note</strong>
+IAM Roles provide more secure access management compared to long-term credentials, as they issue temporary security credentials with automatic rotation.</p>
+<h4 id="implementation-steps">Implementation Steps</h4>
 <ol>
 <li>
-<p>Access the management interface of the IAM service.</p>
+<p>Navigate to the <strong>IAM Console</strong>:</p>
+<ul>
+<li>Access the AWS Management Console</li>
+<li>Search for and select &ldquo;IAM&rdquo; in the services search bar</li>
+</ul>
 </li>
 <li>
-<p>In the left sidebar, select <strong>Roles</strong>, and then select <strong>Create role</strong>.</p>
+<p>Create a new role:</p>
+<ul>
+<li>In the left navigation pane, select <strong>Roles</strong></li>
+<li>Click <strong>Create role</strong></li>
+</ul>
 </li>
 </ol>
 <p><img alt="AWS IAM" src="/images/5/0001.png?featherlight=false&width=90pc"></p>
 <ol start="3">
-<li>Click <strong>AWS account</strong> to create a role to be used in your existing account or any other AWS accounts.</li>
+<li>Select the trusted entity type:
+<ul>
+<li>Choose <strong>AWS account</strong></li>
+<li>This allows the role to be used within your AWS account or other trusted AWS accounts</li>
+</ul>
+</li>
 </ol>
 <p><img alt="AWS IAM" src="/images/5/0002.png?featherlight=false&width=90pc"></p>
 <ol start="4">
-<li>
-<p>Click <strong>Another AWS account</strong>:</p>
+<li>Configure trust relationship:
 <ul>
-<li>With <strong>Account ID</strong>, enter the AWS account ID of the current account you are using.
-(To see your account ID, click on your account name in the upper right corner.)</li>
-<li>Select <strong>Next</strong>.</li>
+<li>Select <strong>Another AWS account</strong></li>
+<li>Enter your AWS account ID in the <strong>Account ID</strong> field</li>
+<li>To find your account ID, check the upper right corner of the console</li>
+<li>Click <strong>Next</strong></li>
 </ul>
 </li>
-<li>
-<p>Type <code>AdministratorAccess</code> in the search bar, enter, and tick <strong>AdministratorAccess</strong>.</p>
-<p>Thus, you have allowed this IAM Role to have Admin access to your main account&rsquo;s AWS resources.</p>
-<p>Select <strong>Next</strong>.</p>
+</ol>
+<p>💡 <strong>Pro Tip</strong>
+Save your AWS account ID in a secure location - you&rsquo;ll need it frequently for IAM configurations and cross-account access.</p>
+<ol start="5">
+<li>Assign permissions:
+<ul>
+<li>Search for <code>AdministratorAccess</code> in the permissions filter</li>
+<li>Select the <strong>AdministratorAccess</strong> managed policy</li>
+<li>Click <strong>Next</strong></li>
+</ul>
 </li>
 </ol>
+<p>⚠️ <strong>Warning</strong>
+The AdministratorAccess policy grants full access to all AWS services and resources. Follow your organization&rsquo;s security policies when assigning this level of access.</p>
 <p><img alt="AWS IAM" src="/images/5/0003.png?featherlight=false&width=90pc"></p>
 <ol start="6">
-<li>For <strong>Role name</strong>, enter a name for the role, for example, <code>AdminRole</code>.</li>
+<li>Configure role details:
+<ul>
+<li>Enter a descriptive name (e.g., <code>AdminRole</code>)</li>
+<li>(Optional) Add a description explaining the role&rsquo;s purpose</li>
+<li>Review the trust policy and permissions</li>
+</ul>
+</li>
 </ol>
 <p><img alt="AWS IAM" src="/images/5/0004.png?featherlight=false&width=90pc"></p>
-<blockquote>
-<p><strong>Note:</strong>
-The role name must be unique to your AWS account. Names are not case-sensitive.
-For example, the old role name ADMINUSER and creating a new role name adminuser will not work.</p>
-</blockquote>
+<p>ℹ️ <strong>Important</strong>
+Role names must be unique within your AWS account and are not case-sensitive. For example, you cannot create &lsquo;AdminRole&rsquo; if &lsquo;adminrole&rsquo; already exists.</p>
 <ol start="7">
-<li>Select <strong>Create role</strong>.</li>
+<li>Review and create:
+<ul>
+<li>Verify all configurations are correct</li>
+<li>Click <strong>Create role</strong></li>
+</ul>
+</li>
 </ol>
 <p><img alt="AWS IAM" src="/images/5/0005.png?featherlight=false&width=90pc"></p>
 <ol start="8">
-<li>Complete the role creation.</li>
+<li>Confirm role creation:
+<ul>
+<li>You should see a success message</li>
+<li>The role is now ready for use</li>
+</ul>
+</li>
 </ol>
 <p><img alt="AWS IAM" src="/images/5/0006.png?featherlight=false&width=90pc"></p>
 <ol start="9">
-<li>View detailed information about the role.</li>
+<li>Review role details:
+<ul>
+<li>Access the role&rsquo;s summary page</li>
+<li>Note the role ARN and trusted entities</li>
+<li>Verify the attached permissions</li>
+</ul>
+</li>
 </ol>
 <p><img alt="AWS IAM" src="/images/5/0007.png?featherlight=false&width=90pc"></p>
+<p>💡 <strong>Pro Tip</strong>
+Consider implementing additional security controls such as permission boundaries or trust policy conditions to further restrict role access based on your security requirements.</p>
 
 
 
@@ -1124,19 +1175,19 @@ For example, the old role name ADMINUSER and creating a new role name adminuser 
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

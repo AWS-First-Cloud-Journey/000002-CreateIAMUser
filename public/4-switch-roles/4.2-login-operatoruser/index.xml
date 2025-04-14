@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Login OperatorUser on MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
-    <link>//localhost:1313/4-switch-roles/4.2-login-operatoruser/</link>
-    <description>Recent content in Login OperatorUser on MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</description>
-    <generator>Hugo</generator>
+    <title>Access AWS Console as OperatorUser on MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
+    <link>/4-switch-roles/4.2-login-operatoruser/</link>
+    <description>Recent content in Access AWS Console as OperatorUser on MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</description>
+    <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <atom:link href="//localhost:1313/4-switch-roles/4.2-login-operatoruser/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="/4-switch-roles/4.2-login-operatoruser/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

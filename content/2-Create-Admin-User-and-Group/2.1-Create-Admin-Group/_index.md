@@ -6,32 +6,47 @@ chapter : false
 pre : " <b> 2.1 </b> "
 ---
 
-## Create Admin Group
+#### Creating an IAM Admin Group
 
-1. **Login to Dashboard** at [AWS Web Service page](https://aws.amazon.com/)
+ℹ️ **Overview**
+In this section, you will create an IAM Group with administrative permissions to centrally manage AWS administrators. This follows AWS best practices for identity and access management.
 
-2. Click on the account name in the upper right corner and select **Security Credentials**
+🔒 **Security Note**
+Managing admin permissions through IAM Groups is a security best practice that enables centralized access control and simplified permission updates.
+
+#### Implementation Steps
+
+1. Access the **AWS Management Console** at [AWS Web Service page](https://aws.amazon.com/)
+
+2. Click your AWS account name in the upper right corner and select **Security Credentials**
 
 ![AWS IAM](/images/1/0001.png?featherlight=false&width=90pc)
 
-> **Tip:** In case you do not see the **Security Credentials** menu, you can click on the search icon and enter **IAM**.
-Then click on the IAM service to access the IAM service management interface.
+💡 **Pro Tip**
+You can quickly access IAM by:
+- Using the search bar in AWS Management Console
+- Typing "IAM"
+- Selecting IAM from the search results
 
 ![AWS IAM](/images/1/0002.png?featherlight=false&width=90pc)
 
-3. In the left sidebar, select **User Groups** and then select **Create Group**
+3. In the navigation pane on the left, select **User Groups** then click **Create Group**
 
 ![AWS IAM](/images/1/0003.png?featherlight=false&width=90pc)
 
-4. Under **Name the group**, enter a Group name (Example: *AdminGroup*) and scroll down.
+4. Under **Name the group**, enter your group name (Example: *AdminGroup*)
 
 ![AWS IAM](/images/1/0004.png?featherlight=false&width=90pc)
 
-5. In the **Attach permissions policies** section, type `AdministratorAccess` in the search bar and press Enter.
-From the list that appears, select **AdministratorAccess**. Finally, select **Create Group**.
+5. In the **Attach permissions policies** section:
+   - Search for `AdministratorAccess`
+   - Select the **AdministratorAccess** policy from the list
+   - Click **Create Group**
+
+⚠️ **Warning**: The AdministratorAccess policy grants full access to your AWS account. Use caution when assigning this policy and only grant it to trusted administrators.
 
 ![AWS IAM](/images/1/0005.png?featherlight=false&width=90pc)
 
-6. Finish creating an admin group.
+6. Confirm that the Admin Group has been successfully created
 
 ![AWS IAM](/images/1/0006.png?featherlight=false&width=90pc)

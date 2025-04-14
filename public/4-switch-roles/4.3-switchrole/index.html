@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Switch role :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/4-switch-roles/4.3-switchrole/" selected>English</option>
+                      <option id="en" value="/4-switch-roles/4.3-switchrole/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/4-switch-roles/4.3-switchrole/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/4-switch-roles/4.3-switchrole/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -718,7 +718,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#implement-switch-role">Implement Switch Role</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -744,46 +748,66 @@
 
 
 
-	<h2 id="implement-switch-role">Implement Switch Role</h2>
+	<h4 id="implementing-iam-role-switching">Implementing IAM Role Switching</h4>
+<p>ℹ️ <strong>Overview</strong>
+Role switching allows IAM users to temporarily assume different permissions through role assumption. This section guides you through the process of switching to the AdminRole.</p>
+<p>🔒 <strong>Security Note</strong>
+Role switching provides temporary credentials and follows the principle of least privilege, making it more secure than permanent access assignments.</p>
+<h4 id="implementation-steps">Implementation Steps</h4>
 <ol>
 <li>
-<p>After successfully logging in, click on the user name <strong>OperatorUser</strong> in the upper right corner menu.</p>
+<p>Access role switching interface:</p>
 <ul>
-<li>Click <strong>Switch Roles</strong></li>
+<li>In the AWS Management Console navigation bar</li>
+<li>Click your username (<strong>OperatorUser</strong>)</li>
+<li>Select <strong>Switch Roles</strong></li>
 </ul>
-<p><img alt="AWS IAM" src="/images/8/0001.png?featherlight=false&width=90pc"></p>
+<p><img alt="AWS IAM Role Switch Menu" src="/images/8/0001.png?featherlight=false&width=90pc"></p>
 </li>
 <li>
-<p>Click <strong>Switch Role</strong>.</p>
-<p><img alt="AWS IAM" src="/images/8/0002.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>On the <strong>Switch Role</strong> page:</p>
+<p>Initialize role switch:</p>
 <ul>
-<li><strong>Account:</strong> Enter the Account ID we are using.</li>
-<li><strong>Role:</strong> Enter the name of the role you created earlier, <strong>AdminRole</strong>.</li>
-<li><strong>Color:</strong> Set the color for the account to distinguish it.</li>
-<li>Click <strong>Switch Role</strong>.</li>
+<li>On the role history page</li>
+<li>Click <strong>Switch Role</strong> to begin the process</li>
 </ul>
-<p><img alt="AWS IAM" src="/images/8/0003.png?featherlight=false&width=90pc"></p>
+<p><img alt="AWS IAM Role Switch Interface" src="/images/8/0002.png?featherlight=false&width=90pc"></p>
 </li>
 <li>
-<p>After successfully switching roles, you will see the name has changed to <strong>AdminRole</strong>. You can also return to <strong>OperatorUser</strong> by clicking <strong>Switch back</strong>. You now have the <strong>AdministratorAccess</strong> permission that we assigned to the <strong>Admin Role</strong>.</p>
-<p><img alt="AWS IAM" src="/images/8/0004.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>Congratulations on completing the lab!</p>
-<p>Through this lab, you have learned:</p>
+<p>Configure role switch parameters:</p>
 <ul>
-<li>How to create IAM Group, User, and Role.</li>
-<li>How to assign a policy.</li>
-<li>How to assign an inline policy (assign to OperatorUser).</li>
-<li>How to log in using IAM User.</li>
-<li>How to implement switch role.</li>
+<li><strong>Account:</strong> Enter your AWS Account ID</li>
+<li><strong>Role:</strong> Type <strong>AdminRole</strong></li>
+<li><strong>Display Name:</strong> Defaults to role name</li>
+<li><strong>Color:</strong> Choose a distinct color for visual identification</li>
+<li>Select <strong>Switch Role</strong> to complete</li>
 </ul>
-<p><img alt="AWS IAM" src="/images/8/0005.png?featherlight=false&width=90pc"></p>
+<p><img alt="AWS IAM Role Configuration" src="/images/8/0003.png?featherlight=false&width=90pc"></p>
 </li>
 </ol>
+<p>💡 <strong>Pro Tip</strong>
+Choose contrasting colors for different roles to easily identify your current access context in the AWS Console.</p>
+<ol start="4">
+<li>
+<p>Verify role switch success:</p>
+<ul>
+<li>Confirm the navigation bar now shows <strong>AdminRole</strong></li>
+<li>Note the <strong>Switch back</strong> option to return to OperatorUser</li>
+<li>You now have <strong>AdministratorAccess</strong> permissions</li>
+</ul>
+<p><img alt="AWS IAM Role Switch Confirmation" src="/images/8/0004.png?featherlight=false&width=90pc"></p>
+</li>
+</ol>
+<h4 id="lab-completion-summary">Lab Completion Summary</h4>
+<p>ℹ️ <strong>Congratulations!</strong> You have successfully completed this IAM security lab.</p>
+<p>Key concepts mastered:</p>
+<ul>
+<li>IAM identity management (Groups, Users, Roles)</li>
+<li>AWS policy attachment methods</li>
+<li>Inline policy implementation</li>
+<li>IAM user authentication</li>
+<li>Role assumption and switching</li>
+</ul>
+<p><img alt="AWS IAM Lab Complete" src="/images/8/0005.png?featherlight=false&width=90pc"></p>
 
 
 
@@ -1103,7 +1127,7 @@
 	 
 	 
 		
-			<a class="nav nav-prev" href="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser"> <i class="fa fa-chevron-left"></i></a>
+			<a class="nav nav-prev" href="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser"> <i class="fa fa-chevron-left"></i></a>
 		
 		
 			<a class="nav nav-next" href="/5-cleanup/" title="Clean up resources" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
@@ -1116,19 +1140,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

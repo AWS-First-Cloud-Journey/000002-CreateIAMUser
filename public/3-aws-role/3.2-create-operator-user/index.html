@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Create OperatorUser :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/3-aws-role/3.2-create-operator-user/" selected>English</option>
+                      <option id="en" value="/3-aws-role/3.2-create-operator-user/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/3-aws-role/3.2-create-operator-user/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/3-aws-role/3.2-create-operator-user/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -718,7 +718,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#create-operator-user">Create Operator User</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -744,78 +748,75 @@
 
 
 
-	<h2 id="create-operator-user">Create Operator User</h2>
+	<h4 id="creating-an-iam-operator-user">Creating an IAM Operator User</h4>
+<p>ℹ️ <strong>Overview</strong>
+In this section, you will create an IAM User who will operate with role-based permissions. This follows AWS security best practices by implementing the principle of least privilege through role assumption.</p>
+<p>🔒 <strong>Security Note</strong>
+Creating dedicated operator users with role-based access provides better security control and audit capabilities compared to direct policy attachments.</p>
+<h4 id="implementation-steps">Implementation Steps</h4>
 <ol>
 <li>
-<p>Use the <strong>AdminUser</strong> account you used to sign in earlier.</p>
-<p>Go to the AWS Management Console and enter &ldquo;IAM&rdquo; in the search bar.</p>
-<p>Then click on the search result for <strong>IAM</strong>.</p>
-<blockquote>
-<p><strong>Note:</strong> You can search for any AWS service by typing keywords in the search bar.</p>
-</blockquote>
+<p>Access the IAM Console:</p>
+<ul>
+<li>Sign in using your <strong>AdminUser</strong> credentials</li>
+<li>In the AWS Management Console search bar, enter &ldquo;IAM&rdquo;</li>
+<li>Select <strong>IAM</strong> from the search results</li>
+</ul>
 <p><img alt="AWS IAM" src="/images/4/0001.png?featherlight=false&width=90pc"></p>
 </li>
 <li>
-<p>In the left navigation bar, choose <strong>Users</strong>, then select <strong>Add Users</strong>.</p>
+<p>Navigate to user creation:</p>
+<ul>
+<li>In the left navigation pane, select <strong>Users</strong></li>
+<li>Click <strong>Add users</strong></li>
+</ul>
 <p><img alt="AWS IAM" src="/images/4/0002.png?featherlight=false&width=90pc"></p>
 </li>
 <li>
-<p>On the <strong>Specify user details</strong> page, under <strong>User details</strong>, provide a name for the new user in the <strong>User name</strong> field. This will be their AWS login. For example, <strong>OperateUser</strong>.</p>
+<p>Configure user details:</p>
 <ul>
-<li>
-<p>Choosing <strong>Provide user access to the AWS Management Console</strong> (optional) creates an AWS Management Console login for the new user.</p>
-</li>
-<li>
-<p>You&rsquo;ll be prompted whether to grant access to the dashboard for a single person. It&rsquo;s recommended to create users in IAM Identity Center instead of IAM.</p>
-</li>
-<li>
-<p>To switch to creating users in IAM Identity Center, select <strong>Specify a user in Identity Center</strong>.</p>
-</li>
-<li>
-<p>If IAM Identity Center is not enabled, selecting this option will redirect you to the services page in the control panel where you can enable it. Refer to <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/getting-started.html">this guide</a> in the AWS IAM Identity Center User Guide for detailed steps (based on AWS Single Sign-On).</p>
-</li>
-<li>
-<p>If IAM Identity Center is enabled, selecting this option will take you to the &ldquo;Specify User Details&rdquo; page in IAM Identity Center. Refer to <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/addusers.html">this guide</a> in the AWS IAM Identity Center User Guide for details (based on AWS Single Sign-On).</p>
-</li>
-<li>
-<p>If you cannot use IAM Identity Center, select <strong>I want to create an IAM user</strong>.</p>
-</li>
-<li>
-<p>For the Console password, choose one of the following options:</p>
-<ul>
-<li>
-<p><strong>Autogenerated password</strong>: The user will receive a randomly generated password that adheres to the account password policy. You can view or download passwords on the Get Passwords page.</p>
-</li>
-<li>
-<p><strong>Custom password</strong>: Assign a password that you enter in the box.</p>
-</li>
+<li>Enter a username (e.g., <strong>OperatorUser</strong>)</li>
+<li>Select <strong>Provide user access to the AWS Management Console</strong></li>
+<li>Choose <strong>I want to create an IAM user</strong></li>
 </ul>
 </li>
-<li>
-<p>Uncheck <strong>Users must create a new password at next sign-in (recommended)</strong>, which is selected by default, to ensure users are not required to change their password upon first login.</p>
-</li>
-<li>
-<p>Select <strong>Next</strong>.</p>
-</li>
-</ul>
+</ol>
+<p>💡 <strong>Pro Tip</strong>
+While creating IAM Users is still supported, consider using AWS IAM Identity Center (successor to AWS SSO) for enterprise environments to enable centralized access management.</p>
 <p><img alt="AWS IAM" src="/images/03/0001.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>Select <strong>Next</strong>.</p>
-<p><img alt="AWS IAM" src="/images/03/0002.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>(Optional) On the <strong>Review and create</strong> page, under <strong>Tags</strong>, you can add additional user data by creating key-value pair tags.</p>
+<ol start="4">
+<li>Set password options:
 <ul>
-<li>Review all your selections up to this point. When ready to proceed, click <strong>Create user</strong>.</li>
+<li>Choose either <strong>Autogenerated password</strong> or <strong>Custom password</strong></li>
+<li>Consider whether to require a password change at first login</li>
+<li>Click <strong>Next</strong></li>
+</ul>
+</li>
+</ol>
+<p>⚠️ <strong>Warning</strong>
+Store and communicate initial passwords securely. Never share credentials through unsecured channels.</p>
+<p><img alt="AWS IAM" src="/images/03/0002.png?featherlight=false&width=90pc"></p>
+<ol start="5">
+<li>
+<p>Review and create:</p>
+<ul>
+<li>(Optional) Add tags to help organize and track your IAM users</li>
+<li>Review all configurations</li>
+<li>Click <strong>Create user</strong></li>
 </ul>
 <p><img alt="AWS IAM" src="/images/03/0003.png?featherlight=false&width=90pc"></p>
 </li>
 <li>
-<p>OperateUser creation successful.</p>
+<p>Confirm successful creation:</p>
+<ul>
+<li>Verify the user appears in the IAM users list</li>
+<li>Save or securely share any generated credentials</li>
+</ul>
 <p><img alt="AWS IAM" src="/images/03/0004.png?featherlight=false&width=90pc"></p>
 </li>
 </ol>
+<p>💡 <strong>Pro Tip</strong>
+Consider enabling Multi-Factor Authentication (MFA) for this operator account to add an extra layer of security.</p>
 
 
 
@@ -1148,19 +1149,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

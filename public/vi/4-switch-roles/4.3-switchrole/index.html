@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="vi" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Chuyển đổi role :: Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/\/vi";
+        var baseurl = "\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -363,7 +363,7 @@
         
         ">
       <a href="/vi/3-aws-role/3.1-create-admin-role/">
-          <b>3.1 </b>Tạo Admin Role
+           <b> 3.1 </b> Tạo Admin Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -420,13 +420,13 @@
  
   
     
-    <li data-nav-id="/vi/4-switch-roles/" title="Chuyển Role" class="dd-item 
+    <li data-nav-id="/vi/4-switch-roles/" title="Chuyển đổi IAM Role" class="dd-item 
         parent
         
         
         ">
       <a href="/vi/4-switch-roles/">
-           <b> 4. </b> Chuyển Role
+           <b> 4. </b> Chuyển đổi IAM Role
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/4-switch-roles/4.3-switchrole/">English</option>
+                      <option id="en" value="/4-switch-roles/4.3-switchrole/">English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/4-switch-roles/4.3-switchrole/" selected>Tiếng Việt</option>
+                      <option id="vi" value="/vi/4-switch-roles/4.3-switchrole/" selected>Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -703,7 +703,7 @@
             
           
           
-            <a href='/vi/'>Quản trị quyền truy cập với IAM</a> > <a href='/vi/4-switch-roles/'>Chuyển Role</a> > Chuyển đổi role
+            <a href='/vi/'>Quản trị quyền truy cập với IAM</a> > <a href='/vi/4-switch-roles/'>Chuyển đổi IAM Role</a> > Chuyển đổi role
           
         
           
@@ -748,50 +748,64 @@
 
 
 
-	<h4 id="thực-hiện-switch-role">Thực hiện switch role</h4>
+	<h4 id="thực-hiện-chuyển-đổi-iam-role">Thực hiện chuyển đổi IAM Role</h4>
+<p>ℹ️ <strong>Tổng quan</strong>
+Trong phần này, bạn sẽ thực hiện chuyển đổi từ OperatorUser sang AdminRole để nhận các quyền administrator tạm thời. Quá trình này cho phép bạn làm việc với quyền nâng cao mà không cần cấp quyền trực tiếp cho user.</p>
+<h4 id="các-bước-thực-hiện">Các bước thực hiện</h4>
 <ol>
-<li>Sau khi đăng nhập thành công, bạn click vào tên <strong>OperatorUser</strong> ở menu góc trên bên phải.
+<li>Truy cập menu chuyển đổi role:
 <ul>
-<li>Click <strong>Switch Roles</strong></li>
+<li>Click vào tên <strong>OperatorUser</strong> ở góc trên bên phải</li>
+<li>Chọn <strong>Switch Roles</strong></li>
 </ul>
 </li>
 </ol>
 <p><img alt="AWS IAM" src="/images/8/0001.png?featherlight=false&width=90pc"></p>
 <ol start="2">
-<li>Click <strong>Switch Role</strong>.</li>
+<li>Khởi tạo quá trình chuyển role:
+<ul>
+<li>Click <strong>Switch Role</strong> để bắt đầu</li>
+</ul>
+</li>
 </ol>
 <p><img alt="AWS IAM" src="/images/8/0002.png?featherlight=false&width=90pc"></p>
 <ol start="3">
-<li>Tại trang <strong>Switch Role</strong>:
+<li>Cấu hình thông tin chuyển role:
 <ul>
-<li><strong>Account:</strong> nhập Account ID chúng ta đang sử dụng</li>
-<li><strong>Role:</strong> nhập tên role <strong>AdminRole</strong> mà bạn đã tạo ra trước đó</li>
-<li><strong>Color:</strong> thiết lập màu cho tài khoản nhằm phân biệt tài khoản</li>
-<li>Click <strong>Switch Role</strong>.</li>
+<li><strong>Account</strong>: Nhập AWS Account ID của bạn</li>
+<li><strong>Role</strong>: Nhập <strong>AdminRole</strong> đã tạo trước đó</li>
+<li><strong>Color</strong>: Chọn màu để phân biệt role (tùy chọn)</li>
+<li>Click <strong>Switch Role</strong> để xác nhận</li>
 </ul>
 </li>
 </ol>
+<p>💡 <strong>Pro Tip</strong>
+Sử dụng màu sắc khác nhau cho các role để dễ dàng nhận biết khi làm việc với nhiều role</p>
 <p><img alt="AWS IAM" src="/images/8/0003.png?featherlight=false&width=90pc"></p>
 <ol start="4">
-<li>
-<p>Sau khi switch role thành công bạn có thể thấy tên đã chuyển sang <strong>AdminRole</strong>. Bạn cũng có thể trở vể <strong>OperatorUser</strong> bằng cách click vào <strong>Switch back</strong>.</p>
-<p>Hiện tại bạn đã có quyền <strong>AdministratorAccess</strong> mà chúng ta đã gán cho <strong>Admin Role</strong>.</p>
-</li>
-</ol>
-<p><img alt="AWS IAM" src="/images/8/0004.png?featherlight=false&width=90pc"></p>
-<ol start="5">
-<li>
-<p>Chúc mừng bạn đã hoàn tất bài lab.</p>
-<p>Thông qua bài lab này bạn đã nắm được:</p>
+<li>Xác nhận chuyển role thành công:
 <ul>
-<li>Cách tạo IAM Group, User, Role.</li>
-<li>Cách gán một policy.</li>
-<li>Cách gán một inline policy (gán vào OperatorUser).</li>
-<li>Cách đăng nhập sử dụng IAM User.</li>
-<li>Cách thực hiện switch role.</li>
+<li>Tên role hiển thị sẽ chuyển thành <strong>AdminRole</strong></li>
+<li>Có thể quay lại <strong>OperatorUser</strong> bằng cách click <strong>Switch back</strong></li>
+<li>Bạn đã có đầy đủ quyền <strong>AdministratorAccess</strong></li>
 </ul>
 </li>
 </ol>
+<p>🔒 <strong>Security Note</strong>
+Luôn nhớ chuyển về role có ít quyền hơn khi không cần thiết sử dụng quyền administrator</p>
+<p><img alt="AWS IAM" src="/images/8/0004.png?featherlight=false&width=90pc"></p>
+<h4 id="tổng-kết-bài-thực-hành">Tổng kết bài thực hành</h4>
+<p>ℹ️ <strong>Kiến thức đạt được</strong>
+Qua bài lab này, bạn đã nắm được các kỹ năng:</p>
+<ul>
+<li>Tạo và quản lý IAM Group, User và Role</li>
+<li>Gán policy trực tiếp và inline policy</li>
+<li>Thực hiện đăng nhập với IAM User</li>
+<li>Chuyển đổi giữa các IAM Role</li>
+<li>Áp dụng các nguyên tắc bảo mật AWS IAM</li>
+</ul>
+<p>⚠️ <strong>Lưu ý quan trọng</strong>
+Luôn tuân thủ nguyên tắc đặc quyền tối thiểu và chỉ sử dụng quyền administrator khi thực sự cần thiết</p>
 <p><img alt="AWS IAM" src="/images/8/0005.png?featherlight=false&width=90pc"></p>
 
 
@@ -1125,19 +1139,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744285"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744285"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744285"></script>
-    <script src="/js/jquery.sticky.js?1733744285"></script>
-    <script src="/js/featherlight.min.js?1733744285"></script>
-    <script src="/js/highlight.pack.js?1733744285"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744285"></script>
-    <script src="/js/learn.js?1733744285"></script>
-    <script src="/js/hugo-learn.js?1733744285"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744285" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744285"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

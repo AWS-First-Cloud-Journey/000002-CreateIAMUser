@@ -6,7 +6,7 @@ chapter : false
 pre : " <b> 4.1 </b> "
 ---
 
-## Allow OperatorUser to switch role
+#### Allow OperatorUser to switch role
 
 > ℹ️ When creating the **OperatorUser**, no permissions are initially assigned. To enable the **OperatorUser** to assume the **AdminRole**, specific permissions must be granted to allow this role transition.
 

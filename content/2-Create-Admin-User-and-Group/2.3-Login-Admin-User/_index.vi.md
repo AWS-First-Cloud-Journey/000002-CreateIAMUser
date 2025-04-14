@@ -6,38 +6,69 @@ chapter : false
 pre : " <b> 2.3 </b> "
 ---
 
-#### Đăng nhập vào AdminUser
+#### Đăng nhập vào AWS Management Console với IAM User
 
-1. Trở về dịch vụ IAM, và chọn **Users** ở thanh bên trái.
-2. Nhấn vào tên của IAM User mà bạn vừa chọn.
-3. Trong mục **Summary**, chọn tab **Security credentials**. Nhìn vào dòng **Summary: Console sign-in link** và copy đường link bên cạnh nó. Đây là đường link bạn dùng để đăng nhập vào IAM User.
+ℹ️ **Tổng quan**
+Trong phần này, bạn sẽ học cách đăng nhập vào AWS Management Console bằng IAM User có quyền Administrator đã tạo trước đó. Việc sử dụng IAM User riêng biệt thay vì tài khoản Root là một phương pháp thực hành bảo mật tốt nhất trong AWS.
+
+🔒 **Security Note**
+- Không nên sử dụng tài khoản Root cho các hoạt động hàng ngày
+- Luôn đăng nhập với IAM User có quyền hạn phù hợp
+- Kích hoạt MFA cho tài khoản IAM User ngay sau khi đăng nhập lần đầu
+- Thường xuyên thay đổi mật khẩu theo chính sách bảo mật
+
+#### Các bước thực hiện
+
+1. Truy cập URL đăng nhập IAM User
+   - Mở URL đăng nhập đã lưu từ bước tạo user
+   - Hoặc truy cập IAM Dashboard để lấy URL đăng nhập
 
 ![AWS IAM](/images/3/0001.png?featherlight=false&width=90pc)
 
-
-4. Mở một tab ẩn danh của trình duyệt bạn đang sử dụng và paste đường link ấy vào thanh tìm kiếm. Enter.
+2. Mở cửa sổ trình duyệt ẩn danh (Incognito/Private)
 
 ![AWS IAM](/images/3/0002.png?featherlight=false&width=90pc)
 
-{{% notice info %}}
-Việc đăng nhập bằng tab ẩn danh cho phép bạn đăng nhập vào AWS bằng IAM User mà không cần phải log out khỏi root user trong tab chính.
-{{% /notice %}}
+💡 **Pro Tip**
+Sử dụng cửa sổ ẩn danh giúp:
+- Tránh xung đột phiên đăng nhập giữa các tài khoản AWS
+- Dễ dàng quản lý nhiều phiên đăng nhập cùng lúc
+- Đảm bảo đăng xuất hoàn toàn khi đóng cửa sổ
 
-5. Nhập đúng tên IAM User và password mà bạn đã nhập ở phần **tạo IAM User** ở trên. Nhấn **sign in**.
-
-- Sau đó thực hiện đổi mật khẩu.
+3. Đăng nhập lần đầu:
+   - Nhập Account ID hoặc alias (nếu có)
+   - Nhập IAM Username
+   - Nhập mật khẩu tạm thời từ file .csv
+   - Làm theo hướng dẫn để đổi mật khẩu
 
 ![AWS IAM](/images/02/0002.png?featherlight=false&width=90pc)
 
-- Đăng nhập thành công.
+⚠️ **Lưu ý**
+Mật khẩu mới phải đáp ứng các yêu cầu sau:
+- Tối thiểu 8 ký tự
+- Ít nhất một chữ hoa
+- Ít nhất một chữ thường
+- Ít nhất một số
+- Ít nhất một ký tự đặc biệt
+
+4. Xác nhận đăng nhập thành công
 
 ![AWS IAM](/images/3/0003.png?featherlight=false&width=90pc)
 
-
-6. Chúc mừng, bạn đã truy cập thành công vào tài khoản của bạn dưới danh nghĩa của một IAM User **AdminUser**.
-
+5. Kiểm tra quyền Administrator
 
 ![AWS IAM](/images/3/0004.png?featherlight=false&width=90pc)
 
+💡 **Pro Tip**
+Sau khi đăng nhập thành công:
+- Thiết lập MFA ngay lập tức
+- Tạo bookmark cho URL đăng nhập
+- Kiểm tra và ghi nhớ Region đang làm việc
+- Làm quen với giao diện AWS Management Console
 
-7. Bước tiếp theo, chúng ta sẽ chuyển sang sử dụng IAM Role để nâng cao tính bảo mật hơn cho account của bạn nhé.
+#### Bước tiếp theo
+
+Trong các phần sau, chúng ta sẽ tìm hiểu về:
+- AWS IAM Roles và Use Cases
+- Các phương pháp xác thực nâng cao
+- Quản lý quyền truy cập theo nguyên tắc tối thiểu

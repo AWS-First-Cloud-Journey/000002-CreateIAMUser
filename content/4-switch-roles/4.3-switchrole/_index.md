@@ -6,37 +6,57 @@ chapter : false
 pre : " <b> 4.3 </b> "
 ---
 
+#### Implementing IAM Role Switching
 
-## Implement Switch Role
+ℹ️ **Overview**
+Role switching allows IAM users to temporarily assume different permissions through role assumption. This section guides you through the process of switching to the AdminRole.
 
-1. After successfully logging in, click on the user name **OperatorUser** in the upper right corner menu.
-   - Click **Switch Roles**
+🔒 **Security Note**
+Role switching provides temporary credentials and follows the principle of least privilege, making it more secure than permanent access assignments.
 
-   ![AWS IAM](/images/8/0001.png?featherlight=false&width=90pc)
+#### Implementation Steps
 
-2. Click **Switch Role**.
+1. Access role switching interface:
+   - In the AWS Management Console navigation bar
+   - Click your username (**OperatorUser**)
+   - Select **Switch Roles**
 
-   ![AWS IAM](/images/8/0002.png?featherlight=false&width=90pc)
+   ![AWS IAM Role Switch Menu](/images/8/0001.png?featherlight=false&width=90pc)
 
-3. On the **Switch Role** page:
-   - **Account:** Enter the Account ID we are using.
-   - **Role:** Enter the name of the role you created earlier, **AdminRole**.
-   - **Color:** Set the color for the account to distinguish it.
-   - Click **Switch Role**.
+2. Initialize role switch:
+   - On the role history page
+   - Click **Switch Role** to begin the process
 
-   ![AWS IAM](/images/8/0003.png?featherlight=false&width=90pc)
+   ![AWS IAM Role Switch Interface](/images/8/0002.png?featherlight=false&width=90pc)
 
-4. After successfully switching roles, you will see the name has changed to **AdminRole**. You can also return to **OperatorUser** by clicking **Switch back**. You now have the **AdministratorAccess** permission that we assigned to the **Admin Role**.
+3. Configure role switch parameters:
+   - **Account:** Enter your AWS Account ID
+   - **Role:** Type **AdminRole**
+   - **Display Name:** Defaults to role name
+   - **Color:** Choose a distinct color for visual identification
+   - Select **Switch Role** to complete
 
-   ![AWS IAM](/images/8/0004.png?featherlight=false&width=90pc)
+   ![AWS IAM Role Configuration](/images/8/0003.png?featherlight=false&width=90pc)
 
-5. Congratulations on completing the lab!
-   
-   Through this lab, you have learned:
-   - How to create IAM Group, User, and Role.
-   - How to assign a policy.
-   - How to assign an inline policy (assign to OperatorUser).
-   - How to log in using IAM User.
-   - How to implement switch role.
+💡 **Pro Tip**
+Choose contrasting colors for different roles to easily identify your current access context in the AWS Console.
 
-   ![AWS IAM](/images/8/0005.png?featherlight=false&width=90pc)
+4. Verify role switch success:
+   - Confirm the navigation bar now shows **AdminRole**
+   - Note the **Switch back** option to return to OperatorUser
+   - You now have **AdministratorAccess** permissions
+
+   ![AWS IAM Role Switch Confirmation](/images/8/0004.png?featherlight=false&width=90pc)
+
+#### Lab Completion Summary
+
+ℹ️ **Congratulations!** You have successfully completed this IAM security lab. 
+
+Key concepts mastered:
+- IAM identity management (Groups, Users, Roles)
+- AWS policy attachment methods
+- Inline policy implementation
+- IAM user authentication
+- Role assumption and switching
+
+![AWS IAM Lab Complete](/images/8/0005.png?featherlight=false&width=90pc)

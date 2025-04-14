@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.133.0">
+    <meta name="generator" content="Hugo 0.123.7">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Create Admin User :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1733744284" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1733744284" rel="stylesheet">
-    <link href="/css/hybrid.css?1733744284" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1733744284" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1733744284" rel="stylesheet">
-    <link href="/css/auto-complete.css?1733744284" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1733744284" rel="stylesheet">
-    <link href="/css/theme.css?1733744284" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1733744284" rel="stylesheet">
+    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
+    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
+    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
+    <link href="/css/theme.css?1744602041" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1733744284" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1733744284"></script>
+    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1733744284"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1733744284"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/localhost:1313\/";
+        var baseurl = "\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1733744284"></script>
+<script type="text/javascript" src="/js/search.js?1744602041"></script>
 
     
   </div>
@@ -479,13 +479,13 @@
  
   
     
-    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Login OperatorUser" class="dd-item 
+    <li data-nav-id="/4-switch-roles/4.2-login-operatoruser/" title="Access AWS Console as OperatorUser" class="dd-item 
         
         
         
         ">
       <a href="/4-switch-roles/4.2-login-operatoruser/">
-           <b> 4.2 </b> Login OperatorUser
+           <b> 4.2 </b> Access AWS Console as OperatorUser
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="//localhost:1313/2-create-admin-user-and-group/2.2-create-admin-user/" selected>English</option>
+                      <option id="en" value="/2-create-admin-user-and-group/2.2-create-admin-user/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="//localhost:1313/vi/2-create-admin-user-and-group/2.2-create-admin-user/">Tiếng Việt</option>
+                      <option id="vi" value="/vi/2-create-admin-user-and-group/2.2-create-admin-user/">Tiếng Việt</option>
                     
                   
               
@@ -651,7 +651,7 @@
     <br>
     <br>
         <b> Last Updated </b> <br>
-        <i><font color=orange>10-12-2024</font></i>
+        <i><font color=orange>14-04-2025</font></i>
     </left>
     <left>
         <br>
@@ -718,7 +718,11 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#create-admin-user">Create Admin User</a></li>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 </nav>
     </div>
@@ -744,71 +748,91 @@
 
 
 
-	<h2 id="create-admin-user">Create Admin User</h2>
+	<h4 id="creating-an-iam-admin-user">Creating an IAM Admin User</h4>
+<p>ℹ️ <strong>Overview</strong>
+In this section, you will create an IAM User with administrative access by adding them to your previously created Admin Group. This follows AWS security best practices for identity management.</p>
+<p>🔒 <strong>Security Note</strong>
+Creating individual IAM Users with appropriate permissions is crucial for maintaining security and accountability in your AWS environment.</p>
+<h4 id="implementation-steps">Implementation Steps</h4>
 <ol>
-<li>
-<p>In the left sidebar, select <strong>Users</strong> then select <strong>Add User</strong></p>
+<li>In the navigation pane, select <strong>Users</strong> then click <strong>Create user</strong></li>
+</ol>
 <p><img alt="AWS IAM" src="/images/2/0001.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>On the <strong>Specify user details</strong> page, under <strong>User details</strong>, in the <strong>User name</strong> box, enter a name for the new user. This is their AWS login. Example: <strong>AdminUser</strong></p>
+<ol start="2">
+<li>On the <strong>Set user details</strong> page:
 <ul>
-<li>Selecting <strong>Provide user access to the – AWS Management Console</strong> (optional) creates an AWS Management Console login for the new user.</li>
-<li>You are asked if you give access to the dashboard to one person. We recommend that you create users in the IAM Identity Center instead of IAM.</li>
-<li>To switch to creating users in IAM Identity Center, select <strong>Specify a user in Identity Center</strong>.</li>
-<li>If you have not enabled IAM Identity Center, selecting this option will take you to the services page in the control panel where you can enable it. For details on this process, see <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/getting-started.html">AWS IAM Identity Center User Guide</a> (inheriting from AWS Single Sign-On).</li>
-<li>If you have enabled IAM Identity Center, selecting this option will take you to the &ldquo;Specify User Details&rdquo; page in IAM Identity Center. For details on this process, see <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/addusers.html">AWS IAM Identity Center User Guide</a> (inheriting from AWS Single Sign-On).</li>
-<li>If you cannot use IAM Identity Center, select <strong>I want to create an IAM user</strong>.</li>
+<li>Enter a meaningful username (Example: <em>AdminUser</em>)</li>
+<li>Select <strong>Provide AWS Management Console access</strong></li>
+<li>Choose <strong>I want to create an IAM user</strong></li>
 </ul>
-<p><img alt="AWS IAM" src="/images/01/0001.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>For the Console password, select one of the following options:</p>
-<ul>
-<li><strong>Autogenerated password</strong> - The user will receive a randomly generated password that meets the account password policy. You can view or download passwords when you reach the Get Passwords page.</li>
-<li><strong>Custom password</strong> - The user will be assigned a password that you enter in the box.</li>
-<li>(Optional) <strong>Users must create a new password at the next sign-in (recommended)</strong> is selected by default to ensure users are forced to change their password the first time they log in.</li>
-<li>Select <strong>Next</strong></li>
-</ul>
-<p><img alt="AWS IAM" src="/images/01/0002.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>On the <strong>Set permissions</strong> page, specify how you want to assign permissions to this user. Choose one of the following three options:</p>
-<ul>
-<li>Select <strong>Add user to group</strong> - Select this option if you want to assign users to one or more groups that already have permission policies. IAM displays a list of groups in your account, along with the policies that have been mounted. You can select one or more existing groups or select Create Group to create a new group. For more information, see <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_change-permissions.html">Instructions for changing permissions for an IAM user</a>.</li>
-<li><strong>Copy permissions</strong> - Select this option to copy all group members, mounted management policies, embedded inline policies and any existing permission boundaries from the current user to the new user. IAM displays a list of users in your account. Choose the user whose permissions best suit the needs of your new user.</li>
-<li><strong>Attach policies directly</strong> - Select this option to see a list of AWS-managed and customer-managed policies in your account. Select the policies that you want to attach to the user, or select Create Policy to open a new browser tab and create a new policy. For more information, see step 4 in the <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_create.html">Create IAM Policy procedure</a>. After creating the policy, close that tab and return to the original tab to add the policy to the user.</li>
-</ul>
-<p><img alt="AWS IAM" src="/images/01/0003.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>(Optional) On Review and Create, under Tags, select Add a new tag to add data about the user by tagging as a key-value pair. D</p>
-<ul>
-<li>Review all the options you have selected up to this point. When you&rsquo;re ready to continue, select Create User.</li>
-</ul>
-<p><img alt="AWS IAM" src="/images/01/0004.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>On the Retrieve Password page, get the password specified for the user:</p>
-<ul>
-<li>Select <strong>Show</strong> next to the password to see the user&rsquo;s password, from which you can record the password manually.</li>
-<li>Select <strong>Download.csv</strong> to download user credentials as a .csv file that you can save to a safe location.</li>
-</ul>
-<p><img alt="AWS IAM" src="/images/01/0005.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>Check User created successfully</p>
-<p><img alt="AWS IAM" src="/images/01/0006.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>Check the user&rsquo;s group</p>
-<p><img alt="AWS IAM" src="/images/01/0007.png?featherlight=false&width=90pc"></p>
-</li>
-<li>
-<p>Copy the console-sign link.</p>
-<p><img alt="AWS IAM" src="/images/01/0008.png?featherlight=false&width=90pc"></p>
 </li>
 </ol>
+<p>💡 <strong>Pro Tip</strong>
+While IAM Users are still supported, AWS recommends using IAM Identity Center (successor to AWS SSO) for enterprise environments. Consider enabling IAM Identity Center for enhanced security and centralized access management.</p>
+<p><img alt="AWS IAM" src="/images/01/0001.png?featherlight=false&width=90pc"></p>
+<ol start="3">
+<li>Configure the console password:
+<ul>
+<li>Choose either <strong>Autogenerated password</strong> or <strong>Custom password</strong></li>
+<li>Keep <strong>User must create a new password at next sign-in</strong> selected (recommended)</li>
+<li>Click <strong>Next</strong></li>
+</ul>
+</li>
+</ol>
+<p>⚠️ <strong>Warning</strong>
+Ensure you securely store and communicate the initial password to the user. Never share credentials through unsecured channels.</p>
+<p><img alt="AWS IAM" src="/images/01/0002.png?featherlight=false&width=90pc"></p>
+<ol start="4">
+<li>Set permissions by selecting <strong>Add user to group</strong>:
+<ul>
+<li>Choose the Admin Group created in the previous section</li>
+<li>This will grant the user administrative permissions through the group</li>
+<li>Click <strong>Next</strong></li>
+</ul>
+</li>
+</ol>
+<p><img alt="AWS IAM" src="/images/01/0003.png?featherlight=false&width=90pc"></p>
+<ol start="5">
+<li>Review the user configuration:
+<ul>
+<li>(Optional) Add tags to help organize and track your IAM users</li>
+<li>Verify all settings are correct</li>
+<li>Click <strong>Create user</strong></li>
+</ul>
+</li>
+</ol>
+<p><img alt="AWS IAM" src="/images/01/0004.png?featherlight=false&width=90pc"></p>
+<ol start="6">
+<li>Secure the user credentials:
+<ul>
+<li>Click <strong>Show</strong> to view the password or</li>
+<li>Download the .csv file containing the credentials</li>
+<li>Store these credentials securely</li>
+</ul>
+</li>
+</ol>
+<p>⚠️ <strong>Warning</strong>
+This is your only chance to view or download the initial password. Make sure to save it securely before proceeding.</p>
+<p><img alt="AWS IAM" src="/images/01/0005.png?featherlight=false&width=90pc"></p>
+<ol start="7">
+<li>Verify successful user creation</li>
+</ol>
+<p><img alt="AWS IAM" src="/images/01/0006.png?featherlight=false&width=90pc"></p>
+<ol start="8">
+<li>Confirm the user is in the correct group</li>
+</ol>
+<p><img alt="AWS IAM" src="/images/01/0007.png?featherlight=false&width=90pc"></p>
+<ol start="9">
+<li>Copy the IAM user sign-in URL
+<ul>
+<li>This URL will be used to access the AWS Management Console</li>
+<li>Share it securely with the new admin user</li>
+</ul>
+</li>
+</ol>
+<p><img alt="AWS IAM" src="/images/01/0008.png?featherlight=false&width=90pc"></p>
+<p>💡 <strong>Pro Tip</strong>
+Consider setting up Multi-Factor Authentication (MFA) for additional security on this administrative account.</p>
 
 
 
@@ -1141,19 +1165,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.min.js?1733744284"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1733744284"></script>
-    <script src="/js/jquery.sticky.js?1733744284"></script>
-    <script src="/js/featherlight.min.js?1733744284"></script>
-    <script src="/js/highlight.pack.js?1733744284"></script>
+    <script src="/js/clipboard.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
+    <script src="/js/jquery.sticky.js?1744602041"></script>
+    <script src="/js/featherlight.min.js?1744602041"></script>
+    <script src="/js/highlight.pack.js?1744602041"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1733744284"></script>
-    <script src="/js/learn.js?1733744284"></script>
-    <script src="/js/hugo-learn.js?1733744284"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
+    <script src="/js/learn.js?1744602041"></script>
+    <script src="/js/hugo-learn.js?1744602041"></script>
 
-    <link href="/mermaid/mermaid.css?1733744284" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1733744284"></script>
+    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1744602041"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
