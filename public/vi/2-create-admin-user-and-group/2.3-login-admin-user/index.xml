@@ -2,10 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Đăng nhập Admin User on Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
-    <link>/vi/2-create-admin-user-and-group/2.3-login-admin-user/</link>
+    <link>//localhost:1313/vi/2-create-admin-user-and-group/2.3-login-admin-user/</link>
     <description>Recent content in Đăng nhập Admin User on Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>vi</language>
-    <atom:link href="/vi/2-create-admin-user-and-group/2.3-login-admin-user/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="//localhost:1313/vi/2-create-admin-user-and-group/2.3-login-admin-user/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

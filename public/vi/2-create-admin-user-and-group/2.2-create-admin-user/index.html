@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="vi" class="js csstransforms3d">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.123.7">
+    <meta name="generator" content="Hugo 0.150.1">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Tạo Admin User :: Quản trị quyền truy cập với AWS IAM  (Identity and Access Management)</title>
 
     
-    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
-    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
-    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
-    <link href="/css/theme.css?1744602041" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
+    <link href="/css/nucleus.css?1760256161" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1760256161" rel="stylesheet">
+    <link href="/css/hybrid.css?1760256161" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1760256161" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1760256161" rel="stylesheet">
+    <link href="/css/auto-complete.css?1760256161" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1760256161" rel="stylesheet">
+    <link href="/css/theme.css?1760256161" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1760256161" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1760256161" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
+    <script src="/js/jquery-3.3.1.min.js?1760256161"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1760256161"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1760256161"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/\/vi";
+        var baseurl = "\/\/localhost:1313\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1744602041"></script>
+<script type="text/javascript" src="/js/search.js?1760256161"></script>
 
     
   </div>
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="/2-create-admin-user-and-group/2.2-create-admin-user/">English</option>
+                      <option id="en" value="//localhost:1313/2-create-admin-user-and-group/2.2-create-admin-user/">English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="/vi/2-create-admin-user-and-group/2.2-create-admin-user/" selected>Tiếng Việt</option>
+                      <option id="vi" value="//localhost:1313/vi/2-create-admin-user-and-group/2.2-create-admin-user/" selected>Tiếng Việt</option>
                     
                   
               
@@ -764,7 +764,7 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 <li>Truy cập AWS Management Console và mở dịch vụ IAM</li>
 <li>Trong thanh điều hướng bên trái, chọn <strong>Users</strong> và nhấn <strong>Add users</strong></li>
 </ol>
-<p><img alt="AWS IAM" src="/images/2/0001.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/2/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="3">
 <li>Tại trang <strong>Specify user details</strong>:
 <ul>
@@ -774,7 +774,7 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 </li>
 </ol>
 <p>⚠️ <strong>Lưu ý</strong>: AWS khuyến nghị sử dụng AWS IAM Identity Center (successor to AWS SSO) cho môi trường doanh nghiệp. Tuy nhiên, với mục đích học tập và thực hành, chúng ta sẽ sử dụng IAM User.</p>
-<p><img alt="AWS IAM" src="/images/01/0001.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="4">
 <li>Thiết lập mật khẩu:
 <ul>
@@ -784,7 +784,7 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 </li>
 </ol>
 <p>💡 <strong>Pro Tip</strong>: Sử dụng mật khẩu được tạo tự động sẽ đảm bảo tính ngẫu nhiên và độ mạnh của mật khẩu. Việc yêu cầu đổi mật khẩu khi đăng nhập lần đầu giúp tăng cường bảo mật.</p>
-<p><img alt="AWS IAM" src="/images/01/0002.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="5">
 <li>Tại trang <strong>Set permissions</strong>:
 <ul>
@@ -794,7 +794,7 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 </ul>
 </li>
 </ol>
-<p><img alt="AWS IAM" src="/images/01/0003.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="6">
 <li>Thêm tags (tùy chọn):
 <ul>
@@ -804,7 +804,7 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 </ul>
 </li>
 </ol>
-<p><img alt="AWS IAM" src="/images/01/0004.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="7">
 <li>Bảo mật thông tin đăng nhập:
 <ul>
@@ -815,15 +815,15 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 </li>
 </ol>
 <p>⚠️ <strong>Lưu ý</strong>: Đây là cơ hội duy nhất để xem và tải xuống mật khẩu tự động. Hãy đảm bảo lưu trữ an toàn.</p>
-<p><img alt="AWS IAM" src="/images/01/0005.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0005.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="8">
 <li>Xác nhận việc tạo user thành công</li>
 </ol>
-<p><img alt="AWS IAM" src="/images/01/0006.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0006.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="9">
 <li>Kiểm tra tư cách thành viên nhóm của user</li>
 </ol>
-<p><img alt="AWS IAM" src="/images/01/0007.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0007.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="10">
 <li>Lưu URL đăng nhập console</li>
 </ol>
@@ -833,7 +833,7 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
 <li>Thiết lập MFA ngay sau khi đăng nhập lần đầu</li>
 <li>Tạo alias cho URL đăng nhập để dễ nhớ hơn</li>
 </ul>
-<p><img alt="AWS IAM" src="/images/01/0008.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/01/0008.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
 
 
@@ -1166,19 +1166,19 @@ Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc b�
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1744602041"></script>
-    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
-    <script src="/js/jquery.sticky.js?1744602041"></script>
-    <script src="/js/featherlight.min.js?1744602041"></script>
-    <script src="/js/highlight.pack.js?1744602041"></script>
+    <script src="/js/clipboard.min.js?1760256161"></script>
+    <script src="/js/perfect-scrollbar.min.js?1760256161"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1760256161"></script>
+    <script src="/js/jquery.sticky.js?1760256161"></script>
+    <script src="/js/featherlight.min.js?1760256161"></script>
+    <script src="/js/highlight.pack.js?1760256161"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
-    <script src="/js/learn.js?1744602041"></script>
-    <script src="/js/hugo-learn.js?1744602041"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1760256161"></script>
+    <script src="/js/learn.js?1760256161"></script>
+    <script src="/js/hugo-learn.js?1760256161"></script>
 
-    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1744602041"></script>
+    <link href="/mermaid/mermaid.css?1760256161" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1760256161"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
