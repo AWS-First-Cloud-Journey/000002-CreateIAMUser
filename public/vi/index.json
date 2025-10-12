@@ -1,132 +1,132 @@
 [
 {
-	"uri": "/vi/4-switch-roles/4.1-allow-operatoruser/",
+	"uri": "//localhost:1313/vi/4-switch-roles/4.1-allow-operatoruser/",
 	"title": "Cho phép OperatorUser switch role",
 	"tags": [],
 	"description": "",
-	"content": "Cho phép OperatorUser switch role Khi chúng ta tạo ra OperatorUser hoàn toàn không có quyền nào cả.\nĐể OperatorUser có thể đảm nhận role AdminRole, chúng ta sẽ cần cấp quyền cho OperatorUser có thể đảm nhận role.\nSau khi tạo xong IAM Role AdminRole và IAM User OperatorUser, quay lại giao diện chính của dịch vụ IAM. Click Users. Click OperatorUser. Click Add inline policy. Inline policy là quyền gán trực tiếp vào IAM User và sẽ không tái sử dụng cho một IAM User khác.\nClick vào tab JSON. Điền vào nội dung policy dưới đây, nhớ thay thế bằng account ID mà bạn đang sử dụng và trước đó bạn đã tạo role AdminRole. Policy này cho phép IAM User có thể đảm nhận role AdminRole nằm trong account ID mà bạn chỉ định. Click Review Policy. { \u0026#34;Version\u0026#34;: \u0026#34;2012-10-17\u0026#34;, \u0026#34;Statement\u0026#34;: { \u0026#34;Effect\u0026#34;: \u0026#34;Allow\u0026#34;, \u0026#34;Action\u0026#34;: \u0026#34;sts:AssumeRole\u0026#34;, \u0026#34;Resource\u0026#34;: \u0026#34;arn:aws:iam::\u0026lt;ACCOUNTID\u0026gt;:role/AdminRole\u0026#34; } } Đặt tên cho inline policy là AllowSwitchAdminPolicy.\nClick Create Policy.\n"
+	"content": "Cho phép OperatorUser switch role Khi chúng ta tạo ra OperatorUser hoàn toàn không có quyền nào cả.\nĐể OperatorUser có thể đảm nhận role AdminRole, chúng ta sẽ cần cấp quyền cho OperatorUser có thể đảm nhận role.\nSau khi tạo xong IAM Role AdminRole và IAM User OperatorUser, quay lại giao diện chính của dịch vụ IAM. Click Users. Click OperatorUser. Click Add inline policy. Inline policy là quyền gán trực tiếp vào IAM User và sẽ không tái sử dụng cho một IAM User khác.\nClick vào tab JSON. Điền vào nội dung policy dưới đây, nhớ thay thế bằng account ID mà bạn đang sử dụng và trước đó bạn đã tạo role AdminRole. Policy này cho phép IAM User có thể đảm nhận role AdminRole nằm trong account ID mà bạn chỉ định. Click Review Policy. {\r\u0026#34;Version\u0026#34;: \u0026#34;2012-10-17\u0026#34;,\r\u0026#34;Statement\u0026#34;: {\r\u0026#34;Effect\u0026#34;: \u0026#34;Allow\u0026#34;,\r\u0026#34;Action\u0026#34;: \u0026#34;sts:AssumeRole\u0026#34;,\r\u0026#34;Resource\u0026#34;: \u0026#34;arn:aws:iam::\u0026lt;ACCOUNTID\u0026gt;:role/AdminRole\u0026#34;\r}\r} Đặt tên cho inline policy là AllowSwitchAdminPolicy.\nClick Create Policy.\n"
 },
 {
-	"uri": "/vi/1-introduction/",
+	"uri": "//localhost:1313/vi/1-introduction/",
 	"title": "Giới thiệu",
 	"tags": [],
 	"description": "",
 	"content": "Giới thiệu về AWS Identity and Access Management (IAM) ℹ️ Tổng quan\nAWS Identity and Access Management (IAM) là dịch vụ quản lý quyền truy cập tập trung của AWS, cho phép bạn kiểm soát an toàn việc truy cập vào các tài nguyên AWS. IAM cung cấp hai chức năng chính:\nXác thực (Authentication): Kiểm soát quá trình đăng nhập và xác minh danh tính Ủy quyền (Authorization): Quản lý quyền truy cập đến các tài nguyên AWS 🔒 Thành phần chính\nIAM bao gồm 4 thành phần cốt lõi:\nIAM Users: Đại diện cho người dùng hoặc ứng dụng truy cập AWS IAM Groups: Tập hợp các IAM Users để quản lý quyền tập trung IAM Policies: Định nghĩa các quyền truy cập cụ thể IAM Roles: Cung cấp quyền tạm thời cho users hoặc services 💡 Pro Tip: Luôn tuân thủ nguyên tắc đặc quyền tối thiểu (principle of least privilege) khi cấp quyền truy cập trong IAM.\nNội dung IAM Group và IAM User IAM Policy IAM Role "
 },
 {
-	"uri": "/vi/",
+	"uri": "//localhost:1313/vi/",
 	"title": "Quản trị quyền truy cập với IAM",
 	"tags": [],
 	"description": "",
 	"content": "Quản trị quyền truy cập với AWS Identity and Access Management (IAM) ℹ️ Tổng quan AWS Identity and Access Management (IAM) là dịch vụ quản lý quyền truy cập tập trung của AWS. Dịch vụ này cho phép bạn:\nKiểm soát chi tiết quyền truy cập vào tài nguyên AWS Quản lý người dùng, nhóm và vai trò một cách an toàn Triển khai các chính sách bảo mật theo tiêu chuẩn doanh nghiệp 🔒 Mục tiêu bảo mật Trong bài lab này, bạn sẽ học cách:\nThiết lập cấu trúc quản trị cơ bản: Tạo và quản lý IAM Groups để tổ chức người dùng Áp dụng IAM Policies để phân quyền hiệu quả Quản lý IAM Users theo nhóm để dễ dàng kiểm soát Triển khai bảo mật nâng cao với IAM Roles: Sử dụng IAM Roles thay vì cấp quyền trực tiếp Thiết lập cơ chế truy cập tạm thời an toàn Áp dụng nguyên tắc đặc quyền tối thiểu 💡 Pro Tip\nSử dụng IAM Roles để cấp quyền tạm thời thay vì gán trực tiếp Thiết lập thời gian hết hạn cho phiên làm việc Theo dõi hoạt động truy cập qua AWS CloudTrail ⚠️ Lưu ý quan trọng Luôn tuân thủ nguyên tắc đặc quyền tối thiểu và thường xuyên rà soát quyền truy cập\nNội dung bài lab IAM User và IAM Group IAM Role Chuyển đổi Role "
 },
 {
-	"uri": "/vi/2-create-admin-user-and-group/2.1-create-admin-group/",
+	"uri": "//localhost:1313/vi/2-create-admin-user-and-group/2.1-create-admin-group/",
 	"title": "Tạo Admin Group",
 	"tags": [],
 	"description": "",
 	"content": "Tạo IAM Admin Group ℹ️ Thông tin Trong phần này, bạn sẽ tạo một IAM Group với quyền quản trị viên (Administrator) để quản lý tập trung các IAM User có quyền admin trong AWS.\n🔒 Lưu ý về Bảo mật Việc quản lý quyền admin thông qua IAM Group là phương pháp thực hành bảo mật tốt nhất (best practice), giúp dễ dàng kiểm soát và cập nhật quyền truy cập một cách tập trung.\nCác bước thực hiện Truy cập AWS Management Console tại AWS Web Service page\nNhấn vào tên tài khoản AWS của bạn ở góc trên bên phải và chọn Security Credentials\n💡 Mẹo hữu ích Bạn có thể truy cập nhanh vào dịch vụ IAM bằng cách:\nSử dụng thanh tìm kiếm (Search bar) trên AWS Management Console Nhập \u0026ldquo;IAM\u0026rdquo; Chọn dịch vụ IAM từ kết quả tìm kiếm Trong thanh điều hướng bên trái (navigation pane), chọn User Groups và nhấn Create Group Tại mục Name the group, nhập tên group (ví dụ: AdminGroup) Trong phần Attach permissions policies: Tìm kiếm AdministratorAccess Chọn policy AdministratorAccess từ danh sách Nhấn Create Group ⚠️ Cảnh báo: Policy AdministratorAccess cung cấp quyền truy cập đầy đủ vào tài khoản AWS của bạn. Hãy thận trọng khi gán policy này và chỉ cấp cho những người dùng thực sự cần quyền admin.\nXác nhận việc tạo Admin Group đã hoàn tất thành công "
 },
 {
-	"uri": "/vi/4-switch-roles/4.2-login-operatoruser/",
+	"uri": "//localhost:1313/vi/4-switch-roles/4.2-login-operatoruser/",
 	"title": "Đăng nhập OperatorUser",
 	"tags": [],
 	"description": "",
 	"content": "Đăng nhập AWS Management Console với OperatorUser ℹ️ Tổng quan Trong phần này, bạn sẽ đăng nhập vào AWS Management Console với tài khoản OperatorUser đã tạo. OperatorUser hiện chỉ có quyền assume IAM Role và chưa có quyền truy cập trực tiếp vào các dịch vụ AWS.\nCác bước thực hiện Truy cập URL đăng nhập IAM User: Trong tab Security credentials của OperatorUser Copy đường dẫn đăng nhập console dành riêng cho tài khoản AWS của bạn 💡 Pro Tip Lưu URL đăng nhập vào bookmark để truy cập nhanh trong tương lai\nĐăng nhập vào AWS Management Console: Mở cửa sổ trình duyệt mới Dán URL đăng nhập vào thanh địa chỉ Nhập thông tin đăng nhập: IAM user name: OperatorUser Password đã được cấp Nhấn Sign in ⚠️ Lưu ý Đảm bảo nhập chính xác thông tin đăng nhập để tránh bị khóa tài khoản\nXác nhận trạng thái quyền hạn: Truy cập thử dịch vụ IAM Bạn sẽ thấy thông báo không có quyền truy cập Điều này xác nhận OperatorUser chưa có quyền trực tiếp với các dịch vụ AWS 🔒 Security Note Việc giới hạn quyền trực tiếp và yêu cầu assume role là một phương pháp bảo mật tốt, tuân thủ nguyên tắc đặc quyền tối thiểu\n"
 },
 {
-	"uri": "/vi/1-introduction/1.1-group-user/",
+	"uri": "//localhost:1313/vi/1-introduction/1.1-group-user/",
 	"title": "IAM Group và IAM User",
 	"tags": [],
 	"description": "",
 	"content": "IAM Group và User trong AWS ℹ️ Tổng quan\nAWS Identity and Access Management (IAM) cung cấp hai thành phần chính để quản lý người dùng:\nIAM Groups: Nhóm quản lý tập trung các người dùng IAM Users: Tài khoản người dùng cá nhân hoặc ứng dụng IAM Group IAM Group là cơ chế quản lý tập trung cho nhiều IAM User. Một IAM Group có thể:\nChứa nhiều IAM User Được gán các IAM Policy để phân quyền Tự động áp dụng quyền cho tất cả thành viên 💡 Pro Tip: Sử dụng IAM Groups để quản lý quyền theo vai trò hoặc chức năng công việc giúp đơn giản hóa việc quản trị.\nIAM User IAM User đại diện cho một người dùng hoặc ứng dụng trong AWS Account. Có hai loại IAM User chính:\nRoot user: Tài khoản quản trị cao nhất, được tạo khi đăng ký AWS Account IAM user: Tài khoản thông thường với quyền hạn được cấp phát 🔒 Security Note: Hạn chế sử dụng root user cho các tác vụ hàng ngày. Thay vào đó, tạo các IAM User riêng biệt với quyền hạn phù hợp.\n"
 },
 {
-	"uri": "/vi/1-introduction/1.2-iam-policy/",
+	"uri": "//localhost:1313/vi/1-introduction/1.2-iam-policy/",
 	"title": "IAM Policy",
 	"tags": [],
 	"description": "",
 	"content": "AWS Identity and Access Management (IAM) Policy ℹ️ Tổng quan\nAWS Identity and Access Management (IAM) Policy là tài liệu định nghĩa quyền truy cập chi tiết trong AWS. IAM Policy có thể được gán cho:\nIAM Groups (Nhóm người dùng) IAM Users (Người dùng) IAM Roles (Vai trò) 🔒 Cấu trúc và Phạm vi\nIAM Policy bao gồm các thành phần chính:\nEffect: Cho phép (Allow) hoặc từ chối (Deny) quyền Action: Các hành động được phép thực hiện Resource: Tài nguyên AWS được áp dụng Condition: Điều kiện bổ sung (nếu có) 💡 Pro Tip: Luôn tuân thủ nguyên tắc đặc quyền tối thiểu khi tạo IAM Policy. Chỉ cấp những quyền cần thiết cho người dùng thực hiện công việc.\n⚠️ Lưu ý quan trọng: Khi một IAM Policy được gán cho một đối tượng (User/Group/Role), các quyền sẽ có hiệu lực ngay lập tức. Hãy kiểm tra kỹ phạm vi quyền trước khi áp dụng.\n"
 },
 {
-	"uri": "/vi/3-aws-role/3.1-create-admin-role/",
+	"uri": "//localhost:1313/vi/3-aws-role/3.1-create-admin-role/",
 	"title": "Tạo Admin Role",
 	"tags": [],
 	"description": "",
 	"content": "Tạo IAM Role với Quyền Administrator ℹ️ Tổng quan Trong phần này, bạn sẽ tạo một IAM Role với quyền Administrator để có thể ủy quyền truy cập tạm thời cho các IAM User hoặc dịch vụ AWS khác. IAM Role là phương pháp an toàn để cấp quyền truy cập tạm thời mà không cần chia sẻ thông tin xác thực dài hạn.\n🔒 Security Note\nIAM Role với quyền Administrator có toàn quyền truy cập vào tài khoản AWS Chỉ cấp quyền assume role cho những đối tượng thực sự cần thiết Theo dõi việc sử dụng role thông qua AWS CloudTrail Các bước thực hiện Truy cập AWS Management Console và mở dịch vụ IAM\nTrong thanh điều hướng bên trái, chọn Roles và nhấn Create role\nTại trang Select trusted entity: Chọn AWS account Tùy chọn này cho phép role được sử dụng trong tài khoản AWS hiện tại hoặc tài khoản khác Cấu hình trusted entity: Chọn Another AWS account Nhập Account ID của tài khoản AWS hiện tại Để xem Account ID, nhấp vào tên tài khoản ở góc trên bên phải Nhấn Next 💡 Pro Tip Lưu Account ID vào một nơi an toàn để tham khảo sau này. Bạn sẽ cần nó khi cấu hình assume role.\nThiết lập quyền cho role: Tìm kiếm và chọn policy AdministratorAccess Policy này cấp toàn quyền quản trị tài khoản AWS Nhấn Next Đặt tên và mô tả cho role: Nhập tên role (ví dụ: AdminRole) Thêm mô tả chi tiết về mục đích sử dụng của role ⚠️ Lưu ý\nTên role phải là duy nhất trong tài khoản AWS Không phân biệt chữ hoa/thường (ví dụ: ADMINROLE và adminrole được xem là giống nhau) Nên đặt tên role có ý nghĩa và dễ nhận biết mục đích sử dụng Xem lại cấu hình và nhấn Create role Xác nhận việc tạo role thành công Kiểm tra thông tin chi tiết của role vừa tạo 💡 Pro Tip Sau khi tạo role:\nThiết lập giới hạn thời gian session phù hợp Cấu hình điều kiện sử dụng role (như IP range được phép) Thiết lập cảnh báo cho các hoạt động assume role Định kỳ đánh giá lại các quyền đã cấp "
 },
 {
-	"uri": "/vi/2-create-admin-user-and-group/2.2-create-admin-user/",
+	"uri": "//localhost:1313/vi/2-create-admin-user-and-group/2.2-create-admin-user/",
 	"title": "Tạo Admin User",
 	"tags": [],
 	"description": "",
 	"content": "Tạo IAM Admin User ℹ️ Tổng quan Trong phần này, bạn sẽ tạo một IAM User với quyền quản trị viên (Administrator) thông qua việc thêm user vào Admin Group đã tạo trước đó. IAM User này sẽ được sử dụng để quản lý tài khoản AWS của bạn với đầy đủ quyền admin.\n🔒 Security Note Khi tạo IAM User với quyền admin, cần tuân thủ các nguyên tắc bảo mật sau:\nSử dụng mật khẩu phức tạp với ít nhất 12 ký tự Kích hoạt xác thực đa yếu tố (MFA) ngay sau khi tạo user Lưu trữ thông tin đăng nhập một cách an toàn và bảo mật Định kỳ thay đổi mật khẩu theo chính sách bảo mật Các bước thực hiện Truy cập AWS Management Console và mở dịch vụ IAM Trong thanh điều hướng bên trái, chọn Users và nhấn Add users Tại trang Specify user details: Nhập tên user (ví dụ: AdminUser) Chọn Provide user access to the AWS Management Console ⚠️ Lưu ý: AWS khuyến nghị sử dụng AWS IAM Identity Center (successor to AWS SSO) cho môi trường doanh nghiệp. Tuy nhiên, với mục đích học tập và thực hành, chúng ta sẽ sử dụng IAM User.\nThiết lập mật khẩu: Chọn Autogenerated password để AWS tạo mật khẩu mạnh Đánh dấu Users must create a new password at next sign-in 💡 Pro Tip: Sử dụng mật khẩu được tạo tự động sẽ đảm bảo tính ngẫu nhiên và độ mạnh của mật khẩu. Việc yêu cầu đổi mật khẩu khi đăng nhập lần đầu giúp tăng cường bảo mật.\nTại trang Set permissions: Chọn Add user to group Chọn nhóm AdminGroup đã tạo trước đó Nhấn Next Thêm tags (tùy chọn): Thêm các tags để phân loại và quản lý user Ví dụ: Environment = Production, Department = IT Xem lại cấu hình và nhấn Create user Bảo mật thông tin đăng nhập: Tải xuống file .csv chứa thông tin đăng nhập Lưu trữ file này ở vị trí an toàn Ghi chú lại Sign-in URL ⚠️ Lưu ý: Đây là cơ hội duy nhất để xem và tải xuống mật khẩu tự động. Hãy đảm bảo lưu trữ an toàn.\nXác nhận việc tạo user thành công Kiểm tra tư cách thành viên nhóm của user Lưu URL đăng nhập console 💡 Pro Tip:\nLưu Sign-in URL vào bookmark trình duyệt Thiết lập MFA ngay sau khi đăng nhập lần đầu Tạo alias cho URL đăng nhập để dễ nhớ hơn "
 },
 {
-	"uri": "/vi/2-create-admin-user-and-group/",
+	"uri": "//localhost:1313/vi/2-create-admin-user-and-group/",
 	"title": "Tạo IAM Group và IAM User",
 	"tags": [],
 	"description": "",
 	"content": "Thiết lập Quyền Quản trị AWS với IAM ℹ️ Tổng quan Trong phần này, bạn sẽ học cách thiết lập và quản lý quyền quản trị viên (Administrator) trong AWS theo phương pháp thực hành tốt nhất. Quy trình này bao gồm việc tạo IAM Group để quản lý quyền tập trung và IAM User để thực hiện các tác vụ quản trị hàng ngày.\n🔒 Security Note\nTránh sử dụng tài khoản Root cho các hoạt động hàng ngày Áp dụng nguyên tắc đặc quyền tối thiểu khi cấp quyền Sử dụng IAM Groups để quản lý quyền tập trung Thực hiện kiểm tra định kỳ các quyền đã cấp Các bước chính Tạo IAM Admin Group\nThiết lập nhóm với quyền AdministratorAccess Áp dụng các chính sách bảo mật phù hợp Tạo IAM Admin User\nTạo user với thông tin xác thực an toàn Thêm user vào Admin Group Thiết lập các yêu cầu mật khẩu mạnh Thiết lập bảo mật nâng cao\nKích hoạt xác thực đa yếu tố (MFA) Cấu hình chính sách mật khẩu Thiết lập giám sát hoạt động ⚠️ Lưu ý quan trọng Hãy lưu trữ an toàn:\nURL đăng nhập IAM User Thông tin xác thực ban đầu Mã khôi phục MFA (nếu có) 💡 Pro Tip\nSử dụng trình quản lý mật khẩu an toàn Tạo bookmark cho URL đăng nhập IAM Thiết lập cảnh báo cho các hoạt động quan trọng Định kỳ xem xét và cập nhật quyền truy cập Nội dung chi tiết Tạo Admin Group Tạo Admin User Đăng nhập vào AWS Console với AdminUser "
 },
 {
-	"uri": "/vi/4-switch-roles/4.3-switchrole/",
+	"uri": "//localhost:1313/vi/4-switch-roles/4.3-switchrole/",
 	"title": "Chuyển đổi role",
 	"tags": [],
 	"description": "",
 	"content": "Thực hiện chuyển đổi IAM Role ℹ️ Tổng quan Trong phần này, bạn sẽ thực hiện chuyển đổi từ OperatorUser sang AdminRole để nhận các quyền administrator tạm thời. Quá trình này cho phép bạn làm việc với quyền nâng cao mà không cần cấp quyền trực tiếp cho user.\nCác bước thực hiện Truy cập menu chuyển đổi role: Click vào tên OperatorUser ở góc trên bên phải Chọn Switch Roles Khởi tạo quá trình chuyển role: Click Switch Role để bắt đầu Cấu hình thông tin chuyển role: Account: Nhập AWS Account ID của bạn Role: Nhập AdminRole đã tạo trước đó Color: Chọn màu để phân biệt role (tùy chọn) Click Switch Role để xác nhận 💡 Pro Tip Sử dụng màu sắc khác nhau cho các role để dễ dàng nhận biết khi làm việc với nhiều role\nXác nhận chuyển role thành công: Tên role hiển thị sẽ chuyển thành AdminRole Có thể quay lại OperatorUser bằng cách click Switch back Bạn đã có đầy đủ quyền AdministratorAccess 🔒 Security Note Luôn nhớ chuyển về role có ít quyền hơn khi không cần thiết sử dụng quyền administrator\nTổng kết bài thực hành ℹ️ Kiến thức đạt được Qua bài lab này, bạn đã nắm được các kỹ năng:\nTạo và quản lý IAM Group, User và Role Gán policy trực tiếp và inline policy Thực hiện đăng nhập với IAM User Chuyển đổi giữa các IAM Role Áp dụng các nguyên tắc bảo mật AWS IAM ⚠️ Lưu ý quan trọng Luôn tuân thủ nguyên tắc đặc quyền tối thiểu và chỉ sử dụng quyền administrator khi thực sự cần thiết\n"
 },
 {
-	"uri": "/vi/2-create-admin-user-and-group/2.3-login-admin-user/",
+	"uri": "//localhost:1313/vi/2-create-admin-user-and-group/2.3-login-admin-user/",
 	"title": "Đăng nhập Admin User",
 	"tags": [],
 	"description": "",
 	"content": "Đăng nhập vào AWS Management Console với IAM User ℹ️ Tổng quan Trong phần này, bạn sẽ học cách đăng nhập vào AWS Management Console bằng IAM User có quyền Administrator đã tạo trước đó. Việc sử dụng IAM User riêng biệt thay vì tài khoản Root là một phương pháp thực hành bảo mật tốt nhất trong AWS.\n🔒 Security Note\nKhông nên sử dụng tài khoản Root cho các hoạt động hàng ngày Luôn đăng nhập với IAM User có quyền hạn phù hợp Kích hoạt MFA cho tài khoản IAM User ngay sau khi đăng nhập lần đầu Thường xuyên thay đổi mật khẩu theo chính sách bảo mật Các bước thực hiện Truy cập URL đăng nhập IAM User Mở URL đăng nhập đã lưu từ bước tạo user Hoặc truy cập IAM Dashboard để lấy URL đăng nhập Mở cửa sổ trình duyệt ẩn danh (Incognito/Private) 💡 Pro Tip Sử dụng cửa sổ ẩn danh giúp:\nTránh xung đột phiên đăng nhập giữa các tài khoản AWS Dễ dàng quản lý nhiều phiên đăng nhập cùng lúc Đảm bảo đăng xuất hoàn toàn khi đóng cửa sổ Đăng nhập lần đầu: Nhập Account ID hoặc alias (nếu có) Nhập IAM Username Nhập mật khẩu tạm thời từ file .csv Làm theo hướng dẫn để đổi mật khẩu ⚠️ Lưu ý Mật khẩu mới phải đáp ứng các yêu cầu sau:\nTối thiểu 8 ký tự Ít nhất một chữ hoa Ít nhất một chữ thường Ít nhất một số Ít nhất một ký tự đặc biệt Xác nhận đăng nhập thành công Kiểm tra quyền Administrator 💡 Pro Tip Sau khi đăng nhập thành công:\nThiết lập MFA ngay lập tức Tạo bookmark cho URL đăng nhập Kiểm tra và ghi nhớ Region đang làm việc Làm quen với giao diện AWS Management Console Bước tiếp theo Trong các phần sau, chúng ta sẽ tìm hiểu về:\nAWS IAM Roles và Use Cases Các phương pháp xác thực nâng cao Quản lý quyền truy cập theo nguyên tắc tối thiểu "
 },
 {
-	"uri": "/vi/1-introduction/1.3-iam-role/",
+	"uri": "//localhost:1313/vi/1-introduction/1.3-iam-role/",
 	"title": "IAM Role",
 	"tags": [],
 	"description": "",
 	"content": "AWS Identity and Access Management (IAM) Role ℹ️ Tổng quan\nIAM Role là cơ chế phân quyền linh hoạt trong AWS cho phép cấp quyền truy cập tạm thời cho:\nIAM Users Các dịch vụ AWS (AWS services) Người dùng từ tài khoản AWS khác (cross-account access) Ứng dụng và dịch vụ bên ngoài (external services) 🔒 Đặc điểm bảo mật\nIAM Role có các đặc điểm quan trọng:\nKhông có thông tin đăng nhập cố định (credentials) Cung cấp quyền truy cập tạm thời có thời hạn Tự động luân chuyển credentials Yêu cầu trust policy để xác định ai có thể assume role 💡 Pro Tip: Sử dụng IAM Role thay vì gán quyền trực tiếp để:\nTăng cường bảo mật thông qua quyền tạm thời Đơn giản hóa quản lý quyền truy cập Tuân thủ nguyên tắc đặc quyền tối thiểu ⚠️ Lưu ý quan trọng: Trong môi trường doanh nghiệp, nên yêu cầu IAM Users sử dụng Role Switching để thực hiện các tác vụ quan trọng thay vì cấp quyền trực tiếp. Điều này giúp tăng cường kiểm soát và giám sát.\n"
 },
 {
-	"uri": "/vi/3-aws-role/",
+	"uri": "//localhost:1313/vi/3-aws-role/",
 	"title": "Tạo IAM Role và IAM User",
 	"tags": [],
 	"description": "",
 	"content": "Giới thiệu về AWS IAM Roles ℹ️ Tổng quan AWS Identity and Access Management (IAM) Roles là một tính năng bảo mật quan trọng cho phép bạn ủy quyền truy cập tạm thời cho các thực thể khác nhau trong AWS. IAM Roles có thể được gán cho:\nIAM Users trong tài khoản của bạn Tài nguyên AWS (như EC2 instances, Lambda functions) Người dùng từ tài khoản AWS khác Dịch vụ bên thứ ba được tích hợp 🔒 Security Note\nIAM Roles tuân theo nguyên tắc đặc quyền tối thiểu Quyền truy cập được cấp tạm thời và tự động hết hạn Không cần quản lý thông tin xác thực dài hạn Hỗ trợ luân chuyển tự động của thông tin xác thực 💡 Pro Tip Sử dụng IAM Roles khi:\nCần cấp quyền truy cập tạm thời Muốn tránh lưu trữ thông tin xác thực dài hạn Thực hiện tương tác giữa các dịch vụ AWS Triển khai các giải pháp serverless Mục tiêu thực hành Trong phần này, chúng ta sẽ:\nTạo IAM Role Admin với policy AdministratorAccess Tạo IAM User OperatorUser Cấu hình cho phép OperatorUser assume IAM Role Admin ⚠️ Lưu ý quan trọng Khi làm việc với IAM Role có quyền Administrator:\nChỉ cấp quyền assume role cho những user thực sự cần thiết Thiết lập giới hạn thời gian session Theo dõi việc sử dụng role thông qua AWS CloudTrail Định kỳ đánh giá lại các quyền đã cấp Nội dung chi tiết Tạo Admin Role Tạo OperatorUser "
 },
 {
-	"uri": "/vi/3-aws-role/3.2-create-operator-user/",
+	"uri": "//localhost:1313/vi/3-aws-role/3.2-create-operator-user/",
 	"title": "Tạo OperatorUser",
 	"tags": [],
 	"description": "",
 	"content": "Tạo IAM User cho Operator ℹ️ Tổng quan Trong phần này, bạn sẽ tạo một IAM User có tên OperatorUser. User này sẽ được cấu hình để có thể assume IAM Role với quyền Administrator khi cần thiết, thay vì được cấp quyền trực tiếp.\n🔒 Security Note\nTuân thủ nguyên tắc đặc quyền tối thiểu khi tạo IAM User Sử dụng IAM Role để cấp quyền tạm thời thay vì quyền trực tiếp Đảm bảo mật khẩu mạnh và kích hoạt MFA sau khi tạo user Các bước thực hiện Đăng nhập vào AWS Management Console với tài khoản AdminUser Truy cập dịch vụ IAM thông qua thanh tìm kiếm Nhập \u0026ldquo;IAM\u0026rdquo; và chọn dịch vụ từ kết quả 💡 Pro Tip: Sử dụng thanh tìm kiếm là cách nhanh nhất để truy cập bất kỳ dịch vụ AWS nào\nTạo User mới: Chọn Users từ menu bên trái Nhấn Add Users Thiết lập thông tin User: Nhập tên user: OperatorUser Chọn Provide user access to the AWS Management Console Chọn I want to create an IAM user Thiết lập mật khẩu: Chọn Autogenerated password hoặc Chọn Custom password để tự đặt mật khẩu Bỏ chọn Users must create a new password at next sign-in ⚠️ Lưu ý: Mặc dù AWS khuyến nghị sử dụng IAM Identity Center, chúng ta sẽ tạo IAM User cho mục đích học tập\nBỏ qua phần Set permissions (sẽ cấu hình sau): Nhấn Next để tiếp tục Thêm Tags (tùy chọn): Thêm các tags để phân loại và quản lý user Ví dụ: Department = Operations, Environment = Production Xem lại cấu hình và nhấn Create user Xác nhận tạo user thành công: Lưu trữ thông tin đăng nhập an toàn Chuẩn bị cho việc cấu hình assume role 💡 Pro Tip:\nThiết lập MFA ngay sau khi tạo user Lưu URL đăng nhập console vào bookmark Chuẩn bị hướng dẫn assume role cho người dùng "
 },
 {
-	"uri": "/vi/4-switch-roles/",
+	"uri": "//localhost:1313/vi/4-switch-roles/",
 	"title": "Chuyển đổi IAM Role",
 	"tags": [],
 	"description": "",
 	"content": "Giới thiệu về Chuyển đổi IAM Role ℹ️ Tổng quan Trong phần này, bạn sẽ học cách chuyển đổi (switch) sang IAM Role đã được tạo trước đó thông qua tài khoản AWS. Việc chuyển đổi role cho phép bạn tạm thời nhận các quyền được định nghĩa trong role đó mà không cần thay đổi cấu hình IAM User gốc.\n🔒 Security Note\nChuyển đổi role là cách an toàn để nhận quyền tạm thời Các phiên làm việc có thời hạn giới hạn Hoạt động chuyển role được ghi lại trong CloudTrail Các bước thực hiện Cấu hình quyền chuyển role cho OperatorUser Đăng nhập AWS Console với OperatorUser Thực hiện chuyển đổi IAM Role 💡 Pro Tip\nLưu các role thường dùng vào mục Recent Roles để truy cập nhanh Sử dụng tính năng Switch Role History để theo dõi các lần chuyển role Đặt thời gian timeout phiên làm việc phù hợp với nhu cầu sử dụng "
 },
 {
-	"uri": "/vi/5-cleanup/",
+	"uri": "//localhost:1313/vi/5-cleanup/",
 	"title": "Dọn dẹp tài nguyên",
 	"tags": [],
 	"description": "",
 	"content": "Giới thiệu về Dọn dẹp Tài nguyên AWS ℹ️ Tổng quan Sau khi hoàn thành bài lab, việc dọn dẹp tài nguyên AWS là bước quan trọng để:\nTránh phát sinh chi phí không cần thiết Duy trì môi trường AWS gọn gàng và có tổ chức Tuân thủ các nguyên tắc quản lý tài nguyên tốt nhất Các bước dọn dẹp tài nguyên IAM ⚠️ Lưu ý quan trọng Trước khi xóa tài nguyên IAM, hãy đảm bảo:\nĐã đăng xuất khỏi các phiên làm việc của user cần xóa Không còn tài nguyên AWS nào phụ thuộc vào các IAM entity này Đã sao lưu bất kỳ dữ liệu quan trọng nào (nếu cần) Xóa IAM User: Truy cập AWS Management Console Điều hướng đến dịch vụ IAM Chọn mục Users Chọn user liên quan đến bài lab Click Delete Xác nhận việc xóa IAM User: Kiểm tra kỹ thông tin user sẽ xóa Nhập tên user để xác nhận Click Delete để hoàn tất Xóa IAM User Group: Quay lại dịch vụ IAM Chọn mục User groups Chọn group liên quan đến bài lab Click Delete Xác nhận việc xóa IAM User Group: Kiểm tra kỹ thông tin group sẽ xóa Click Delete để hoàn tất 💡 Pro Tip Sử dụng AWS CloudFormation hoặc AWS CDK để tự động hóa việc tạo và xóa tài nguyên trong các bài lab tương lai\n🔒 Security Note Việc dọn dẹp tài nguyên IAM không sử dụng giúp tăng cường bảo mật bằng cách giảm thiểu các điểm truy cập tiềm ẩn vào tài khoản AWS của bạn\n"
 },
 {
-	"uri": "/vi/categories/",
+	"uri": "//localhost:1313/vi/categories/",
 	"title": "Categories",
 	"tags": [],
 	"description": "",
 	"content": ""
 },
 {
-	"uri": "/vi/tags/",
+	"uri": "//localhost:1313/vi/tags/",
 	"title": "Tags",
 	"tags": [],
 	"description": "",
