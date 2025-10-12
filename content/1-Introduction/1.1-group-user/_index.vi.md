@@ -1,6 +1,6 @@
 ---
 title : "IAM Group và IAM User"
-date :  "`r Sys.Date()`" 
+date :  2025-10-11
 weight : 2
 chapter : false
 pre : " <b> 1.1</b> "
