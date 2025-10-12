@@ -1,6 +1,6 @@
 ---
 title : "Tạo IAM Role và IAM User"
-date :  "`r Sys.Date()`" 
+date :  2025-10-11
 weight : 3
 chapter : false
 pre : " <b> 3. </b> "

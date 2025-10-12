@@ -1,6 +1,6 @@
 ---
 title : "Tạo OperatorUser"
-date :  "`r Sys.Date()`" 
+date : 2025-10-11
 weight : 3
 chapter : false
 pre : " <b> 3.2 </b> "
