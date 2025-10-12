@@ -2,232 +2,249 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/</loc>
+    <loc>//localhost:1313/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/"
+                href="//localhost:1313/vi/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/"
+                href="//localhost:1313/"
                 />
   </url><url>
-    <loc>/4-switch-roles/4.1-allow-operatoruser/</loc>
+    <loc>//localhost:1313/4-switch-roles/4.1-allow-operatoruser/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/4-switch-roles/4.1-allow-operatoruser/"
+                href="//localhost:1313/vi/4-switch-roles/4.1-allow-operatoruser/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/4-switch-roles/4.1-allow-operatoruser/"
+                href="//localhost:1313/4-switch-roles/4.1-allow-operatoruser/"
                 />
   </url><url>
-    <loc>/2-create-admin-user-and-group/2.1-create-admin-group/</loc>
+    <loc>//localhost:1313/2-create-admin-user-and-group/2.1-create-admin-group/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-create-admin-user-and-group/2.1-create-admin-group/"
+                href="//localhost:1313/vi/2-create-admin-user-and-group/2.1-create-admin-group/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-create-admin-user-and-group/2.1-create-admin-group/"
+                href="//localhost:1313/2-create-admin-user-and-group/2.1-create-admin-group/"
                 />
   </url><url>
-    <loc>/1-introduction/</loc>
+    <loc>//localhost:1313/1-introduction/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/1-introduction/"
+                href="//localhost:1313/vi/1-introduction/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/1-introduction/"
+                href="//localhost:1313/1-introduction/"
                 />
   </url><url>
-    <loc>/4-switch-roles/4.2-login-operatoruser/</loc>
+    <loc>//localhost:1313/4-switch-roles/4.2-login-operatoruser/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/4-switch-roles/4.2-login-operatoruser/"
+                href="//localhost:1313/vi/4-switch-roles/4.2-login-operatoruser/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/4-switch-roles/4.2-login-operatoruser/"
+                href="//localhost:1313/4-switch-roles/4.2-login-operatoruser/"
                 />
   </url><url>
-    <loc>/3-aws-role/3.1-create-admin-role/</loc>
+    <loc>//localhost:1313/3-aws-role/3.1-create-admin-role/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/3-aws-role/3.1-create-admin-role/"
+                href="//localhost:1313/vi/3-aws-role/3.1-create-admin-role/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/3-aws-role/3.1-create-admin-role/"
+                href="//localhost:1313/3-aws-role/3.1-create-admin-role/"
                 />
   </url><url>
-    <loc>/2-create-admin-user-and-group/2.2-create-admin-user/</loc>
+    <loc>//localhost:1313/2-create-admin-user-and-group/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-create-admin-user-and-group/2.2-create-admin-user/"
+                href="//localhost:1313/vi/2-create-admin-user-and-group/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-create-admin-user-and-group/2.2-create-admin-user/"
+                href="//localhost:1313/2-create-admin-user-and-group/"
                 />
   </url><url>
-    <loc>/2-create-admin-user-and-group/</loc>
+    <loc>//localhost:1313/1-introduction/1.1-group-user/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-create-admin-user-and-group/"
+                href="//localhost:1313/vi/1-introduction/1.1-group-user/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-create-admin-user-and-group/"
+                href="//localhost:1313/1-introduction/1.1-group-user/"
                 />
   </url><url>
-    <loc>/1-introduction/1.1-group-user/</loc>
+    <loc>//localhost:1313/1-introduction/1.2-iam-policy/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/1-introduction/1.1-group-user/"
+                href="//localhost:1313/vi/1-introduction/1.2-iam-policy/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/1-introduction/1.1-group-user/"
+                href="//localhost:1313/1-introduction/1.2-iam-policy/"
                 />
   </url><url>
-    <loc>/1-introduction/1.2-iam-policy/</loc>
+    <loc>//localhost:1313/3-aws-role/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/1-introduction/1.2-iam-policy/"
+                href="//localhost:1313/vi/3-aws-role/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/1-introduction/1.2-iam-policy/"
+                href="//localhost:1313/3-aws-role/"
                 />
   </url><url>
-    <loc>/3-aws-role/</loc>
+    <loc>//localhost:1313/3-aws-role/3.2-create-operator-user/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/3-aws-role/"
+                href="//localhost:1313/vi/3-aws-role/3.2-create-operator-user/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/3-aws-role/"
+                href="//localhost:1313/3-aws-role/3.2-create-operator-user/"
                 />
   </url><url>
-    <loc>/3-aws-role/3.2-create-operator-user/</loc>
+    <loc>//localhost:1313/1-introduction/1.3-iam-role/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/3-aws-role/3.2-create-operator-user/"
+                href="//localhost:1313/vi/1-introduction/1.3-iam-role/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/3-aws-role/3.2-create-operator-user/"
+                href="//localhost:1313/1-introduction/1.3-iam-role/"
                 />
   </url><url>
-    <loc>/1-introduction/1.3-iam-role/</loc>
+    <loc>//localhost:1313/2-create-admin-user-and-group/2.3-login-admin-user/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/1-introduction/1.3-iam-role/"
+                href="//localhost:1313/vi/2-create-admin-user-and-group/2.3-login-admin-user/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/1-introduction/1.3-iam-role/"
+                href="//localhost:1313/2-create-admin-user-and-group/2.3-login-admin-user/"
                 />
   </url><url>
-    <loc>/2-create-admin-user-and-group/2.3-login-admin-user/</loc>
+    <loc>//localhost:1313/4-switch-roles/4.3-switchrole/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-create-admin-user-and-group/2.3-login-admin-user/"
+                href="//localhost:1313/vi/4-switch-roles/4.3-switchrole/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-create-admin-user-and-group/2.3-login-admin-user/"
+                href="//localhost:1313/4-switch-roles/4.3-switchrole/"
                 />
   </url><url>
-    <loc>/4-switch-roles/4.3-switchrole/</loc>
+    <loc>//localhost:1313/4-switch-roles/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/4-switch-roles/4.3-switchrole/"
+                href="//localhost:1313/vi/4-switch-roles/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/4-switch-roles/4.3-switchrole/"
+                href="//localhost:1313/4-switch-roles/"
                 />
   </url><url>
-    <loc>/4-switch-roles/</loc>
+    <loc>//localhost:1313/5-cleanup/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/4-switch-roles/"
+                href="//localhost:1313/vi/5-cleanup/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/4-switch-roles/"
+                href="//localhost:1313/5-cleanup/"
                 />
   </url><url>
-    <loc>/5-cleanup/</loc>
+    <loc>//localhost:1313/2-create-admin-user-and-group/2.2-create-admin-user/</loc>
+    <lastmod>2025-10-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/5-cleanup/"
+                href="//localhost:1313/vi/2-create-admin-user-and-group/2.2-create-admin-user/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/5-cleanup/"
+                href="//localhost:1313/2-create-admin-user-and-group/2.2-create-admin-user/"
                 />
   </url><url>
-    <loc>/categories/</loc>
+    <loc>//localhost:1313/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/categories/"
+                href="//localhost:1313/vi/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/categories/"
+                href="//localhost:1313/categories/"
                 />
   </url><url>
-    <loc>/tags/</loc>
+    <loc>//localhost:1313/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/tags/"
+                href="//localhost:1313/vi/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/tags/"
+                href="//localhost:1313/tags/"
                 />
   </url>
 </urlset>
