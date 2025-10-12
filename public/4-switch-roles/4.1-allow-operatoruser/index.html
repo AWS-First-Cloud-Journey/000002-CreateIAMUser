@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.123.7">
+    <meta name="generator" content="Hugo 0.150.1">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Allow OperatorUser switch role :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
-    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
-    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
-    <link href="/css/theme.css?1744602041" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
+    <link href="/css/nucleus.css?1760256161" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1760256161" rel="stylesheet">
+    <link href="/css/hybrid.css?1760256161" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1760256161" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1760256161" rel="stylesheet">
+    <link href="/css/auto-complete.css?1760256161" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1760256161" rel="stylesheet">
+    <link href="/css/theme.css?1760256161" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1760256161" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1760256161" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
+    <script src="/js/jquery-3.3.1.min.js?1760256161"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1760256161"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1760256161"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/";
+        var baseurl = "\/\/localhost:1313\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1744602041"></script>
+<script type="text/javascript" src="/js/search.js?1760256161"></script>
 
     
   </div>
@@ -263,13 +263,13 @@
  
   
     
-    <li data-nav-id="/2-create-admin-user-and-group/2.2-create-admin-user/" title="Create Admin User" class="dd-item 
+    <li data-nav-id="/2-create-admin-user-and-group/2.3-login-admin-user/" title="Login Admin User" class="dd-item 
         
         
         
         ">
-      <a href="/2-create-admin-user-and-group/2.2-create-admin-user/">
-           <b> 2.2 </b> Create Admin User
+      <a href="/2-create-admin-user-and-group/2.3-login-admin-user/">
+           <b> 2.3 </b> Login Admin User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -291,13 +291,13 @@
  
   
     
-    <li data-nav-id="/2-create-admin-user-and-group/2.3-login-admin-user/" title="Login Admin User" class="dd-item 
+    <li data-nav-id="/2-create-admin-user-and-group/2.2-create-admin-user/" title="Create Admin User" class="dd-item 
         
         
         
         ">
-      <a href="/2-create-admin-user-and-group/2.3-login-admin-user/">
-           <b> 2.3 </b> Login Admin User
+      <a href="/2-create-admin-user-and-group/2.2-create-admin-user/">
+           <b> 2.2 </b> Create Admin User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="/4-switch-roles/4.1-allow-operatoruser/" selected>English</option>
+                      <option id="en" value="//localhost:1313/4-switch-roles/4.1-allow-operatoruser/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="/vi/4-switch-roles/4.1-allow-operatoruser/">Tiếng Việt</option>
+                      <option id="vi" value="//localhost:1313/vi/4-switch-roles/4.1-allow-operatoruser/">Tiếng Việt</option>
                     
                   
               
@@ -750,8 +750,7 @@
 
 	<h4 id="allow-operatoruser-to-switch-role">Allow OperatorUser to switch role</h4>
 <blockquote>
-<p>ℹ️ When creating the <strong>OperatorUser</strong>, no permissions are initially assigned. To enable the <strong>OperatorUser</strong> to assume the <strong>AdminRole</strong>, specific permissions must be granted to allow this role transition.</p>
-</blockquote>
+<p>ℹ️ When creating the <strong>OperatorUser</strong>, no permissions are initially assigned. To enable the <strong>OperatorUser</strong> to assume the <strong>AdminRole</strong>, specific permissions must be granted to allow this role transition.</p></blockquote>
 <ol>
 <li>
 <p>Once the IAM Role <strong>AdminRole</strong> and IAM User <strong>OperatorUser</strong> have been created, follow these steps to configure the necessary permissions:</p>
@@ -760,19 +759,18 @@
 <li>Click on <strong>Users</strong>.</li>
 <li>Select the <strong>OperatorUser</strong> from the list.</li>
 </ul>
-<p><img alt="AWS IAM" src="/images/6/0001.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/6/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 </li>
 <li>
 <p>To grant the required permissions, proceed with the following:</p>
 <ul>
 <li>Click on <strong>Add inline policy</strong>.</li>
 </ul>
-<p><img alt="AWS IAM" src="/images/6/0002.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/6/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 </li>
 </ol>
 <blockquote>
-<p>⚠️ The inline policy is assigned directly to the specific IAM User and will not be shared with other IAM Users.</p>
-</blockquote>
+<p>⚠️ The inline policy is assigned directly to the specific IAM User and will not be shared with other IAM Users.</p></blockquote>
 <ol start="3">
 <li>
 <p>Configure the policy by following these steps:</p>
@@ -792,14 +790,14 @@
        &#34;Resource&#34;: &#34;arn:aws:iam::&lt;ACCOUNTID&gt;:role/AdminRole&#34;
    }
 }
-</code></pre><p><img alt="AWS IAM" src="/images/6/0003.png?featherlight=false&width=90pc"></p>
+</code></pre><p><img src="/images/6/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 <ol start="4">
 <li>
 <p>Name the inline policy <code>AllowSwitchAdminPolicy</code>.</p>
 <p>Click <strong>Create Policy</strong>.</p>
 </li>
 </ol>
-<p><img alt="AWS IAM" src="/images/6/0004.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/6/0004.png?featherlight=false&amp;width=90pc" alt="AWS IAM"></p>
 
 
 
@@ -1129,19 +1127,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1744602041"></script>
-    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
-    <script src="/js/jquery.sticky.js?1744602041"></script>
-    <script src="/js/featherlight.min.js?1744602041"></script>
-    <script src="/js/highlight.pack.js?1744602041"></script>
+    <script src="/js/clipboard.min.js?1760256161"></script>
+    <script src="/js/perfect-scrollbar.min.js?1760256161"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1760256161"></script>
+    <script src="/js/jquery.sticky.js?1760256161"></script>
+    <script src="/js/featherlight.min.js?1760256161"></script>
+    <script src="/js/highlight.pack.js?1760256161"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
-    <script src="/js/learn.js?1744602041"></script>
-    <script src="/js/hugo-learn.js?1744602041"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1760256161"></script>
+    <script src="/js/learn.js?1760256161"></script>
+    <script src="/js/hugo-learn.js?1760256161"></script>
 
-    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1744602041"></script>
+    <link href="/mermaid/mermaid.css?1760256161" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1760256161"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

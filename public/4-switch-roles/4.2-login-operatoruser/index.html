@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.123.7">
+    <meta name="generator" content="Hugo 0.150.1">
     <meta name="description" content="">
 <meta name="author" content="journeyoftheaverageguy@gmail.com">
 
@@ -12,21 +12,21 @@
     <title>Access AWS Console as OperatorUser :: MANAGING ACCESS CONTROL WITH AWS IAM (IDENTITY AND ACCESS MANAGEMENT).</title>
 
     
-    <link href="/css/nucleus.css?1744602041" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1744602041" rel="stylesheet">
-    <link href="/css/hybrid.css?1744602041" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1744602041" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1744602041" rel="stylesheet">
-    <link href="/css/auto-complete.css?1744602041" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1744602041" rel="stylesheet">
-    <link href="/css/theme.css?1744602041" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1744602041" rel="stylesheet">
+    <link href="/css/nucleus.css?1760256161" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1760256161" rel="stylesheet">
+    <link href="/css/hybrid.css?1760256161" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1760256161" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1760256161" rel="stylesheet">
+    <link href="/css/auto-complete.css?1760256161" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1760256161" rel="stylesheet">
+    <link href="/css/theme.css?1760256161" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1760256161" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1744602041" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1760256161" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1744602041"></script>
+    <script src="/js/jquery-3.3.1.min.js?1760256161"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1744602041"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1744602041"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1760256161"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1760256161"></script>
 <script type="text/javascript">
     
-        var baseurl = "\/";
+        var baseurl = "\/\/localhost:1313\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1744602041"></script>
+<script type="text/javascript" src="/js/search.js?1760256161"></script>
 
     
   </div>
@@ -263,13 +263,13 @@
  
   
     
-    <li data-nav-id="/2-create-admin-user-and-group/2.2-create-admin-user/" title="Create Admin User" class="dd-item 
+    <li data-nav-id="/2-create-admin-user-and-group/2.3-login-admin-user/" title="Login Admin User" class="dd-item 
         
         
         
         ">
-      <a href="/2-create-admin-user-and-group/2.2-create-admin-user/">
-           <b> 2.2 </b> Create Admin User
+      <a href="/2-create-admin-user-and-group/2.3-login-admin-user/">
+           <b> 2.3 </b> Login Admin User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -291,13 +291,13 @@
  
   
     
-    <li data-nav-id="/2-create-admin-user-and-group/2.3-login-admin-user/" title="Login Admin User" class="dd-item 
+    <li data-nav-id="/2-create-admin-user-and-group/2.2-create-admin-user/" title="Create Admin User" class="dd-item 
         
         
         
         ">
-      <a href="/2-create-admin-user-and-group/2.3-login-admin-user/">
-           <b> 2.3 </b> Login Admin User
+      <a href="/2-create-admin-user-and-group/2.2-create-admin-user/">
+           <b> 2.2 </b> Create Admin User
           
             <i class="fas fa-check read-icon"></i>
           
@@ -599,7 +599,7 @@
                   
                     
                     
-                      <option id="en" value="/4-switch-roles/4.2-login-operatoruser/" selected>English</option>
+                      <option id="en" value="//localhost:1313/4-switch-roles/4.2-login-operatoruser/" selected>English</option>
                     
                   
               
@@ -613,7 +613,7 @@
                   
                     
                     
-                      <option id="vi" value="/vi/4-switch-roles/4.2-login-operatoruser/">Tiếng Việt</option>
+                      <option id="vi" value="//localhost:1313/vi/4-switch-roles/4.2-login-operatoruser/">Tiếng Việt</option>
                     
                   
               
@@ -762,7 +762,7 @@ Always access the AWS Console through your organization&rsquo;s approved sign-in
 <li>Find and copy your account&rsquo;s unique AWS sign-in URL</li>
 <li>This URL is specifically formatted for IAM user access</li>
 </ul>
-<p><img alt="AWS IAM Console - Sign-in URL Location" src="/images/7/0001.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/7/0001.png?featherlight=false&amp;width=90pc" alt="AWS IAM Console - Sign-in URL Location"></p>
 </li>
 <li>
 <p>Sign in as OperatorUser:</p>
@@ -773,7 +773,7 @@ Always access the AWS Console through your organization&rsquo;s approved sign-in
 <li>Provide your password</li>
 <li>Select <strong>Sign in</strong></li>
 </ul>
-<p><img alt="AWS IAM Sign-in Page" src="/images/7/0002.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/7/0002.png?featherlight=false&amp;width=90pc" alt="AWS IAM Sign-in Page"></p>
 </li>
 </ol>
 <p>💡 <strong>Pro Tip</strong>
@@ -786,7 +786,7 @@ Using a private/incognito window prevents credential conflicts if you&rsquo;re m
 <li>You&rsquo;ll see a notification indicating your current access level</li>
 <li>This confirms you&rsquo;re logged in as OperatorUser</li>
 </ul>
-<p><img alt="AWS IAM Console - Login Confirmation" src="/images/7/0003.png?featherlight=false&width=90pc"></p>
+<p><img src="/images/7/0003.png?featherlight=false&amp;width=90pc" alt="AWS IAM Console - Login Confirmation"></p>
 </li>
 </ol>
 <p>⚠️ <strong>Warning</strong>
@@ -1123,19 +1123,19 @@ If you don&rsquo;t see the expected notification or have access issues, verify t
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1744602041"></script>
-    <script src="/js/perfect-scrollbar.min.js?1744602041"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1744602041"></script>
-    <script src="/js/jquery.sticky.js?1744602041"></script>
-    <script src="/js/featherlight.min.js?1744602041"></script>
-    <script src="/js/highlight.pack.js?1744602041"></script>
+    <script src="/js/clipboard.min.js?1760256161"></script>
+    <script src="/js/perfect-scrollbar.min.js?1760256161"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1760256161"></script>
+    <script src="/js/jquery.sticky.js?1760256161"></script>
+    <script src="/js/featherlight.min.js?1760256161"></script>
+    <script src="/js/highlight.pack.js?1760256161"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1744602041"></script>
-    <script src="/js/learn.js?1744602041"></script>
-    <script src="/js/hugo-learn.js?1744602041"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1760256161"></script>
+    <script src="/js/learn.js?1760256161"></script>
+    <script src="/js/hugo-learn.js?1760256161"></script>
 
-    <link href="/mermaid/mermaid.css?1744602041" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1744602041"></script>
+    <link href="/mermaid/mermaid.css?1760256161" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1760256161"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
