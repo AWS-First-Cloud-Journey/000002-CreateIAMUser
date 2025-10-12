@@ -1,6 +1,6 @@
 ---
 title : "Chuyển đổi role"
-date :  "`r Sys.Date()`" 
+date :  2025-10-11
 weight : 3
 chapter : false
 pre : " <b> 4.3 </b> "

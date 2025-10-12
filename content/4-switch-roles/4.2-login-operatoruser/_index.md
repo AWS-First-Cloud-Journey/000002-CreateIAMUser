@@ -1,6 +1,6 @@
 ---
 title : "Access AWS Console as OperatorUser"
-date : "`r Sys.Date()`"
+date : 2025-10-11
 weight : 2
 chapter : false
 pre : " <b> 4.2 </b> "
